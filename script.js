@@ -487,8 +487,8 @@ document.addEventListener('DOMContentLoaded', () => {
     .then(res => res.json())
     .then(data => {
       if (data && data.latest_version) {
-        // Enforce floor defense: never allow cached stale responses (< 276) to downgrade display
-        const buildNum = Math.max(Number(data.latest_build) || 276, 276);
+        // Enforce floor defense: never allow cached stale responses (< 277) to downgrade display
+        const buildNum = Math.max(Number(data.latest_build) || 277, 277);
         const fullVersionBuild = `v${data.latest_version} (Build ${buildNum})`;
         
         // Update Hero Badge
@@ -498,7 +498,7 @@ document.addEventListener('DOMContentLoaded', () => {
         // Update Modal Alert
         const modalAlert = document.getElementById('modalReleaseInfo');
         if (modalAlert) {
-          modalAlert.innerHTML = `&bull; <strong>Official Release:</strong> Summer 2026 (${fullVersionBuild})<br>&check; <strong>Status:</strong> Zero-Knowledge Security Audit Complete`;
+          modalAlert.innerHTML = `&bull; <strong>Official Release:</strong> ${fullVersionBuild}<br>&check; <strong>Status:</strong> Zero-Knowledge Security Audit Complete`;
         }
 
         // Update Footer
@@ -530,8 +530,26 @@ document.addEventListener('DOMContentLoaded', () => {
           }
         }
 
-        // 5. Dynamic Promotional Campaign Sync
-        const promo = data.promo_campaign;
+        // 5. Dynamic & Timezone-Aware Promotional Campaign Sync
+        const resolveEffectivePromo = manifest => {
+          const scheduled = manifest.scheduled_promo;
+          if (scheduled && scheduled.start_local_date && scheduled.end_local_date) {
+            const now = new Date();
+            const yyyy = now.getFullYear();
+            const mm = String(now.getMonth() + 1).padStart(2, '0');
+            const dd = String(now.getDate()).padStart(2, '0');
+            const localDate = `${yyyy}-${mm}-${dd}`;
+            if (localDate >= scheduled.start_local_date && localDate <= scheduled.end_local_date) {
+              return scheduled;
+            }
+            if (scheduled.baseline_fallback) {
+              return scheduled.baseline_fallback;
+            }
+          }
+          return manifest.promo_campaign;
+        };
+
+        const promo = resolveEffectivePromo(data);
         const promoBanner = document.getElementById('pricingPromoBanner');
         const bannerText = document.getElementById('promoBannerText');
         const annualAnchor = document.getElementById('annualAnchorPrice');
