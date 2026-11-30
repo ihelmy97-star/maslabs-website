@@ -20,9 +20,9 @@
 
 ## Plans & Pricing
 - **Free Exploration Tier**: Free forever for up to 3 household profiles, 3 active medications per profile, core manual vitals tracking, and 2 full PDF health summaries.
-- **Pro Annual**: $34.99/year (~$2.91/month) starting with a **7-Day Free Trial** across all 175 Apple App Store countries.
-- **Pro Monthly**: $3.99/month flexible recurring access.
-- **Pro Lifetime**: $69.99 flat one-time purchase with Apple Family Sharing included for up to 5 family members (~$14 per person forever).
+- **Pro Annual**: $49.99/year (~$4.17/month) starting with a **7-Day Free Trial** across all 175 Apple App Store countries.
+- **Pro Monthly**: $5.99/month flexible recurring access.
+- **Pro Lifetime**: $99.99 flat one-time purchase with Apple Family Sharing included for up to 5 family members (~$20 per person forever).
 
 ## Key Household Organization Features
 1. **Multi-Member Household Profiles & Quick Profile Filter**: Manage separate schedules, daily routine reminders, blood types, allergy tags, emergency SOS contacts, and primary care physician details for self, spouse, kids, and aging parents, with a live Family At A Glance profile filter.
@@ -46,7 +46,7 @@ MediFamily supports 7 full in-app languages: English, Arabic (with full right-to
 MediFamily stores all family profiles, prescription schedules, manual vital logs, WHO child growth curves, and photographed lab reports strictly inside an encrypted local sandbox on your device. Nothing is uploaded to company cloud servers or shared with data brokers.
 
 ### Can I try MediFamily Pro for free or buy a lifetime license without recurring fees?
-Yes. MediFamily offers a 7-day free trial on the Pro Annual plan ($34.99/year) as well as a one-time Pro Lifetime license ($69.99 flat) that supports Apple Family Sharing for up to 5 family members with zero recurring fees.
+Yes. MediFamily offers a 7-day free trial on the Pro Annual plan ($49.99/year) as well as a one-time Pro Lifetime license ($99.99 flat) that supports Apple Family Sharing for up to 5 family members with zero recurring fees.
 
 ### What happens to my health records if I cancel my subscription or trial?
 Under MediFamily's Zero-Hostage Vault Mode, your existing family profiles, medication histories, vital logs, and document photos remain 100% viewable and searchable locally on your device forever.

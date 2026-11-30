@@ -136,7 +136,7 @@
         "offers": {
           "@type": "AggregateOffer",
           "lowPrice": "0.00",
-          "highPrice": "69.99",
+          "highPrice": "99.99",
           "priceCurrency": "USD",
           "offerCount": "4",
           "url": "https://apps.apple.com/us/app/medifamily-health-organizer/id6810080893"
@@ -871,7 +871,7 @@
                   <span>Fair pricing without endless recurring fees</span>
                 </th>
                 <td class="comp-highlight">
-                  <span class="comp-badge comp-badge-yes"><span class="comp-check">&check;</span> $69.99 Lifetime Ownership</span>
+                  <span class="comp-badge comp-badge-yes"><span class="comp-check">&check;</span> One-Time Lifetime Ownership</span>
                 </td>
                 <td class="comp-other">
                   <span class="comp-badge comp-badge-no"><span class="comp-cross">&times;</span> $60 to $120 / Year</span>
@@ -1062,9 +1062,9 @@
         </div>
 
         <!-- Dynamic Promotional Fire Banner (Synced via version.json) -->
-        <div class="pricing-promo-banner" id="pricingPromoBanner">
+        <div class="pricing-promo-banner" id="pricingPromoBanner" style="display: none;">
           <span class="promo-fire-icon">🔥</span>
-          <span class="promo-banner-text" id="promoBannerText">FOR A LIMITED TIME: UP TO 33% OFF FOUNDER'S LAUNCH OFFER</span>
+          <span class="promo-banner-text" id="promoBannerText"></span>
         </div>
 
         <!-- 4-Card Pricing Grid -->
@@ -1099,20 +1099,20 @@
 
           <!-- Plan 2: Pro Annual (Featured / Gold Glassmorphism) -->
           <div class="pricing-card pricing-card-featured">
-            <div class="popular-ribbon">⭐ 7-DAY FREE TRIAL • SAVE 30%</div>
+            <div class="popular-ribbon" id="annualRibbon">⭐ 7-DAY FREE TRIAL INCLUDED</div>
             <div class="pricing-header">
               <div class="pricing-icon">💎</div>
-              <span class="pricing-pill pill-gold">Founder's Launch Rate</span>
+              <span class="pricing-pill pill-gold" id="annualPill">Standard Annual Plan</span>
               <h3 class="pricing-tier-name">Pro Annual</h3>
               <p class="pricing-tier-desc">Complete peace of mind for the whole household.</p>
             </div>
             <div class="pricing-price-box">
               <div class="pricing-price-row">
-                <span class="price-strikethrough" id="annualAnchorPrice">$49.99</span>
-                <span class="price-val gradient-gold" id="annualPrice">$34.99</span>
+                <span class="price-strikethrough" id="annualAnchorPrice" style="display: none;">$49.99</span>
+                <span class="price-val gradient-gold" id="annualPrice">$49.99</span>
                 <span class="price-period">/ year</span>
               </div>
-              <span class="pricing-subtext">7 Days Free &bull; Then $34.99/year (~$2.91/month)</span>
+              <span class="pricing-subtext" id="annualSubtext">7 Days Free &bull; Then $49.99/year (~$4.17/month)</span>
             </div>
             <ul class="pricing-features-list">
               <li><span class="check-icon gold-check">✓</span> <strong>Everything in Free Exploration, plus:</strong></li>
@@ -1121,7 +1121,7 @@
               <li><span class="check-icon gold-check">✓</span> <strong>Unlimited AES-256 Full Hub Backups</strong> & Restores</li>
               <li><span class="check-icon gold-check">✓</span> <strong>Unlimited Single Profile Transfers</strong> (.medifamilyprofile)</li>
               <li><span class="check-icon gold-check">✓</span> <strong>Unlimited Family Health PDF Reports</strong> & Built-in Viewer</li>
-              <li><span class="check-icon gold-check">✓</span> <strong>Founder's Grandfathered Rate Guarantee Forever</strong></li>
+              <li><span class="check-icon gold-check">✓</span> <strong>Grandfathered Rate Guarantee Against Future Hikes</strong></li>
             </ul>
             <button class="pricing-btn btn-gold trigger-pricing-plan" data-plan="annual">Start 7-Day Free Trial</button>
           </div>
@@ -1137,11 +1137,11 @@
             </div>
             <div class="pricing-price-box">
               <div class="pricing-price-row">
-                <span class="price-strikethrough" id="lifetimeAnchorPrice">$99.99</span>
-                <span class="price-val gradient-purple" id="lifetimePrice">$69.99</span>
+                <span class="price-strikethrough" id="lifetimeAnchorPrice" style="display: none;">$99.99</span>
+                <span class="price-val gradient-purple" id="lifetimePrice">$99.99</span>
                 <span class="price-period">one-time</span>
               </div>
-              <span class="pricing-subtext" id="lifetimeSubtext">Pays for itself in ~2 years &bull; Family Sharing included</span>
+              <span class="pricing-subtext" id="lifetimeSubtext">One-time payment &bull; Family Sharing included</span>
             </div>
             <ul class="pricing-features-list">
               <li><span class="check-icon purple-check">✓</span> <strong>100% Full Pro Features Unlocked</strong></li>
@@ -1166,8 +1166,8 @@
             </div>
             <div class="pricing-price-box">
               <div class="pricing-price-row">
-                <span class="price-strikethrough" id="monthlyAnchorPrice">$5.99</span>
-                <span class="price-val" id="monthlyPrice">$3.99</span>
+                <span class="price-strikethrough" id="monthlyAnchorPrice" style="display: none;">$5.99</span>
+                <span class="price-val" id="monthlyPrice">$5.99</span>
                 <span class="price-period">/ month</span>
               </div>
               <span class="pricing-subtext">Billed monthly &bull; Cancel anytime with 1-tap</span>
@@ -1201,8 +1201,8 @@
             </div>
             <div class="pledge-item">
               <div class="pledge-icon">🤝</div>
-              <h4>Locked Founder Rate</h4>
-              <p>Active annual subscribers keep their $34.99/year rate forever—zero forced price hikes.</p>
+              <h4>Grandfathered Subscription Rate</h4>
+              <p>Active annual subscribers keep their locked renewal rate forever with zero forced price hikes.</p>
             </div>
             <div class="pledge-item">
               <div class="pledge-icon">📦</div>
@@ -1232,7 +1232,7 @@
               <span class="faq-icon">+</span>
             </button>
             <div class="faq-answer">
-              <p>Lifetime Pro is a one-time non-consumable purchase ($69.99 launch offer) that unlocks perpetual, permanent access to all MediFamily Pro features for life. There are zero monthly or annual recurring fees. Your license is permanently tied to your Apple ID or Google account and can be restored anytime on any device.</p>
+              <p>Lifetime Pro is a one-time non-consumable purchase ($99.99 standard base price, with occasional seasonal promotions) that unlocks perpetual, permanent access to all MediFamily Pro features for life. There are zero monthly or annual recurring fees. Your license is permanently tied to your Apple ID or Google account and can be restored anytime on any device.</p>
             </div>
           </div>
 
@@ -1710,6 +1710,6 @@
     </div>
   </aside>
 
-  <script src="/script.js?v=277.0" defer></script>
+  <script src="/script.js?v=277.1" defer></script>
 </body>
 </html>

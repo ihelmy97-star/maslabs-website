@@ -28,17 +28,17 @@
     "rated_countries": 9
   },
   "promo_campaign": {
-    "is_active": true,
+    "is_active": false,
     "annual_discount_percent": 30,
-    "lifetime_discount_percent": 70,
+    "lifetime_discount_percent": 30,
     "monthly_discount_percent": 33,
-    "banner_text": "BLACK FRIDAY • 70% OFF LIFETIME PRO",
-    "banner_text_ar": "الجمعة البيضاء • خصم 70% على باقة مدى الحياة",
+    "banner_text": "",
+    "banner_text_ar": "",
     "annual_anchor_usd": 49.99,
     "lifetime_anchor_usd": 99.99,
     "monthly_anchor_usd": 5.99,
     "annual_base_usd": 34.99,
-    "lifetime_base_usd": 29.99,
+    "lifetime_base_usd": 69.99,
     "monthly_base_usd": 3.99
   },
   "closed_beta": {

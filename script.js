@@ -558,6 +558,9 @@ document.addEventListener('DOMContentLoaded', () => {
         const annualPrice = document.getElementById('annualPrice');
         const lifetimePrice = document.getElementById('lifetimePrice');
         const monthlyPrice = document.getElementById('monthlyPrice');
+        const annualRibbon = document.getElementById('annualRibbon');
+        const annualPill = document.getElementById('annualPill');
+        const annualSubtext = document.getElementById('annualSubtext');
         const lifetimeRibbon = document.getElementById('lifetimeRibbon');
         const lifetimeSubtext = document.getElementById('lifetimeSubtext');
 
@@ -578,7 +581,13 @@ document.addEventListener('DOMContentLoaded', () => {
             monthlyAnchor.style.display = 'inline';
           }
 
-          if (annualPrice) annualPrice.textContent = `$${(promo.annual_base_usd || 34.99).toFixed(2)}`;
+          const annualBaseUsd = Number(promo.annual_base_usd || 34.99);
+          const annualPerMo = (annualBaseUsd / 12).toFixed(2);
+          if (annualPrice) annualPrice.textContent = `$${annualBaseUsd.toFixed(2)}`;
+          if (annualRibbon) annualRibbon.textContent = `\u2B50 7-DAY FREE TRIAL \u2022 SAVE ${promo.annual_discount_percent || 30}%`;
+          if (annualPill) annualPill.textContent = 'Special Offer Rate';
+          if (annualSubtext) annualSubtext.innerHTML = `7 Days Free &bull; Then $${annualBaseUsd.toFixed(2)}/year (~$${annualPerMo}/month)`;
+
           if (lifetimePrice) lifetimePrice.textContent = `$${(promo.lifetime_base_usd || 69.99).toFixed(2)}`;
           if (monthlyPrice) monthlyPrice.textContent = `$${(promo.monthly_base_usd || 3.99).toFixed(2)}`;
 
@@ -602,6 +611,9 @@ document.addEventListener('DOMContentLoaded', () => {
           if (monthlyAnchor) monthlyAnchor.style.display = 'none';
 
           if (annualPrice) annualPrice.textContent = '$49.99';
+          if (annualRibbon) annualRibbon.textContent = '\u2B50 7-DAY FREE TRIAL INCLUDED';
+          if (annualPill) annualPill.textContent = 'Standard Annual Plan';
+          if (annualSubtext) annualSubtext.innerHTML = '7 Days Free &bull; Then $49.99/year (~$4.17/month)';
           if (lifetimePrice) lifetimePrice.textContent = '$99.99';
           if (monthlyPrice) monthlyPrice.textContent = '$5.99';
           if (lifetimeRibbon) lifetimeRibbon.textContent = '\u{1F451} BEST VALUE \u2022 OWN FOREVER';
