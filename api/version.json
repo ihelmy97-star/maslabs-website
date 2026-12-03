@@ -47,5 +47,55 @@
     "ios_status": "Live on Apple App Store (v25.0.0 Build 277)",
     "target_testers": 20,
     "reward": "MediFamily Pro Lifetime Membership ($99.99 Value)"
+  },
+  "announcement": {
+    "id": "v25_1_0_welcome",
+    "is_enabled": true,
+    "start_local_date": "2026-12-03",
+    "end_local_date": "2026-12-31",
+    "title": "Welcome to MediFamily v25.1.0",
+    "message": "New guided water tracker, smarter family alerts, and unlimited encrypted backup restores are here.",
+    "details": "What is new in MediFamily v25.1.0:\n\n- Guided Daily Water Reminders with quick preset goals, cup sizes, and reminder intervals.\n- Smarter Next Armed Alert showing multiple family members when reminders share the same minute.\n- Unlimited Encrypted Full Backup Restores and Single Profile Transfer Restores on every plan.\n- Full 7-language experience across the app and clinical reports.\n\nThank you for trusting MediFamily with your family's care.",
+    "cta_label": "View Details",
+    "cta_action": "info",
+    "accent_theme": "emerald",
+    "localized": {
+      "ar": {
+        "title": "مرحباً بك في MediFamily v25.1.0",
+        "message": "تتبع يومي أسهل للماء، تنبيهات أذكى للعائلة، واستعادة غير محدودة للنسخ الاحتياطية المشفرة.",
+        "details": "الجديد في MediFamily v25.1.0:\n\n- تنبيهات شرب الماء اليومية مع خيارات سريعة للأهداف وحجم الكوب وفترات التذكير.\n- عرض أذكى للتنبيه القادم عند تزامن تنبيهات أكثر من فرد من العائلة في نفس الدقيقة.\n- استعادة غير محدودة للنسخ الاحتياطية المشفرة الكاملة واستعادة نقل الملف الشخصي في جميع الخطط.\n- تجربة كاملة بـ 7 لغات في التطبيق والتقارير الطبية.\n\nشكراً لثقتك في MediFamily لرعاية عائلتك.",
+        "cta_label": "عرض التفاصيل"
+      },
+      "fr": {
+        "title": "Bienvenue dans MediFamily v25.1.0",
+        "message": "Suivi d'hydratation guidé, alertes familiales plus claires et restaurations chiffrées illimitées.",
+        "details": "Nouveautés de MediFamily v25.1.0 :\n\n- Rappels d'eau quotidiens guidés avec objectifs, tailles de verre et intervalles prédéfinis.\n- Alerte suivante plus précise affichant plusieurs membres de la famille lorsqu'ils partagent la même minute.\n- Restaurations illimitées de sauvegardes complètes chiffrées et de transferts de profil sur tous les forfaits.\n- Expérience complète en 7 langues dans l'application et les rapports médicaux.\n\nMerci de faire confiance à MediFamily pour la santé de votre famille.",
+        "cta_label": "Voir les détails"
+      },
+      "de": {
+        "title": "Willkommen bei MediFamily v25.1.0",
+        "message": "Geführter Wasser-Tracker, klarere Familienhinweise und unbegrenzte verschlüsselte Wiederherstellungen.",
+        "details": "Neu in MediFamily v25.1.0:\n\n- Geführte tägliche Wasser-Erinnerungen mit festen Zielen, Glasgrößen und Intervallen.\n- Klügere nächste Erinnerung bei zeitgleichen Hinweisen für mehrere Familienmitglieder.\n- Unbegrenzte Wiederherstellung verschlüsselter Komplettsicherungen und Profilübertragungen in jedem Tarif.\n- Vollständige Unterstützung für 7 Sprachen in App und Gesundheitsberichten.\n\nVielen Dank, dass Sie MediFamily die Gesundheit Ihrer Familie anvertrauen.",
+        "cta_label": "Details ansehen"
+      },
+      "es": {
+        "title": "Bienvenido a MediFamily v25.1.0",
+        "message": "Seguimiento diario de agua guiado, alertas familiares más claras y restauraciones cifradas ilimitadas.",
+        "details": "Novedades en MediFamily v25.1.0:\n\n- Recordatorios diarios de agua guiados con metas, tamaños de vaso e intervalos predefinidos.\n- Próxima alerta más clara cuando varios miembros de la familia comparten el mismo minuto.\n- Restauraciones ilimitadas de copias cifradas completas y transferencias de perfil en todos los planes.\n- Experiencia completa en 7 idiomas en la aplicación y los informes clínicos.\n\nGracias por confiar en MediFamily para el cuidado de tu familia.",
+        "cta_label": "Ver detalles"
+      },
+      "zh-Hans": {
+        "title": "欢迎使用 MediFamily v25.1.0",
+        "message": "全新引导式饮水追踪、更清晰的家庭提醒以及无限次加密备份恢复现已上线。",
+        "details": "MediFamily v25.1.0 更新内容：\n\n- 引导式每日饮水提醒，提供快捷目标、杯量与提醒间隔预设。\n- 更智能的下一条提醒显示，多名家庭成员同一分钟提醒时一目了然。\n- 所有方案均支持无限次完整加密备份恢复与单档案传输恢复。\n- 应用界面与健康报告全面支持 7 种语言。\n\n感谢您信赖 MediFamily 守护全家健康。",
+        "cta_label": "查看详情"
+      },
+      "zh-Hant": {
+        "title": "歡迎使用 MediFamily v25.1.0",
+        "message": "全新引導式飲水追蹤、更清晰的家庭提醒以及無限次加密備份還原現已推出。",
+        "details": "MediFamily v25.1.0 更新內容：\n\n- 引導式每日飲水提醒，提供快捷目標、杯量與提醒間隔預設。\n- 更智慧的下一筆提醒顯示，多位家庭成員同一分鐘提醒時一目了然。\n- 所有方案皆支援無限次完整加密備份還原與單一檔案傳輸還原。\n- 應用程式介面與健康報告全面支援 7 種語言。\n\n感謝您信賴 MediFamily 守護全家健康。",
+        "cta_label": "查看詳情"
+      }
+    }
   }
 }
