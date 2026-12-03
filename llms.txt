@@ -19,7 +19,7 @@
 - **Security Architecture**: 100% Offline On-Device Encrypted Relational Database + Per-File AES-256-CBC Encrypted Document Vault + PBKDF2-HMAC-SHA256 Streaming Backup Archives (`.medifamily` and `.medifamilyprofile`). Zero cloud accounts required, zero commercial ads, and zero personal health data harvesting.
 
 ## Plans & Pricing
-- **Free Exploration Tier**: Free forever for up to 3 household profiles, 3 active medications per profile, core manual vitals tracking, and 2 full PDF health summaries.
+- **Free Starter Plan**: Free forever for 1 personal profile, 2 active medications, 5 vitals readings, 3 vaccine entries, 2 medical records (with 1 PDF merge), 2 doctor visits, 2 health notes, 1 clinical PDF report, 1 full backup & profile transfer export, plus unlimited encrypted backup & profile restores (Zero-Hostage invariant). Existing v25.0.0 users retain their legacy 3-profile allowances automatically.
 - **Pro Annual**: $49.99/year (~$4.17/month) starting with a **7-Day Free Trial** across all 175 Apple App Store countries.
 - **Pro Monthly**: $5.99/month flexible recurring access.
 - **Pro Lifetime**: $99.99 flat one-time purchase with Apple Family Sharing included for up to 5 family members (~$20 per person forever).
