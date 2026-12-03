@@ -487,8 +487,8 @@ document.addEventListener('DOMContentLoaded', () => {
     .then(res => res.json())
     .then(data => {
       if (data && data.latest_version) {
-        // Enforce floor defense: never allow cached stale responses (< 277) to downgrade display
-        const buildNum = Math.max(Number(data.latest_build) || 277, 277);
+        // Enforce floor defense: never allow cached stale responses (< 279) to downgrade display
+        const buildNum = Math.max(Number(data.latest_build) || 279, 279);
         const fullVersionBuild = `v${data.latest_version} (Build ${buildNum})`;
         
         // Update Hero Badge
