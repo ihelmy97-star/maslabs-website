@@ -55,7 +55,7 @@
     "end_local_date": "2026-12-31",
     "title": "Welcome to MediFamily v25.1.0",
     "message": "New guided water tracker, smarter family alerts, and unlimited encrypted backup restores are here.",
-    "details": "What is new in MediFamily v25.1.0:\n\n- Guided Daily Water Reminders with quick preset goals, cup sizes, and reminder intervals.\n- Smarter Next Armed Alert showing multiple family members when reminders share the same minute.\n- Unlimited Encrypted Full Backup Restores and Single Profile Transfer Restores on every plan.\n- Full 7-language experience across the app and clinical reports.\n\nThank you for trusting MediFamily with your family's care.",
+    "details": "What is new in MediFamily v25.1.0:\n\n- Guided Daily Water Reminders with quick preset goals, cup sizes, and reminder intervals.\n- Smarter Next Armed Alert showing multiple family members when reminders share the same minute.\n- Unlimited Encrypted Full Backup Restores and Single Profile Transfer Restores on every plan.\n- Full 7-language experience across the app and health reports.\n\nThank you for trusting MediFamily with your family's care.",
     "cta_label": "View Details",
     "cta_action": "info",
     "accent_theme": "emerald",
@@ -81,7 +81,7 @@
       "es": {
         "title": "Bienvenido a MediFamily v25.1.0",
         "message": "Seguimiento diario de agua guiado, alertas familiares más claras y restauraciones cifradas ilimitadas.",
-        "details": "Novedades en MediFamily v25.1.0:\n\n- Recordatorios diarios de agua guiados con metas, tamaños de vaso e intervalos predefinidos.\n- Próxima alerta más clara cuando varios miembros de la familia comparten el mismo minuto.\n- Restauraciones ilimitadas de copias cifradas completas y transferencias de perfil en todos los planes.\n- Experiencia completa en 7 idiomas en la aplicación y los informes clínicos.\n\nGracias por confiar en MediFamily para el cuidado de tu familia.",
+        "details": "Novedades en MediFamily v25.1.0:\n\n- Recordatorios diarios de agua guiados con metas, tamaños de vaso e intervalos predefinidos.\n- Próxima alerta más clara cuando varios miembros de la familia comparten el mismo minuto.\n- Restauraciones ilimitadas de copias cifradas completas y transferencias de perfil en todos los planes.\n- Experiencia completa en 7 idiomas en la aplicación y los informes de salud.\n\nGracias por confiar en MediFamily para el cuidado de tu familia.",
         "cta_label": "Ver detalles"
       },
       "zh": {
