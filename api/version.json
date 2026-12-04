@@ -17,6 +17,14 @@
   "release_date": "2026-12-04",
   "release_notes": "Guided Daily Water Reminders with quick presets, smarter Next Armed Alert for simultaneous family schedules, unlimited encrypted backup and single-profile transfer restores on every plan, Free Starter tier with automatic legacy grandfathering, and 7-language localized health reports.",
   "release_notes_ar": "تنبيهات شرب الماء اليومية مع خيارات سريعة للأهداف وحجم الكوب، عرض أذكى للتنبيه القادم عند تزامن تنبيهات العائلة، استعادة غير محدودة للنسخ الاحتياطية المشفرة ونقل الملفات الشخصية في جميع الخطط، وباقة Free Starter مع حماية كاملة للمستخدمين السابقين وتقارير صحية بـ 7 لغات.",
+  "release_notes_localized": {
+    "ar": "تنبيهات شرب الماء اليومية مع خيارات سريعة للأهداف وحجم الكوب، عرض أذكى للتنبيه القادم عند تزامن تنبيهات العائلة، استعادة غير محدودة للنسخ الاحتياطية المشفرة ونقل الملفات الشخصية في جميع الخطط، وباقة Free Starter مع حماية كاملة للمستخدمين السابقين وتقارير صحية بـ 7 لغات.",
+    "fr": "Rappels d'eau quotidiens guidés avec préréglages rapides, alerte suivante plus claire pour les horaires familiaux simultanés, restaurations illimitées de sauvegardes chiffrées et de transferts de profil sur tous les forfaits, formule Free Starter avec maintien automatique des anciens quotas et rapports de santé en 7 langues.",
+    "de": "Geführte tägliche Wasser-Erinnerungen mit schnellen Vorgaben, klügere nächste Erinnerung bei zeitgleichen Familienplänen, unbegrenzte Wiederherstellung verschlüsselter Sicherungen und Profilübertragungen in jedem Tarif, Free Starter Tarif mit automatischem Bestandsschutz und Gesundheitsberichte in 7 Sprachen.",
+    "es": "Recordatorios diarios de agua guiados con ajustes rápidos, próxima alerta más clara para horarios familiares simultáneos, restauraciones ilimitadas de copias cifradas y transferencias de perfil en todos los planes, plan Free Starter con protección automática de usuarios anteriores e informes de salud en 7 idiomas.",
+    "zh": "全新引导式每日饮水提醒与快捷预设、更清晰的家庭同时间提醒汇总、所有方案均支持无限次加密备份恢复与单档案传输恢复、Free Starter 方案附带老用户权益自动保留，以及 7 种语言本地化健康报告。",
+    "zh-Hant": "全新引導式每日飲水提醒與快捷預設、更清晰的家庭同時間提醒彙總、所有方案皆支援無限次加密備份還原與單一檔案傳輸還原、Free Starter 方案附帶既有使用者權益自動保留，以及 7 種語言在地化健康報告。"
+  },
   "min_supported_version": "22.0.0",
   "ios_store_url": "https://apps.apple.com/app/id6810080893",
   "android_store_url": "https://play.google.com/store/apps/details?id=com.mas.labs.medifamily",
