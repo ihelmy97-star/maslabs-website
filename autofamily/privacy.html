@@ -75,7 +75,7 @@
         <span class="section-tag">Legal &amp; Compliance</span>
         <h1 style="font-size: clamp(28px, 4.5vw, 38px); margin-bottom: 12px;">AutoFamily Privacy Policy</h1>
         <p style="color: var(--text-secondary); font-size: 14px;">
-          <strong>Effective Date:</strong> November 15, 2026 &bull; <strong>Last Updated:</strong> December 3, 2026 &bull; <strong>Version:</strong> 1.0 &bull; <strong>Publisher:</strong> MAS Labs
+          <strong>Effective Date:</strong> November 15, 2026 &bull; <strong>Last Updated:</strong> December 5, 2026 &bull; <strong>Version:</strong> 1.0 &bull; <strong>Publisher:</strong> MAS Labs
         </p>
       </div>
 
@@ -99,7 +99,11 @@
         <ul>
           <li><strong>No Account Required:</strong> You never create an online username, password, or server profile to manage your vehicles or household fleet.</li>
           <li><strong>Non-Personal Version &amp; Campaign Check:</strong> AutoFamily performs a read-only HTTPS GET request to <code>https://maslabs.app/api/autofamily/version.json</code> to verify public app release numbers and promotional campaign status. This request sends zero personal identifiers, VINs, license plates, vehicle data, location coordinates, or advertising device IDs.</li>
-          <li><strong>Privacy-Preserving Stability &amp; Store Commerce:</strong> Platform app stores handle subscription validation directly on device. If optional diagnostic telemetry is enabled on your platform, it excludes personal vehicle details, document text, and attachments.</li>
+          <li><strong>Dedicated Isolated AutoFamily Project:</strong> AutoFamily runs strictly against its own isolated <code>MAS Labs - AutoFamily</code> project (<code>com.maslabs.autofamily</code>), completely separate from any other MAS Labs application.</li>
+          <li><strong>Voluntary Anonymous Diagnostics (Zero-PII) Control:</strong> Diagnostics help measure app startup speed, crash prevention, and generic high-level feature counters (screen tokens, OCR mode, language changes, and widget quick-action counters). Every AutoFamily feature works 100% identically whether diagnostics are enabled or disabled, and you can switch <strong>Anonymous Diagnostics (Zero-PII)</strong> on or off anytime inside <strong>Storage &amp; Diagnostics</strong> alongside the built-in <strong>Diagnostics &amp; Privacy</strong> guide.</li>
+          <li><strong>Strict Zero-PII Guarantee:</strong> AutoFamily never transmits or collects driver names, vehicles, VINs, license plates, maintenance logs, Glovebox documents, invoices, fuel or trip logs, or backup passwords. All route tracking strips query parameters and maps strictly to static lowercase category tokens.</li>
+          <li><strong>Zero Advertising Trackers:</strong> Cross-app tracking and advertising identifiers are disabled at the OS manifest level on both platforms (<code>NSPrivacyTracking = false</code> and <code>IDFA</code> disabled on iOS, and Google Advertising ID <code>AD_ID</code> removed with ad personalization disabled on Android).</li>
+          <li><strong>On-Device Store Commerce:</strong> Platform app stores handle subscription validation directly on device without MAS Labs collecting payment card details or central user accounts.</li>
           <li><strong>Voluntary Support Communications:</strong> If you email <a href="mailto:support@maslabs.app">support@maslabs.app</a> for help, your email address and inquiry text are processed solely to answer your support request.</li>
         </ul>
 
