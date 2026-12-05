@@ -36,7 +36,50 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="/styles.css?v=276.1">
-  <link rel="stylesheet" href="/autofamily/autofamily.css?v=2">
+  <link rel="stylesheet" href="/autofamily/autofamily.css?v=3">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "AutoFamily: Car Maintenance",
+    "applicationCategory": "Auto & Vehicles",
+    "operatingSystem": "iOS 15.0+, Android 7.0+",
+    "inLanguage": ["en", "ar", "fr", "de", "es", "pt", "zh", "zh-Hant", "ru", "ko", "vi"],
+    "publisher": {
+      "@type": "Organization",
+      "name": "MAS Labs",
+      "url": "https://maslabs.app"
+    },
+    "offers": {
+      "@type": "AggregateOffer",
+      "priceCurrency": "USD",
+      "lowPrice": "3.99",
+      "highPrice": "49.99",
+      "offerCount": "3",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "AutoFamily Pro Monthly",
+          "price": "3.99",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "AutoFamily Pro Annual (7-Day Free Trial)",
+          "price": "19.99",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "AutoFamily Pro Lifetime",
+          "price": "49.99",
+          "priceCurrency": "USD"
+        }
+      ]
+    }
+  }
+  </script>
 </head>
 <body>
 
@@ -83,14 +126,14 @@
       <span class="section-tag">Official Support &amp; Compliance Portal</span>
       <h1 class="af-hero-title">AutoFamily by MAS Labs</h1>
       <p class="af-hero-subtitle">
-        A 100% offline, zero-knowledge family garage and vehicle maintenance organizer built by MAS Labs across 11 languages with full Arabic RTL support. Showroom vehicle cockpits, factory service schedules, fuel &amp; EV logs, on-device receipt scanning, spare parts, glovebox documents, and encrypted backups stay privately on your device with AES-256-CBC encryption, 10,000-iteration PBKDF2-HMAC-SHA256 key derivation, zero cloud accounts, and 100% Free Feature Exploration.
+        A 100% offline, zero-knowledge family garage and vehicle maintenance organizer built by MAS Labs across 11 languages with full Arabic RTL support and 11 land and sea vehicle silhouettes. Showroom vehicle cockpits, 6-powertrain factory service schedules, 1-number quick fuel &amp; EV logs, full-screen offline receipt scanning, FEFO spare parts, glovebox documents, and encrypted backups stay privately on your device with AES-256-CBC encryption, 10,000-iteration PBKDF2-HMAC-SHA256 key derivation, zero cloud accounts, and 15 Free Exploration Quotas.
       </p>
 
       <div class="af-status-row">
         <span class="af-pill" id="afVersionBadge">Pre-Launch v1.0.0 (Build 1)</span>
-        <span class="af-pill af-pill-emerald">100% Free Feature Exploration</span>
+        <span class="af-pill af-pill-emerald">100% Free Feature Exploration (15 Quotas)</span>
         <span class="af-pill">11 Languages &amp; Arabic RTL</span>
-        <span class="af-pill">AES-256 &amp; PBKDF2 Vault Privacy</span>
+        <span class="af-pill">11 Land &amp; Sea Silhouettes</span>
       </div>
 
       <div class="af-cta-row">
@@ -152,98 +195,193 @@
       <div class="af-section-header">
         <span class="section-tag">Core Capabilities</span>
         <h2 id="capabilities-heading">Complete Offline Vehicle &amp; Document Records</h2>
-        <p>Showroom vehicle management, factory schedules, on-device receipt scanning, TCO insights, road readiness, and encrypted family sync across 11 languages.</p>
+        <p>Showroom vehicle management across 11 land and sea silhouettes, factory schedules, on-device receipt OCR, TCO insights, road readiness, and encrypted family sync across 11 languages.</p>
       </div>
 
       <div class="af-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));">
         <article class="af-card">
-          <h3>
+          <div class="af-card-head">
+            <span class="af-card-num">01</span>
             <span class="af-icon-badge" aria-hidden="true">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 16H9m10 0h3v-3.15a1 1 0 0 0-.84-.99L16 11l-2.7-3.6a1 1 0 0 0-.8-.4H5.24a2 2 0 0 0-1.8 1.1l-.8 1.63A6 6 0 0 0 2 12.42V16h2"/><circle cx="6.5" cy="16.5" r="2.5"/><circle cx="16.5" cy="16.5" r="2.5"/></svg>
             </span>
-            <span>Showroom Cockpit &amp; 8 Paint-Tinted Body Silhouettes</span>
-          </h3>
-          <p>Command each vehicle inside <strong>My Garage</strong> from a calm 5-tab bar (<code>Cockpit</code>, <code>Service</code>, <code>Fuel &amp; Health</code>, <code>Insights</code>, <code>Glovebox</code>) with uploaded car photography or live metallic paint-tinted silhouettes across <code>SUV</code>, <code>Sedan</code>, <code>Crossover</code>, <code>Pickup Truck</code>, <code>Coupe</code>, <code>Hatchback</code>, <code>Minivan</code>, and <code>Motorcycle</code> body styles.</p>
+          </div>
+          <h3>Showroom Cockpit &amp; 11 Land &amp; Sea Silhouettes</h3>
+          <p>Command each vehicle inside <strong>My Garage</strong> from a calm 5-tab bar (<code>Cockpit</code>, <code>Service</code>, <code>Fuel &amp; Health</code>, <code>Insights</code>, <code>Glovebox</code>) with uploaded photos or live paint-tinted metallic silhouettes across 11 land and sea vehicle styles (<code>SUV</code>, <code>Sedan</code>, <code>Crossover</code>, <code>Pickup Truck</code>, <code>Coupe</code>, <code>Hatchback</code>, <code>Minivan</code>, <code>Motorcycle</code>, <code>Boat</code>, <code>Yacht</code>, <code>Jet Ski</code>), compact &amp; expandable Digital Glovebox cards (<code>1-tap Quick Fuel</code>, <code>Odo</code>, <code>VIN</code>, clickable <code>Registration</code> &amp; <code>Insurance</code> thumbnails), and 1-tap vehicle switcher.</p>
         </article>
 
         <article class="af-card">
-          <h3>
+          <div class="af-card-head">
+            <span class="af-card-num">02</span>
             <span class="af-icon-badge" aria-hidden="true">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
             </span>
-            <span>One-Screen Service Visits &amp; Factory Schedule Packs</span>
-          </h3>
-          <p>Log multi-job workshop visits on a single screen and apply offline powertrain factory schedule packs (<code>Gasoline</code>, <code>Diesel</code>, <code>Hybrid</code>, <code>Plug-In Hybrid</code>, <code>Electric</code>, <code>Motorcycle</code>) tailored for both Normal and Severe Hot-Climate intervals, plus instant Last Changed component lookup.</p>
+          </div>
+          <h3>Unified Service Visits &amp; Factory Schedule Packs</h3>
+          <p>Record single or multi-job workshop visits on one screen (<code>+ Log Service</code> with up to 3 receipts/PDFs), apply Normal or Severe Hot-Climate OEM factory schedules across all 6 powertrains (<code>Gasoline</code>, <code>Diesel</code>, <code>Hybrid</code>, <code>Plug-in Hybrid</code>, <code>Electric EV</code>, <code>Motorcycle</code>) auto-anchored to existing service logs, and look up exact intervals in the <code>Last Changed</code> matrix.</p>
         </article>
 
         <article class="af-card">
-          <h3>
+          <div class="af-card-head">
+            <span class="af-card-num">03</span>
             <span class="af-icon-badge" aria-hidden="true">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="13" rx="2"/><path d="M6 7V5h3v2"/><path d="M15 7V5h3v2"/><path d="M12 11v5"/><path d="M9.5 13.5h5"/></svg>
             </span>
-            <span>12V Battery, Tires &amp; FEFO Spare Parts Shelf</span>
-          </h3>
-          <p>Track 12V battery health, 4-corner tire specs and rotations, and garage consumables with automatic First-Expired, First-Out stock deduction and expiry alerts.</p>
+          </div>
+          <h3>12V Battery, Tires &amp; FEFO Spare Parts Shelf</h3>
+          <p>Track 12V battery replacements, 4-corner tire rotations, pressure specs, and home garage consumables with automatic First-Expired, First-Out (<code>FEFO</code>) stock deduction and live expiry alerts.</p>
         </article>
 
         <article class="af-card">
-          <h3>
+          <div class="af-card-head">
+            <span class="af-card-num">04</span>
             <span class="af-icon-badge" aria-hidden="true">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 12h10"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="22" x2="15" y2="22"/><line x1="4" y1="9" x2="14" y2="9"/><path d="M14 22V4a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v18"/><path d="M14 13h2a2 2 0 0 1 2 2v2a2 2 0 0 0 2 2h0a2 2 0 0 0 2-2V9.83a2 2 0 0 0-.59-1.42L18 5"/></svg>
             </span>
-            <span>3-Second Fuel, EV Charging &amp; On-Device Receipt OCR</span>
-          </h3>
-          <p>Record fill-ups or electric charging sessions in seconds or snap a receipt for offline on-device extraction of date, odometer reading, volume, unit price, and total spend without uploading images.</p>
+          </div>
+          <h3>Smart 1-Number Quick Fuel &amp; Receipt OCR</h3>
+          <p>Log fuel or EV kWh fill-ups in seconds with remembered unit price, auto-populated fuel grade, saved Front/Rear Tire PSI or Bar reference, optional odometer with retroactive economy chain recalculation, or scan invoices, receipts, and odometers full-screen offline across all 11 languages.</p>
         </article>
 
         <article class="af-card">
-          <h3>
+          <div class="af-card-head">
+            <span class="af-card-num">05</span>
             <span class="af-icon-badge" aria-hidden="true">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/></svg>
             </span>
-            <span>Total Cost of Ownership &amp; Zero-GPS Tax Trip Ledger</span>
-          </h3>
-          <p>Monitor monthly spending across fuel, maintenance, parts, and renewals alongside 30/60/90-day budget forecasts and start/end odometer business and tax trip exports in CSV or PDF with zero GPS tracking.</p>
+          </div>
+          <h3>Ownership Insights &amp; Zero-GPS Tax Trip Ledger</h3>
+          <p>Monitor Total Cost of Ownership across fuel/charging, maintenance, spare parts, and renewals alongside 30/60/90-day forecasts, component health radar, and Start/End Odometer business &amp; tax trip logs (<code>CSV</code>/<code>PDF</code>) with zero GPS or location permissions.</p>
         </article>
 
         <article class="af-card">
-          <h3>
+          <div class="af-card-head">
+            <span class="af-card-num">06</span>
             <span class="af-icon-badge" aria-hidden="true">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
             </span>
-            <span>Offline VIN Decoder, Official Recalls &amp; Road Readiness</span>
-          </h3>
-          <p>Auto-fill vehicle make and model year offline via Quick Scan ISO 3779 VIN decoding, check 6 regional government recall portals in one tap, browse the offline OBD-II warning light reference, and complete the 60-second road-trip safety checklist.</p>
+          </div>
+          <h3>Offline VIN Decoder, Official Recalls &amp; Road Readiness</h3>
+          <p>Validate and decode 17-character ISO 3779 VINs and camera barcodes offline, launch official NHTSA, Transport Canada, UK DVSA, EU Safety Gate, GCC, or Australia recall portals in one tap, check the offline SAE <code>P/B/C/U</code> OBD-II &amp; warning light reference, and complete the 60-second road-trip checklist.</p>
         </article>
 
         <article class="af-card">
-          <h3>
+          <div class="af-card-head">
+            <span class="af-card-num">07</span>
             <span class="af-icon-badge" aria-hidden="true">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
             </span>
-            <span>Glovebox Vault, Receipts &amp; Multi-Document PDF Merger</span>
-          </h3>
-          <p>Store cropped photos or PDFs across registrations, insurance, service invoices, fuel receipts, and workshop quotes with live slot and MB headroom counters, full-resolution zoom, and offline PDF merging.</p>
+          </div>
+          <h3>Glovebox Vault, Workshops &amp; Roadside SOS</h3>
+          <p>Crop and enhance multi-page registrations, insurance policies, inspections, and service invoices (<code>Original</code>, <code>Magic Color</code>, <code>Crisp B&amp;W</code>, <code>Grayscale</code>, <code>250 DPI</code> offline PDF generation, multi-PDF merger) alongside saved workshops and 1-tap <code>Call Now</code> or <code>Directions</code> SOS recovery contacts.</p>
         </article>
 
         <article class="af-card">
-          <h3>
+          <div class="af-card-head">
+            <span class="af-card-num">08</span>
             <span class="af-icon-badge" aria-hidden="true">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><polyline points="9 15 11 17 15 13"/></svg>
             </span>
-            <span>Certified Maintenance Passport &amp; Encrypted Family Sync</span>
-          </h3>
-          <p>Export resale-ready Vehicle Maintenance Passport PDFs with scanned invoice appendices, transfer single-vehicle <code>.autofamilyprofile</code> or delta-sync packages, import Drivvo, Fuelio, Simply Auto, or Fuelly CSV histories, and create <code>AES-256</code> local vault backups.</p>
+          </div>
+          <h3>Certified Maintenance Passport &amp; Encrypted Family Sync</h3>
+          <p>Generate resale-ready Maintenance Passport PDFs with deduplicated numbered invoice appendices (<code>Inv #1</code>), grouped workshop subtotals, clean multi-page headers, and bilingual Arabic text shaping, plus import Drivvo/Fuelio/Simply Auto/Fuelly CSV histories and share <code>AES-256</code> encrypted backups and <code>.autofamilyprofile</code> delta sync packages.</p>
         </article>
 
         <article class="af-card">
-          <h3>
+          <div class="af-card-head">
+            <span class="af-card-num">09</span>
             <span class="af-icon-badge" aria-hidden="true">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
             </span>
-            <span>11 Global Languages, Arabic RTL &amp; Home Screen Widgets</span>
-          </h3>
-          <p>Switch seamlessly across 11 localized languages with full Arabic right-to-left typography, numeric isolation, offline iOS and Android home screen widgets, and <strong>100% Free Feature Exploration</strong> with zero hard feature locks.</p>
+          </div>
+          <h3>11 Global Languages, Home Widgets &amp; Free Exploration</h3>
+          <p>Switch cleanly across all 11 languages (<code>English</code>, <code>Arabic RTL</code>, <code>French</code>, <code>German</code>, <code>Spanish</code>, <code>Portuguese</code>, <code>Simplified Chinese</code>, <code>Traditional Chinese</code>, <code>Russian</code>, <code>Korean</code>, <code>Vietnamese</code>), pin Light/Dark iOS &amp; Android Home Screen Widgets with instant deep links, control voluntary Zero-PII diagnostics (<code>Database v7</code>), and explore 100% of features free with zero hard feature locks.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Transparent Launch Pricing & 15 Free Exploration Quotas -->
+    <section id="pricing" class="af-section" aria-labelledby="pricing-heading">
+      <div class="af-section-header">
+        <span class="section-tag">Simple, Honest Pricing</span>
+        <h2 id="pricing-heading">Transparent Launch Plans &amp; 15 Free Quotas</h2>
+        <p>Start free with full feature access and upgrade to AutoFamily Pro whenever your household garage grows.</p>
+      </div>
+
+      <div class="af-pricing-grid">
+        <article class="af-price-card">
+          <span class="af-pill">Monthly Pro</span>
+          <div class="af-price-amount">$3.99 <span class="af-price-period">/ month</span></div>
+          <p>Flexible monthly billing across unlimited family vehicles, schedules, Glovebox records, and encrypted backups. Cancel anytime.</p>
+        </article>
+
+        <article class="af-price-card af-price-card-featured">
+          <span class="af-pill af-pill-emerald">Annual Pro &bull; 7-Day Free Trial</span>
+          <div class="af-price-amount">$19.99 <span class="af-price-period">/ year</span></div>
+          <p>Includes a 7-day free trial and 58% savings versus monthly billing for unlimited family vehicles, passports, and encrypted backups.</p>
+        </article>
+
+        <article class="af-price-card">
+          <span class="af-pill">Lifetime Pro</span>
+          <div class="af-price-amount">$49.99 <span class="af-price-period">one-time</span></div>
+          <p>2.5x Annual one-time purchase to unlock AutoFamily Pro forever on your store account with zero recurring renewals.</p>
+        </article>
+      </div>
+
+      <p class="af-renewal-note">
+        <strong>Renewal Disclosure:</strong> 7-day free trial, then $19.99/year. Auto-renews via your App Store or Google Play account unless cancelled at least 24 hours before period end.
+      </p>
+
+      <div class="af-quota-box">
+        <h3 style="font-size: 17px; margin-bottom: 8px;">100% Free Feature Exploration Across All 15 Quotas</h3>
+        <p style="color: var(--text-secondary); font-size: 14px; line-height: 1.65; margin: 0;">
+          Every core screen and feature works on the Free tier with zero time limits and zero hard feature locks. Starter limits include <code>1</code> active vehicle (grandfathered automatically if earlier users held more), plus per-vehicle starter capacities of <code>3</code> maintenance schedules, <code>5</code> service history logs, <code>2</code> workshops &amp; SOS contacts, <code>2</code> glovebox documents, <code>3</code> logbook notes, <code>10</code> fuel &amp; telemetry logs, <code>10</code> zero-GPS trip logs, and <code>3</code> spare parts items, alongside <code>1</code> lifetime Maintenance Passport PDF, <code>1</code> merged glovebox PDF, <code>1</code> full backup export, <code>1</code> single-vehicle export, and <strong>unlimited</strong> full backup restores and single-vehicle imports on active Free and Pro plans. If an active subscription expires, saved records remain <code>100%</code> readable forever inside read-only <strong>Vault Mode</strong>.
+        </p>
+      </div>
+    </section>
+
+    <!-- Frequently Asked Questions -->
+    <section id="faq" class="af-section" aria-labelledby="faq-heading">
+      <div class="af-section-header">
+        <span class="section-tag">Questions &amp; Answers</span>
+        <h2 id="faq-heading">Frequently Asked Questions</h2>
+        <p>Verified answers covering offline privacy, 15 Free Quotas, supported vehicle types, and Pro plans.</p>
+      </div>
+
+      <div class="af-faq-list">
+        <article class="af-faq-item">
+          <h3>1. Does AutoFamily require an account or login?</h3>
+          <p>No. AutoFamily opens directly into your local garage on your device with zero sign-up wall, zero cloud passwords, and zero email verification steps.</p>
+        </article>
+
+        <article class="af-faq-item">
+          <h3>2. Where is my vehicle maintenance data stored?</h3>
+          <p>All profiles, service logs, fuel receipts, trips, spare parts, and PDFs stay inside your device private sandbox (<code>Database v7</code>, <code>Protected</code> storage). Optional Zero-PII anonymous diagnostics can be toggled on or off anytime inside Storage &amp; Diagnostics.</p>
+        </article>
+
+        <article class="af-faq-item">
+          <h3>3. Can I transfer history to a new phone or buyer?</h3>
+          <p>Yes. Export an encrypted full-garage <code>.autofamily</code> backup or a single-vehicle <code>.autofamilyprofile</code> package protected by your local password. Active Free and Pro users enjoy unlimited full backup restores and vehicle imports.</p>
+        </article>
+
+        <article class="af-faq-item">
+          <h3>4. What is included free before upgrading to Pro?</h3>
+          <p>Every feature is open for 100% Free Feature Exploration with zero hard locks across 15 starter quotas: <code>1</code> vehicle, <code>3</code> schedules, <code>5</code> service logs, <code>2</code> workshops, <code>2</code> glovebox docs, <code>3</code> notes, <code>10</code> fuel logs, <code>10</code> trip logs, and <code>3</code> spare parts per vehicle, plus <code>1</code> Passport PDF, <code>1</code> merged PDF, <code>1</code> backup export, <code>1</code> transfer export, and unlimited restores/imports.</p>
+        </article>
+
+        <article class="af-faq-item">
+          <h3>5. What happens if my Pro subscription ends?</h3>
+          <p>Zero records are ever removed or hidden. Your saved garage enters read-only Vault Mode so you can browse and search all history forever, and renew or unlock Lifetime anytime to resume adding, editing, restoring, or exporting.</p>
+        </article>
+
+        <article class="af-faq-item">
+          <h3>6. Can AutoFamily manage EVs, motorcycles, and marine craft?</h3>
+          <p>Yes. AutoFamily covers all 6 factory powertrain packs (<code>Gasoline</code>, <code>Diesel</code>, <code>Hybrid</code>, <code>Plug-in Hybrid</code>, <code>Electric EV</code>, <code>Motorcycle</code>) across all 11 land and sea silhouettes from Hatchbacks and Pickup Trucks to Motorcycles, Boats, Yachts, and Jet Skis.</p>
+        </article>
+
+        <article class="af-faq-item">
+          <h3>7. Does AutoFamily connect to my car OBD-II port?</h3>
+          <p>No. AutoFamily does not connect to Bluetooth OBD-II hardware dongles. It provides a built-in offline SAE <code>P/B/C/U</code> diagnostic trouble code and dashboard warning light reference guide alongside owner-entered logs and receipts.</p>
         </article>
       </div>
     </section>
