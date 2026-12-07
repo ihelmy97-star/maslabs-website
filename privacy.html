@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Privacy Policy — MediFamily & MAS Labs</title>
-  <meta name="description" content="MediFamily Privacy Policy. Zero-Knowledge, on-device encrypted family health management. We do not collect, sell, or track your personal medical records.">
+  <meta name="description" content="MediFamily Privacy Policy. Offline-first, OS-protected local family health management with AES-256 encrypted backups. We do not collect, sell, or track your personal medical records.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://maslabs.app/privacy.html">
   <link rel="alternate" hreflang="en" href="https://maslabs.app/privacy.html">
@@ -15,7 +15,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="MAS Labs">
   <meta property="og:title" content="MediFamily Privacy Policy — MAS Labs">
-  <meta property="og:description" content="MediFamily Privacy Policy. Zero-Knowledge, on-device encrypted family health management. We do not collect, sell, or track your personal medical records.">
+  <meta property="og:description" content="MediFamily Privacy Policy. Offline-first, OS-protected local family health management with AES-256 encrypted backups. We do not collect, sell, or track your personal medical records.">
   <meta property="og:url" content="https://maslabs.app/privacy.html">
   <meta property="og:image" content="https://maslabs.app/assets/og-banner.png">
   <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
   <!-- X / Twitter Card Meta Tags -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="MediFamily Privacy Policy — MAS Labs">
-  <meta name="twitter:description" content="MediFamily Privacy Policy. Zero-Knowledge, on-device encrypted family health management. We do not collect, sell, or track your personal medical records.">
+  <meta name="twitter:description" content="MediFamily Privacy Policy. Offline-first, OS-protected local family health management with AES-256 encrypted backups. We do not collect, sell, or track your personal medical records.">
   <meta name="twitter:image" content="https://maslabs.app/assets/og-banner.png">
   <meta name="twitter:image:alt" content="MediFamily Zero-Knowledge Privacy Architecture by MAS Labs">
 
@@ -70,7 +70,7 @@
         "@id": "https://maslabs.app/privacy.html#webpage",
         "url": "https://maslabs.app/privacy.html",
         "name": "MediFamily Privacy Policy",
-        "description": "MediFamily Privacy Policy. Zero-Knowledge, on-device encrypted family health management. We do not collect, sell, or track your personal medical records.",
+        "description": "MediFamily Privacy Policy. Offline-first, OS-protected local family health management with AES-256 encrypted backups. We do not collect, sell, or track your personal medical records.",
         "isPartOf": {
           "@id": "https://maslabs.app/#website"
         },
@@ -125,7 +125,7 @@
       </div>
 
       <div class="alert-box">
-        🔒 <strong>Our Core Privacy Guarantee:</strong> MediFamily is architected as an <strong>offline-first, zero-knowledge health tracking hub</strong>. Your medical records, prescription logs, attached photos, and vital readings are stored locally on your device in an encrypted vault and are <strong>NEVER transmitted to or stored unencrypted on any central cloud server</strong>.
+        🔒 <strong>Our Core Privacy Guarantee:</strong> MediFamily is architected as an <strong>offline-first, private local health tracking hub</strong>. Your medical records, prescription logs, attached photos, and vital readings are protected locally inside your device's operating-system private app sandbox, never transmitted to any central cloud server, and safeguarded with client-side <strong>AES-256-CBC / PBKDF2-HMAC-SHA256</strong> encryption whenever you export backups.
       </div>
 
       <div class="legal-content">
@@ -158,12 +158,12 @@
         <h2>4. Device Hardware Permissions & Justifications</h2>
         <p>In accordance with Google Play Health Apps, User Data, and Permissions policies, MediFamily requests only the minimal hardware permissions strictly necessary for user-initiated health tracking, document archival, and medication adherence features:</p>
         <ul>
-          <li><strong>Camera (<code>android.permission.CAMERA</code> / <code>NSCameraUsageDescription</code>):</strong> Accessed solely to allow users to photograph printed paper medical records, prescription packaging, or doctor notes for encrypted on-device archival. The camera is NOT used as an optical physiological sensor (such as for heart rate or pulse oximetry measurements).</li>
-          <li><strong>Photo Library & Storage (<code>READ_MEDIA_IMAGES</code> / <code>READ_EXTERNAL_STORAGE</code> / <code>NSPhotoLibraryUsageDescription</code>):</strong> Accessed solely to allow users to import existing document images or PDF clinical summaries from device storage into their private, local-only encrypted vault.</li>
+          <li><strong>Camera (<code>android.permission.CAMERA</code> / <code>NSCameraUsageDescription</code>):</strong> Accessed solely to allow users to photograph printed paper medical records, prescription packaging, or doctor notes for private on-device archival inside the protected app sandbox. The camera is NOT used as an optical physiological sensor (such as for heart rate or pulse oximetry measurements).</li>
+          <li><strong>Photo Library & Storage (<code>READ_MEDIA_IMAGES</code> / <code>READ_EXTERNAL_STORAGE</code> / <code>NSPhotoLibraryUsageDescription</code>):</strong> Accessed solely to allow users to import existing document images or PDF clinical summaries from device storage into their private, local-only protected vault.</li>
           <li><strong>Exact Alarms (<code>SCHEDULE_EXACT_ALARM</code> / <code>USE_EXACT_ALARM</code>):</strong> Schedules exact-minute alarms solely to deliver timely, user-configured reminders for daily medication adherence and household wellness routines, preventing delays during operating system battery-saver modes.</li>
           <li><strong>Post Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Requested solely to deliver user-scheduled medication dose reminders, refill warnings, and doctor appointment alerts. MediFamily never uses push notifications for marketing, advertising, or promotional tracking.</li>
           <li><strong>Restore Alarms on Device Restart (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> Because mobile operating systems clear pending alarm timers upon power-off or reboot, this permission allows MediFamily to automatically re-register your active medication reminder schedules when your phone turns back on, ensuring continuous adherence.</li>
-          <li><strong>Keep Device Awake (<code>android.permission.WAKE_LOCK</code> / iOS Idle Timer):</strong> Invoked strictly during active, user-initiated cryptographic operations (such as creating or restoring AES-256 encrypted health vaults and exporting or importing encrypted family profile packages) to prevent the device from entering sleep mode mid-process, guaranteeing zero archive corruption. It is immediately released upon completion and is never active in the background or during normal app usage.</li>
+          <li><strong>Keep Device Awake (<code>android.permission.WAKE_LOCK</code> / iOS Idle Timer):</strong> Invoked strictly during active, user-initiated cryptographic operations (such as creating or restoring AES-256 encrypted <code>.medifamily</code> backup packages and exporting or importing encrypted family profile packages) to prevent the device from entering sleep mode mid-process, guaranteeing zero archive corruption. It is immediately released upon completion and is never active in the background or during normal app usage.</li>
         </ul>
 
         <h2>5. Data Retention, Portability & Deletion</h2>

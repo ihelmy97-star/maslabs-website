@@ -43,7 +43,7 @@
 
 ## 5. Category Comparison Summary
 - **vs Cloud-Account Subscription Trackers:** MediFamily requires zero account creation and stores data locally on device rather than company cloud servers, offers Zero-Hostage Vault Mode with unlimited restores, adds multi-batch FEFO cabinet tracking, WHO pediatric growth curves, photographed lab vaults, 7 full languages, and a one-time $99.99 Lifetime Family Sharing option.
-- **vs Ad-Supported Cloud Pill Apps:** MediFamily is 100% user-funded with zero advertisements, zero sponsored programs, and zero external cloud accounts while adding multi-batch cabinet inventory and an encrypted paper document vault.
+- **vs Ad-Supported Cloud Pill Apps:** MediFamily is 100% user-funded with zero advertisements, zero sponsored programs, and zero external cloud accounts while adding multi-batch cabinet inventory, a private on-device paper document vault, and AES-256 encrypted backups.
 - **vs Single-Person Built-In Phone Health Tools:** Built-in tools cover single-person tracking for free; MediFamily adds multi-member household management on one device, FEFO medicine cabinet tracking, photographed lab vaults, WHO child growth charts, doctor visit reminders, and formatted 7-language doctor PDFs.
 
 ## 6. Consumer Non-Medical Disclaimer
