@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Free Printable Medication Schedule &amp; Pill Chart Generator | MediFamily</title>
-  <meta name="description" content="Create and print a clean weekly medication schedule and caregiver pill chart PDF right in your browser. 100% private, zero account required, and zero data leaves your device.">
+  <title>Free Printable Medication Schedule PDF Tool | MediFamily</title>
+  <meta name="description" content="Build and print a clean landscape weekly medication schedule PDF in your browser. 100% private, zero accounts, and zero data leaves your device.">
   <meta name="author" content="MAS Labs">
   <meta name="keywords" content="printable medication schedule PDF, free pill chart generator, weekly medication log printable, caregiver medication chart, offline medication checklist">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -19,8 +19,8 @@
   <!-- Open Graph / Social Sharing -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="MAS Labs">
-  <meta property="og:title" content="Free Printable Medication Schedule &amp; Pill Chart Generator | MediFamily">
-  <meta property="og:description" content="100% browser-based weekly medication chart generator. Enter medications locally and print or save as PDF with zero sign-up or server uploads.">
+  <meta property="og:title" content="Free Printable Medication Schedule PDF Tool | MediFamily">
+  <meta property="og:description" content="100% browser-based weekly medication chart generator. Enter medications locally and print or save as a landscape PDF with zero sign-up or server uploads.">
   <meta property="og:url" content="https://maslabs.app/tools/printable-medication-schedule/">
   <meta property="og:image" content="https://maslabs.app/assets/og-banner.png">
   <meta property="og:image:width" content="1200">
@@ -29,8 +29,8 @@
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Free Printable Medication Schedule &amp; Pill Chart Generator | MediFamily">
-  <meta name="twitter:description" content="Create and print a clean weekly pill chart PDF right in your browser. Zero sign-up, zero tracking.">
+  <meta name="twitter:title" content="Free Printable Medication Schedule PDF Tool | MediFamily">
+  <meta name="twitter:description" content="Create and print a clean landscape weekly pill chart PDF right in your browser. Zero sign-up, zero tracking.">
   <meta name="twitter:image" content="https://maslabs.app/assets/og-banner.png">
   <meta name="twitter:image:alt" content="MediFamily Free Printable Weekly Medication Schedule Tool">
 
@@ -44,16 +44,25 @@
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="/styles.css?v=279.0">
+  <link rel="stylesheet" href="/styles.css?v=280.0">
 
   <style>
+    @page {
+      size: landscape;
+      margin: 12mm 14mm;
+    }
+
     .tool-shell {
       display: grid;
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
       gap: 28px;
       align-items: start;
+    }
+
+    .tool-shell > * {
+      min-width: 0;
     }
 
     .tool-card {
@@ -61,12 +70,14 @@
       border: 1px solid var(--border-glass);
       border-radius: var(--radius-lg);
       padding: 28px;
+      min-width: 0;
+      max-width: 100%;
     }
 
-    .tool-grid-3 {
+    .tool-grid-2 {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 18px;
+      grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+      gap: 16px;
       margin-bottom: 24px;
     }
 
@@ -74,6 +85,7 @@
       display: flex;
       flex-direction: column;
       gap: 6px;
+      min-width: 0;
     }
 
     .field-group label {
@@ -89,30 +101,38 @@
       padding: 10px 14px;
       border-radius: var(--radius-md);
       border: 1px solid rgba(148, 163, 184, 0.35);
-      background: rgba(15, 23, 42, 0.72);
+      background: rgba(15, 23, 42, 0.78);
       color: var(--text-primary);
       width: 100%;
+      max-width: 100%;
       box-sizing: border-box;
+    }
+
+    .tool-input::placeholder {
+      color: #8899b0;
     }
 
     .tool-input:focus-visible,
     .tool-btn:focus-visible,
+    .tool-btn-sm:focus-visible,
+    .tool-btn-danger:focus-visible,
     .med-check input:focus-visible {
       outline: 3px solid var(--primary-cyan);
       outline-offset: 2px;
     }
 
     .med-row-card {
-      background: rgba(15, 23, 42, 0.55);
+      background: rgba(15, 23, 42, 0.6);
       border: 1px solid var(--border-glass);
       border-radius: var(--radius-md);
       padding: 18px;
       margin-bottom: 16px;
+      min-width: 0;
     }
 
     .med-row-fields {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(185px, 100%), 1fr));
       gap: 14px;
       margin-bottom: 14px;
     }
@@ -120,8 +140,9 @@
     .med-times-fieldset {
       border: 1px solid var(--border-glass);
       border-radius: var(--radius-md);
-      padding: 12px 14px;
-      margin: 0 0 12px 0;
+      padding: 10px 14px 12px;
+      margin: 0 0 14px 0;
+      min-width: 0;
     }
 
     .med-times-fieldset legend {
@@ -134,7 +155,7 @@
     .med-checks-wrap {
       display: flex;
       flex-wrap: wrap;
-      gap: 16px;
+      gap: 10px 18px;
       align-items: center;
     }
 
@@ -152,6 +173,32 @@
       width: 20px;
       height: 20px;
       accent-color: var(--primary-cyan);
+      flex-shrink: 0;
+    }
+
+    .med-card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .tool-btn-sm {
+      min-height: 44px;
+      padding: 8px 13px;
+      border-radius: var(--radius-md);
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      background: rgba(30, 41, 59, 0.85);
+      color: var(--text-secondary);
+      font: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .tool-btn-sm:hover {
+      color: var(--text-primary);
+      border-color: var(--border-hover);
     }
 
     .tool-actions {
@@ -169,76 +216,184 @@
       font-weight: 600;
       font-size: 14.5px;
       cursor: pointer;
-      border: 1px solid var(--border-glass);
-      background: rgba(30, 41, 59, 0.85);
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      background: rgba(30, 41, 59, 0.9);
       color: var(--text-primary);
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
+      white-space: normal;
+      text-align: center;
+    }
+
+    .tool-btn:hover {
+      border-color: var(--border-hover);
     }
 
     .tool-btn-primary {
       background: var(--gradient-hero);
-      color: #0f172a;
+      color: #ffffff;
       border: none;
       font-weight: 700;
+      box-shadow: 0 8px 24px rgba(6, 182, 212, 0.28);
     }
 
     .tool-btn-danger {
       min-height: 44px;
       padding: 8px 14px;
       border-radius: var(--radius-md);
-      border: 1px solid rgba(239, 68, 68, 0.4);
-      background: rgba(239, 68, 68, 0.12);
-      color: #fca5a5;
+      border: 1px solid rgba(239, 68, 68, 0.45);
+      background: rgba(239, 68, 68, 0.14);
+      color: #fecaca;
       font: inherit;
       font-size: 13px;
       font-weight: 600;
       cursor: pointer;
+      margin-left: auto;
     }
 
+    .tool-print-tip {
+      margin-top: 10px;
+      font-size: 13px;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    .status-banner {
+      margin-top: 10px;
+      font-size: 13.5px;
+      color: var(--accent-emerald);
+      min-height: 20px;
+    }
+
+    /* Printable Sheet (Light Paper Surface) */
     .print-sheet {
       background: #ffffff;
       color: #0f172a;
       border-radius: var(--radius-lg);
-      padding: 28px;
+      padding: 26px 28px;
       border: 1px solid #cbd5e1;
       box-shadow: 0 20px 45px rgba(2, 6, 23, 0.35);
+      min-width: 0;
+      max-width: 100%;
     }
 
     .print-sheet-header {
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
-      gap: 12px;
-      border-bottom: 2px solid #0f172a;
+      align-items: flex-start;
+      gap: 14px 20px;
+      border-bottom: 2.5px solid #0891b2;
       padding-bottom: 14px;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
+    }
+
+    .print-brand-left {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      min-width: 0;
+      flex: 1 1 320px;
+    }
+
+    .print-brand-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      flex-shrink: 0;
+      display: block;
+      border: 1px solid #e2e8f0;
+    }
+
+    .print-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 21px;
+      font-weight: 700;
+      color: #0f172a;
+      margin: 0;
+      line-height: 1.2;
     }
 
     .print-meta-line {
-      font-size: 13.5px;
+      font-size: 13px;
       color: #334155;
-      margin-top: 4px;
+      margin-top: 5px;
+      line-height: 1.45;
+      overflow-wrap: break-word;
+    }
+
+    .print-brand-right {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      text-align: right;
+      gap: 6px;
+      flex: 0 1 auto;
+    }
+
+    .print-brand-mark {
+      font-family: 'Outfit', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      color: #0e7490;
+      letter-spacing: 0.02em;
+    }
+
+    .print-allergy-badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      background: #f8fafc;
+      color: #475569;
+      border: 1px solid #cbd5e1;
+      max-width: 340px;
+      overflow-wrap: break-word;
+    }
+
+    .print-allergy-badge.has-allergies {
+      background: #fef2f2;
+      color: #991b1b;
+      border-color: #fca5a5;
+    }
+
+    .sheet-scroll-hint {
+      display: none;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #475569;
+      margin-bottom: 8px;
+      text-align: right;
     }
 
     .print-table-wrapper {
       overflow-x: auto;
-      max-inline-size: 100%;
+      -webkit-overflow-scrolling: touch;
+      max-width: 100%;
     }
 
     .print-table {
       width: 100%;
+      min-width: 660px;
       border-collapse: collapse;
-      font-size: 13px;
+      font-size: 12.5px;
       color: #0f172a;
+    }
+
+    .print-table caption {
+      text-align: left;
+      font-size: 12px;
+      color: #475569;
+      margin-bottom: 8px;
     }
 
     .print-table th,
     .print-table td {
       border: 1px solid #94a3b8;
-      padding: 9px 10px;
+      padding: 8px 9px;
       text-align: left;
       vertical-align: middle;
     }
@@ -249,58 +404,229 @@
       color: #0f172a;
     }
 
+    .print-table tbody tr:nth-child(even) {
+      background: #f8fafc;
+    }
+
     .print-table .day-col {
       text-align: center;
-      width: 46px;
-      font-size: 14px;
+      width: 40px;
+      padding: 6px 4px;
+    }
+
+    .print-med-name {
+      display: block;
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    .print-med-dose {
+      display: block;
+      font-size: 11.5px;
+      color: #334155;
+      margin-top: 1px;
+    }
+
+    .timing-badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 9999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      white-space: nowrap;
+      border: 1px solid transparent;
+    }
+
+    .timing-morning { background: #e0f2fe; color: #0369a1; border-color: #7dd3fc; }
+    .timing-noon { background: #fef3c7; color: #92400e; border-color: #fcd34d; }
+    .timing-evening { background: #e0e7ff; color: #3730a3; border-color: #a5b4fc; }
+    .timing-bedtime { background: #f1f5f9; color: #334155; border-color: #cbd5e1; }
+    .timing-prn { background: #d1fae5; color: #065f46; border-color: #6ee7b7; }
+    .timing-default { background: #f1f5f9; color: #334155; border-color: #cbd5e1; }
+
+    .exact-time-note {
+      display: block;
+      font-size: 11px;
+      color: #475569;
+      margin-top: 3px;
+      font-weight: 600;
+    }
+
+    .print-checkbox {
+      display: inline-block;
+      width: 17px;
+      height: 17px;
+      border: 1.5px solid #334155;
+      border-radius: 3px;
+      background: #ffffff;
+      vertical-align: middle;
+    }
+
+    .print-notes-box {
+      margin-top: 14px;
+      padding: 10px 12px 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      background: #f8fafc;
+    }
+
+    .print-notes-title {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #334155;
+      margin-bottom: 4px;
+    }
+
+    .print-notes-line {
+      height: 21px;
+      border-bottom: 1px dashed #cbd5e1;
     }
 
     .print-footer-note {
-      margin-top: 16px;
-      padding-top: 12px;
+      margin-top: 14px;
+      padding-top: 10px;
       border-top: 1px solid #cbd5e1;
-      font-size: 11.5px;
+      font-size: 11px;
       color: #475569;
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
-      gap: 8px;
+      align-items: center;
+      gap: 8px 16px;
     }
 
-    .status-banner {
-      margin-top: 12px;
-      font-size: 13.5px;
-      color: var(--accent-emerald);
-      min-height: 20px;
+    .print-footer-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 600;
+      color: #0f172a;
+    }
+
+    .print-footer-icon {
+      width: 16px;
+      height: 16px;
+      border-radius: 4px;
+      display: block;
+    }
+
+    @media (max-width: 640px) {
+      .tool-card,
+      .print-sheet {
+        padding: 18px 14px;
+      }
+
+      .print-brand-right {
+        align-items: flex-start;
+        text-align: left;
+      }
+
+      .med-row-card {
+        padding: 14px 12px;
+      }
+
+      .med-btn-wrap {
+        width: 100%;
+        white-space: normal;
+        text-align: center;
+      }
+
+      .sheet-scroll-hint {
+        display: block;
+      }
     }
 
     @media print {
+      html,
       body {
         background: #ffffff !important;
-        color: #000000 !important;
+        background-image: none !important;
+        color: #0f172a !important;
+        min-height: 0 !important;
+        height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        overflow: visible !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
       }
 
+      body > *:not(main),
       header.navbar,
+      main#main > section.no-print,
+      main#main .no-print,
       .no-print,
+      .sheet-scroll-hint,
       footer.footer,
       aside.mobile-sticky-bar {
         display: none !important;
       }
 
       main#main,
-      .container,
-      section {
+      main#main > section:not(.no-print),
+      main#main .container,
+      .tool-shell {
+        display: block !important;
         padding: 0 !important;
         margin: 0 !important;
         max-width: 100% !important;
         width: 100% !important;
         background: #ffffff !important;
+        border: none !important;
       }
 
       .print-sheet {
         box-shadow: none !important;
         border: none !important;
+        border-radius: 0 !important;
         padding: 0 !important;
+        margin: 0 !important;
+        width: 100% !important;
+      }
+
+      .print-table-wrapper {
+        overflow: visible !important;
+      }
+
+      .print-table {
+        min-width: 0 !important;
+        width: 100% !important;
+        font-size: 11.5px;
+      }
+
+      .print-table thead {
+        display: table-header-group;
+      }
+
+      .print-table tr,
+      .print-notes-box,
+      .print-footer-note {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+    }
+
+    @media print and (orientation: portrait) {
+      @page {
+        margin: 10mm 10mm;
+      }
+
+      .print-table {
+        font-size: 10px !important;
+      }
+
+      .print-table th,
+      .print-table td {
+        padding: 5px 4px !important;
+      }
+
+      .print-table .day-col {
+        width: 28px !important;
+      }
+
+      .print-checkbox {
+        width: 13px !important;
+        height: 13px !important;
       }
     }
   </style>
@@ -331,6 +657,7 @@
         "@type": "WebApplication",
         "name": "MediFamily Printable Weekly Medication Schedule Tool",
         "url": "https://maslabs.app/tools/printable-medication-schedule/",
+        "inLanguage": "en",
         "applicationCategory": "HealthApplication",
         "operatingSystem": "Any web browser",
         "browserRequirements": "Requires JavaScript enabled for interactive row editing",
@@ -383,7 +710,7 @@
             "name": "How do I save the medication chart as a PDF?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Click the Print or Save as PDF button once your rows look right, then choose Save as PDF inside your browser print window."
+              "text": "Click the Print or Save as PDF button once your rows look right, then choose Save as PDF inside your browser print window. Landscape layout is preconfigured automatically."
             }
           }
         ]
@@ -429,20 +756,20 @@
   <!-- Header & Builder -->
   <section class="hero no-print" style="padding-top: 105px; padding-bottom: 36px;">
     <div class="container">
-      <nav aria-label="Breadcrumb" style="font-size: 13px; color: var(--text-muted); display: flex; align-items: center; gap: 8px; margin-bottom: 18px;">
+      <nav aria-label="Breadcrumb" style="font-size: 13px; color: var(--text-muted); display: flex; align-items: center; gap: 8px; margin-bottom: 18px; flex-wrap: wrap;">
         <a href="/" style="color: var(--text-secondary); text-decoration: none;">Home</a>
         <span>&rsaquo;</span>
         <span style="color: var(--primary-cyan);">Free Printable Medication Schedule</span>
       </nav>
       <div style="max-width: 820px;">
         <span class="hero-badge" style="margin-bottom: 14px; display: inline-flex; align-items: center; gap: 8px;">
-          <span>&#128424;</span> 100% Browser-Based &bull; Zero Uploads &bull; Save as PDF
+          <span>&#128424;</span> 100% Browser-Based &bull; Landscape PDF Ready &bull; Zero Uploads
         </span>
-        <h1 style="font-size: clamp(30px, 4.5vw, 46px); line-height: 1.15; margin-bottom: 14px; letter-spacing: -0.02em;">
+        <h1 style="font-size: clamp(28px, 4.5vw, 46px); line-height: 1.15; margin-bottom: 14px; letter-spacing: -0.02em;">
           Free Printable Weekly <span style="background: var(--gradient-hero); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Medication Schedule Generator</span>
         </h1>
         <p style="font-size: 16px; color: var(--text-secondary); line-height: 1.65;">
-          Build a clean weekly caregiver pill chart or refrigerator checklist and save it as a PDF or print it on paper. Everything stays inside your browser memory with zero accounts and zero server uploads.
+          Build a clean weekly caregiver pill chart or refrigerator checklist and save it as a landscape PDF or print it on paper. Everything stays inside your browser memory with zero accounts and zero server uploads.
         </p>
       </div>
     </div>
@@ -456,14 +783,18 @@
         <form id="scheduleForm" aria-labelledby="formHeading" novalidate>
           <h2 id="formHeading" style="font-size: 22px; margin-bottom: 18px;">1. Household &amp; Schedule Details</h2>
 
-          <div class="tool-grid-3">
+          <div class="tool-grid-2">
             <div class="field-group">
-              <label for="memberName">Family Member or Patient Label</label>
+              <label for="memberName">Family Member or Patient Name</label>
               <input type="text" id="memberName" name="member_name" class="tool-input" maxlength="80" placeholder="Example: Grandma Sarah" autocomplete="off">
             </div>
             <div class="field-group">
               <label for="weekLabel">Week Starting / Schedule Label</label>
-              <input type="text" id="weekLabel" name="week_label" class="tool-input" maxlength="60" placeholder="Example: Week of Dec 7, 2026" autocomplete="off">
+              <input type="text" id="weekLabel" name="week_label" class="tool-input" maxlength="60" placeholder="Example: Week Starting Monday" autocomplete="off">
+            </div>
+            <div class="field-group">
+              <label for="allergiesInput">Known Allergies (Optional)</label>
+              <input type="text" id="allergiesInput" name="allergies" class="tool-input" maxlength="90" placeholder="Example: Penicillin (or None)" autocomplete="off">
             </div>
             <div class="field-group">
               <label for="carePhone">Physician or Pharmacy Phone (Optional)</label>
@@ -476,10 +807,12 @@
 
           <div class="tool-actions">
             <button type="button" id="addRowBtn" class="tool-btn">+ Add Medication Row</button>
+            <button type="button" id="sortRowsBtn" class="tool-btn">Sort by Time of Day</button>
             <button type="button" id="loadExampleBtn" class="tool-btn">Load Example Schedule</button>
             <button type="button" id="clearAllBtn" class="tool-btn">Clear All</button>
             <button type="button" id="printScheduleBtn" class="tool-btn tool-btn-primary">Print / Save as PDF</button>
           </div>
+          <p class="tool-print-tip">Tip: Landscape layout is preconfigured. Enable <strong>Background graphics</strong> in your browser print dialog to include soft color timing badges.</p>
           <div id="toolStatus" class="status-banner" role="status" aria-live="polite"></div>
         </form>
       </div>
@@ -487,30 +820,34 @@
       <!-- Live Printable Preview -->
       <div class="print-sheet" id="printableArea">
         <div class="print-sheet-header">
-          <div>
-            <h2 style="font-size: 22px; color: #0f172a; margin: 0;">Weekly Medication Schedule &amp; Checklist</h2>
-            <div class="print-meta-line">
-              <strong>Member:</strong> <span id="previewMember">Household Member</span>
-              &nbsp;&bull;&nbsp;
-              <strong>Period:</strong> <span id="previewWeek">Weekly Routine</span>
+          <div class="print-brand-left">
+            <img src="/assets/medifamily-icon.png" alt="MediFamily App Icon" class="print-brand-icon" width="42" height="42">
+            <div style="min-width: 0;">
+              <h2 class="print-title">Weekly Medication Schedule &amp; Checklist</h2>
+              <div class="print-meta-line" style="display: flex; flex-wrap: wrap; gap: 3px 16px;">
+                <span><strong>Member:</strong> <span id="previewMember">Household Member</span></span>
+                <span><strong>Period:</strong> <span id="previewWeek">Weekly Routine</span></span>
+                <span style="white-space: nowrap;"><strong>Care Contact:</strong> <span id="previewPhone">Not listed</span></span>
+              </div>
             </div>
           </div>
-          <div style="text-align: right;">
-            <div class="print-meta-line"><strong>Care Contact:</strong> <span id="previewPhone">Not listed</span></div>
-            <div class="print-meta-line">Mark each day as doses are taken</div>
+          <div class="print-brand-right">
+            <div class="print-brand-mark">MediFamily &bull; Offline Family Health Organizer &bull; maslabs.app</div>
+            <div class="print-allergy-badge" id="previewAllergiesBox">Allergies: None listed</div>
           </div>
         </div>
 
+        <div class="sheet-scroll-hint" aria-hidden="true">Swipe horizontally to preview all 7 days &rarr;</div>
         <div tabindex="0" role="region" aria-labelledby="preview-table-caption" class="print-table-wrapper">
           <table class="print-table">
-            <caption id="preview-table-caption" style="text-align: left; font-size: 12px; color: #475569; margin-bottom: 8px;">
-              Weekly printable pill schedule generated locally in browser.
+            <caption id="preview-table-caption">
+              Weekly dose tracking checklist. Mark each box when taken.
             </caption>
             <thead>
               <tr>
-                <th scope="col">Medication &amp; Strength</th>
-                <th scope="col">Timing</th>
-                <th scope="col">Instructions</th>
+                <th scope="col">Medication &amp; Dose</th>
+                <th scope="col">Time</th>
+                <th scope="col">Purpose &amp; Instructions</th>
                 <th scope="col" class="day-col">Mon</th>
                 <th scope="col" class="day-col">Tue</th>
                 <th scope="col" class="day-col">Wed</th>
@@ -524,21 +861,30 @@
           </table>
         </div>
 
+        <div class="print-notes-box">
+          <div class="print-notes-title">Caregiver Notes, Refill Dates &amp; Doctor Questions</div>
+          <div class="print-notes-line"></div>
+          <div class="print-notes-line"></div>
+        </div>
+
         <div class="print-footer-note">
-          <span><strong>Disclaimer:</strong> Personal reference sheet entered manually by the user. Not medical advice or a clinical prescription record.</span>
-          <span>Prepared with MediFamily Printable Schedule Tool &bull; maslabs.app</span>
+          <span><strong>Disclaimer:</strong> Personal reference sheet entered manually. Not medical advice or a clinical prescription record.</span>
+          <span class="print-footer-brand">
+            <img src="/assets/medifamily-icon-nav.png" alt="MediFamily" class="print-footer-icon" width="16" height="16">
+            <span>MediFamily &bull; Automatic offline pill alarms on iPhone &amp; iPad &bull; maslabs.app</span>
+          </span>
         </div>
       </div>
 
       <!-- Non-Intrusive App Store Callout -->
       <div class="tool-card no-print" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px; border-color: rgba(6, 182, 212, 0.35);">
-        <div style="max-width: 680px;">
+        <div style="max-width: 680px; min-width: 0;">
           <h2 style="font-size: 22px; margin-bottom: 8px;">Want Automatic Offline Alarms on iPhone or iPad?</h2>
           <p style="color: var(--text-secondary); font-size: 14.5px; line-height: 1.6;">
             Paper charts work great on the fridge, and MediFamily brings the same zero-cloud privacy to your iPhone and iPad with lock-screen dose logging, multi-batch FEFO cabinet expiration alerts, multiple family profiles, and 1-tap doctor PDFs in 7 languages.
           </p>
         </div>
-        <a href="https://apps.apple.com/app/id6810080893?pt=128312089&ct=maslabs_tool_pillchart_cta&mt=8" class="btn-primary" style="display: inline-flex; align-items: center; gap: 10px; padding: 14px 26px; font-size: 15.5px; border-radius: var(--radius-full); text-decoration: none; white-space: nowrap;" target="_blank" rel="noopener noreferrer">
+        <a href="https://apps.apple.com/app/id6810080893?pt=128312089&ct=maslabs_tool_pillchart_cta&mt=8" class="btn-primary med-btn-wrap" style="padding: 14px 26px; font-size: 15.5px;" target="_blank" rel="noopener noreferrer">
           <span>Get MediFamily on App Store</span>
           <span>&rarr;</span>
         </a>
@@ -573,22 +919,25 @@
         </div>
 
         <div>
-          <h4 style="color: var(--text-primary); font-size: 14px; text-transform: uppercase; margin-bottom: 16px; letter-spacing: 0.05em;">Comparisons &amp; Guides</h4>
+          <h4 style="color: var(--text-primary); font-size: 14px; text-transform: uppercase; margin-bottom: 16px; letter-spacing: 0.05em;">Specialized Guides</h4>
           <ul style="list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 13.5px;">
-            <li><a href="/no-account-medication-tracker/" style="color: var(--text-muted); text-decoration: none;">No-Account Medication Tracker</a></li>
-            <li><a href="/ad-free-private-pill-reminder/" style="color: var(--text-muted); text-decoration: none;">Ad-Free Private Pill Reminder</a></li>
-            <li><a href="/multi-profile-family-pill-tracker/" style="color: var(--text-muted); text-decoration: none;">Multi-Profile Family Tracker</a></li>
+            <li><a href="/offline-medication-tracker/" style="color: var(--text-secondary); text-decoration: none;">Offline Medication Tracker</a></li>
+            <li><a href="/family-health-organizer/" style="color: var(--text-secondary); text-decoration: none;">Family Health Organizer</a></li>
+            <li><a href="/private-medical-records-vault/" style="color: var(--text-secondary); text-decoration: none;">Private Medical Vault</a></li>
+            <li><a href="/no-account-medication-tracker/" style="color: var(--text-secondary); text-decoration: none;">No-Account Medication Tracker</a></li>
+            <li><a href="/ad-free-private-pill-reminder/" style="color: var(--text-secondary); text-decoration: none;">Ad-Free Private Pill Reminder</a></li>
+            <li><a href="/multi-profile-family-pill-tracker/" style="color: var(--text-secondary); text-decoration: none;">Multi-Profile Family Tracker</a></li>
             <li><a href="/tools/printable-medication-schedule/" style="color: var(--primary-cyan); text-decoration: none;">Printable Pill Schedule Tool</a></li>
+            <li><a href="/press/" style="color: var(--text-secondary); text-decoration: none;">Press &amp; Media Kit</a></li>
           </ul>
         </div>
 
         <div>
-          <h4 style="color: var(--text-primary); font-size: 14px; text-transform: uppercase; margin-bottom: 16px; letter-spacing: 0.05em;">Legal &amp; Press</h4>
+          <h4 style="color: var(--text-primary); font-size: 14px; text-transform: uppercase; margin-bottom: 16px; letter-spacing: 0.05em;">Legal &amp; Support</h4>
           <ul style="list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 13.5px;">
-            <li><a href="/press/" style="color: var(--text-muted); text-decoration: none;">Press &amp; Media Kit</a></li>
-            <li><a href="/privacy.html" style="color: var(--text-muted); text-decoration: none;">Privacy Policy</a></li>
-            <li><a href="/terms.html" style="color: var(--text-muted); text-decoration: none;">Terms of Service</a></li>
-            <li><a href="mailto:support@maslabs.app" style="color: var(--text-muted); text-decoration: none;">support@maslabs.app</a></li>
+            <li><a href="/privacy.html" style="color: var(--text-secondary); text-decoration: none;">Privacy Policy</a></li>
+            <li><a href="/terms.html" style="color: var(--text-secondary); text-decoration: none;">Terms of Service</a></li>
+            <li><a href="mailto:support@maslabs.app" style="color: var(--text-secondary); text-decoration: none;">support@maslabs.app</a></li>
           </ul>
         </div>
       </div>
@@ -624,15 +973,32 @@
   <script src="/script.js?v=279.1" defer></script>
   <script>
     (function () {
-      const TIME_OPTIONS = ['Morning', 'Noon', 'Evening', 'Bedtime'];
+      const TIME_OPTIONS = ['Morning', 'Noon', 'Evening', 'Bedtime', 'As Needed'];
+      const TIME_BADGE_MAP = {
+        'Morning': 'timing-morning',
+        'Noon': 'timing-noon',
+        'Evening': 'timing-evening',
+        'Bedtime': 'timing-bedtime',
+        'As Needed': 'timing-prn'
+      };
+      const TIME_ORDER_MAP = {
+        'Morning': 0,
+        'Noon': 1,
+        'Evening': 2,
+        'Bedtime': 3,
+        'As Needed': 4
+      };
+
       const medRowsContainer = document.getElementById('medRowsContainer');
       const previewBody = document.getElementById('previewTableBody');
       const memberInput = document.getElementById('memberName');
       const weekInput = document.getElementById('weekLabel');
+      const allergiesInput = document.getElementById('allergiesInput');
       const phoneInput = document.getElementById('carePhone');
       const previewMember = document.getElementById('previewMember');
       const previewWeek = document.getElementById('previewWeek');
       const previewPhone = document.getElementById('previewPhone');
+      const previewAllergiesBox = document.getElementById('previewAllergiesBox');
       const statusBanner = document.getElementById('toolStatus');
 
       let rowCounter = 0;
@@ -641,10 +1007,29 @@
         statusBanner.textContent = msg;
       }
 
+      function buildDayCell() {
+        const td = document.createElement('td');
+        td.className = 'day-col';
+        const box = document.createElement('span');
+        box.className = 'print-checkbox';
+        box.setAttribute('aria-hidden', 'true');
+        td.appendChild(box);
+        return td;
+      }
+
       function renderPreview() {
         previewMember.textContent = memberInput.value.trim() || 'Household Member';
         previewWeek.textContent = weekInput.value.trim() || 'Weekly Routine';
         previewPhone.textContent = phoneInput.value.trim() || 'Not listed';
+
+        const allergyVal = allergiesInput.value.trim();
+        if (allergyVal && allergyVal.toLowerCase() !== 'none') {
+          previewAllergiesBox.textContent = 'Allergies: ' + allergyVal;
+          previewAllergiesBox.classList.add('has-allergies');
+        } else {
+          previewAllergiesBox.textContent = allergyVal ? 'Allergies: None' : 'Allergies: None listed';
+          previewAllergiesBox.classList.remove('has-allergies');
+        }
 
         while (previewBody.firstChild) {
           previewBody.removeChild(previewBody.firstChild);
@@ -656,40 +1041,61 @@
         cards.forEach(function (card) {
           const nameVal = card.querySelector('.med-name-input').value.trim();
           const doseVal = card.querySelector('.med-dose-input').value.trim();
+          const exactTimeVal = card.querySelector('.med-exact-time-input').value.trim();
           const noteVal = card.querySelector('.med-note-input').value.trim();
           const checkedTimes = [];
           card.querySelectorAll('.med-time-checkbox:checked').forEach(function (cb) {
             checkedTimes.push(cb.value);
           });
 
-          if (!nameVal && !doseVal && !noteVal && checkedTimes.length === 0) {
+          if (!nameVal && !doseVal && !exactTimeVal && !noteVal && checkedTimes.length === 0) {
             return;
           }
 
-          renderedCount += 1;
-          const tr = document.createElement('tr');
+          // Expand each checked time of day into its own printable check row so caregivers can track Morning and Evening separately.
+          const slotsToRender = checkedTimes.length > 0 ? checkedTimes : ['As scheduled'];
 
-          const thName = document.createElement('th');
-          thName.scope = 'row';
-          thName.textContent = nameVal ? (doseVal ? nameVal + ' (' + doseVal + ')' : nameVal) : (doseVal || 'Medication');
-          tr.appendChild(thName);
+          slotsToRender.forEach(function (slotName) {
+            renderedCount += 1;
+            const tr = document.createElement('tr');
 
-          const tdTime = document.createElement('td');
-          tdTime.textContent = checkedTimes.length > 0 ? checkedTimes.join(', ') : 'As scheduled';
-          tr.appendChild(tdTime);
+            const thName = document.createElement('th');
+            thName.scope = 'row';
+            const nameSpan = document.createElement('span');
+            nameSpan.className = 'print-med-name';
+            nameSpan.textContent = nameVal || 'Medication';
+            thName.appendChild(nameSpan);
+            if (doseVal) {
+              const doseSpan = document.createElement('span');
+              doseSpan.className = 'print-med-dose';
+              doseSpan.textContent = doseVal;
+              thName.appendChild(doseSpan);
+            }
+            tr.appendChild(thName);
 
-          const tdNote = document.createElement('td');
-          tdNote.textContent = noteVal || 'Standard routine';
-          tr.appendChild(tdNote);
+            const tdTime = document.createElement('td');
+            const badge = document.createElement('span');
+            badge.className = 'timing-badge ' + (TIME_BADGE_MAP[slotName] || 'timing-default');
+            badge.textContent = slotName;
+            tdTime.appendChild(badge);
+            if (exactTimeVal) {
+              const timeNote = document.createElement('span');
+              timeNote.className = 'exact-time-note';
+              timeNote.textContent = exactTimeVal;
+              tdTime.appendChild(timeNote);
+            }
+            tr.appendChild(tdTime);
 
-          for (let d = 0; d < 7; d += 1) {
-            const tdDay = document.createElement('td');
-            tdDay.className = 'day-col';
-            tdDay.textContent = '\u2610';
-            tr.appendChild(tdDay);
-          }
+            const tdNote = document.createElement('td');
+            tdNote.textContent = noteVal || 'Standard routine';
+            tr.appendChild(tdNote);
 
-          previewBody.appendChild(tr);
+            for (let d = 0; d < 7; d += 1) {
+              tr.appendChild(buildDayCell());
+            }
+
+            previewBody.appendChild(tr);
+          });
         });
 
         if (renderedCount === 0) {
@@ -698,13 +1104,28 @@
           emptyCell.colSpan = 10;
           emptyCell.textContent = 'Add at least one medication above or click Load Example Schedule to populate your printable chart.';
           emptyCell.style.textAlign = 'center';
-          emptyCell.style.color = '#64748b';
+          emptyCell.style.color = '#475569';
+          emptyCell.style.padding = '18px 12px';
           emptyRow.appendChild(emptyCell);
           previewBody.appendChild(emptyRow);
         }
       }
 
-      function createMedRow(prefill) {
+      function readCardState(card) {
+        const checkedTimes = [];
+        card.querySelectorAll('.med-time-checkbox:checked').forEach(function (cb) {
+          checkedTimes.push(cb.value);
+        });
+        return {
+          name: card.querySelector('.med-name-input').value,
+          dose: card.querySelector('.med-dose-input').value,
+          exactTime: card.querySelector('.med-exact-time-input').value,
+          note: card.querySelector('.med-note-input').value,
+          times: checkedTimes
+        };
+      }
+
+      function createMedRow(prefill, insertAfterNode) {
         rowCounter += 1;
         const idx = rowCounter;
         const card = document.createElement('div');
@@ -740,36 +1161,53 @@
         doseInput.name = 'med_dose_' + idx;
         doseInput.className = 'tool-input med-dose-input';
         doseInput.maxLength = 50;
-        doseInput.placeholder = 'Example: 1 tablet (1000 IU)';
+        doseInput.placeholder = 'Example: 10 mg, 1 tablet';
         doseInput.value = prefill && prefill.dose ? prefill.dose : '';
         doseGroup.appendChild(doseLabel);
         doseGroup.appendChild(doseInput);
+
+        const exactGroup = document.createElement('div');
+        exactGroup.className = 'field-group';
+        const exactLabel = document.createElement('label');
+        exactLabel.htmlFor = 'med-exact-' + idx;
+        exactLabel.textContent = 'Exact Time (Optional)';
+        const exactInput = document.createElement('input');
+        exactInput.type = 'text';
+        exactInput.id = 'med-exact-' + idx;
+        exactInput.name = 'med_exact_' + idx;
+        exactInput.className = 'tool-input med-exact-time-input';
+        exactInput.maxLength = 30;
+        exactInput.placeholder = 'Example: 8:00 AM';
+        exactInput.value = prefill && prefill.exactTime ? prefill.exactTime : '';
+        exactGroup.appendChild(exactLabel);
+        exactGroup.appendChild(exactInput);
 
         const noteGroup = document.createElement('div');
         noteGroup.className = 'field-group';
         const noteLabel = document.createElement('label');
         noteLabel.htmlFor = 'med-note-' + idx;
-        noteLabel.textContent = 'Caregiver Note (Optional)';
+        noteLabel.textContent = 'Purpose or Instructions';
         const noteInput = document.createElement('input');
         noteInput.type = 'text';
         noteInput.id = 'med-note-' + idx;
         noteInput.name = 'med_note_' + idx;
         noteInput.className = 'tool-input med-note-input';
-        noteInput.maxLength = 80;
-        noteInput.placeholder = 'Example: Take with breakfast';
+        noteInput.maxLength = 90;
+        noteInput.placeholder = 'Example: Blood pressure - take with food';
         noteInput.value = prefill && prefill.note ? prefill.note : '';
         noteGroup.appendChild(noteLabel);
         noteGroup.appendChild(noteInput);
 
         fieldsWrap.appendChild(nameGroup);
         fieldsWrap.appendChild(doseGroup);
+        fieldsWrap.appendChild(exactGroup);
         fieldsWrap.appendChild(noteGroup);
         card.appendChild(fieldsWrap);
 
         const fieldset = document.createElement('fieldset');
         fieldset.className = 'med-times-fieldset';
         const legend = document.createElement('legend');
-        legend.textContent = 'Daily Timing';
+        legend.textContent = 'Daily Timing (Multiple checks create separate check-off rows)';
         fieldset.appendChild(legend);
 
         const checksWrap = document.createElement('div');
@@ -792,6 +1230,42 @@
         fieldset.appendChild(checksWrap);
         card.appendChild(fieldset);
 
+        const cardActions = document.createElement('div');
+        cardActions.className = 'med-card-actions';
+
+        const upBtn = document.createElement('button');
+        upBtn.type = 'button';
+        upBtn.className = 'tool-btn-sm';
+        upBtn.textContent = '\u2191 Move Up';
+        upBtn.addEventListener('click', function () {
+          if (card.previousElementSibling) {
+            medRowsContainer.insertBefore(card, card.previousElementSibling);
+            renderPreview();
+            announce('Moved medication row up.');
+          }
+        });
+
+        const downBtn = document.createElement('button');
+        downBtn.type = 'button';
+        downBtn.className = 'tool-btn-sm';
+        downBtn.textContent = '\u2193 Move Down';
+        downBtn.addEventListener('click', function () {
+          if (card.nextElementSibling) {
+            medRowsContainer.insertBefore(card.nextElementSibling, card);
+            renderPreview();
+            announce('Moved medication row down.');
+          }
+        });
+
+        const dupBtn = document.createElement('button');
+        dupBtn.type = 'button';
+        dupBtn.className = 'tool-btn-sm';
+        dupBtn.textContent = 'Duplicate';
+        dupBtn.addEventListener('click', function () {
+          createMedRow(readCardState(card), card);
+          announce('Duplicated medication row.');
+        });
+
         const removeBtn = document.createElement('button');
         removeBtn.type = 'button';
         removeBtn.className = 'tool-btn-danger';
@@ -801,14 +1275,43 @@
           renderPreview();
           announce('Medication row removed.');
         });
-        card.appendChild(removeBtn);
 
-        [nameInput, doseInput, noteInput].forEach(function (inp) {
+        cardActions.appendChild(upBtn);
+        cardActions.appendChild(downBtn);
+        cardActions.appendChild(dupBtn);
+        cardActions.appendChild(removeBtn);
+        card.appendChild(cardActions);
+
+        [nameInput, doseInput, exactInput, noteInput].forEach(function (inp) {
           inp.addEventListener('input', renderPreview);
         });
 
-        medRowsContainer.appendChild(card);
+        if (insertAfterNode && insertAfterNode.parentNode === medRowsContainer) {
+          medRowsContainer.insertBefore(card, insertAfterNode.nextSibling);
+        } else {
+          medRowsContainer.appendChild(card);
+        }
         renderPreview();
+      }
+
+      function sortRowsByTime() {
+        const cards = Array.prototype.slice.call(medRowsContainer.querySelectorAll('.med-row-card'));
+        cards.sort(function (a, b) {
+          function rank(card) {
+            let best = 99;
+            card.querySelectorAll('.med-time-checkbox:checked').forEach(function (cb) {
+              const r = Object.prototype.hasOwnProperty.call(TIME_ORDER_MAP, cb.value) ? TIME_ORDER_MAP[cb.value] : 98;
+              if (r < best) best = r;
+            });
+            return best;
+          }
+          return rank(a) - rank(b);
+        });
+        cards.forEach(function (c) {
+          medRowsContainer.appendChild(c);
+        });
+        renderPreview();
+        announce('Sorted medication rows by time of day.');
       }
 
       function loadExample() {
@@ -817,23 +1320,27 @@
         }
         memberInput.value = 'Dad (Sample Schedule)';
         weekInput.value = 'Week Starting Monday';
+        allergiesInput.value = 'Penicillin (Sample)';
         phoneInput.value = '(555) 010-2400';
 
         createMedRow({
           name: 'Morning Blood Pressure Tablet',
           dose: '1 tablet',
+          exactTime: '8:00 AM',
           note: 'Take with a full glass of water',
           times: ['Morning']
         });
         createMedRow({
           name: 'Vitamin D3 Supplement',
           dose: '1000 IU softgel',
-          note: 'Take after breakfast',
-          times: ['Morning']
+          exactTime: '12:30 PM',
+          note: 'Take after lunch',
+          times: ['Noon']
         });
         createMedRow({
           name: 'Evening Lipid Tablet',
           dose: '1 tablet',
+          exactTime: '9:30 PM',
           note: 'Take before sleep',
           times: ['Bedtime']
         });
@@ -843,6 +1350,7 @@
       function clearAll() {
         memberInput.value = '';
         weekInput.value = '';
+        allergiesInput.value = '';
         phoneInput.value = '';
         while (medRowsContainer.firstChild) {
           medRowsContainer.removeChild(medRowsContainer.firstChild);
@@ -851,7 +1359,7 @@
         announce('Cleared schedule form.');
       }
 
-      [memberInput, weekInput, phoneInput].forEach(function (inp) {
+      [memberInput, weekInput, allergiesInput, phoneInput].forEach(function (inp) {
         inp.addEventListener('input', renderPreview);
       });
 
@@ -859,6 +1367,7 @@
         createMedRow(null);
         announce('Added a blank medication row.');
       });
+      document.getElementById('sortRowsBtn').addEventListener('click', sortRowsByTime);
       document.getElementById('loadExampleBtn').addEventListener('click', loadExample);
       document.getElementById('clearAllBtn').addEventListener('click', clearAll);
       document.getElementById('printScheduleBtn').addEventListener('click', function () {

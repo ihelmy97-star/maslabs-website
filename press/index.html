@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>MediFamily Press &amp; Media Kit | MAS Labs</title>
-  <meta name="description" content="Official press kit, product fact sheet, high-resolution icons, and editorial review contact for MediFamily by MAS Labs, the 100% offline family health organizer for iOS and iPadOS.">
+  <meta name="description" content="Official press kit, product fact sheet, high-resolution icons, and editorial review contact for MediFamily, the 100% offline family health organizer for iOS.">
   <meta name="author" content="MAS Labs">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="canonical" href="https://maslabs.app/press/">
@@ -35,7 +35,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="/styles.css?v=279.0">
+  <link rel="stylesheet" href="/styles.css?v=280.0">
 
   <!-- Schema.org Structured Data -->
   <script type="application/ld+json">
@@ -131,7 +131,8 @@
   <section style="padding: 48px 0; background: var(--bg-secondary); border-top: 1px solid var(--border-glass); border-bottom: 1px solid var(--border-glass);">
     <div class="container" style="max-width: 920px;">
       <h2 style="font-size: 28px; margin-bottom: 20px;">Verified Product Fact Sheet</h2>
-      <div tabindex="0" role="region" aria-labelledby="factsheet-caption" class="table-wrapper" style="overflow-x: auto; max-inline-size: 100%;">
+      <div class="table-scroll-hint" aria-hidden="true">Swipe horizontally to view full table &rarr;</div>
+      <div tabindex="0" role="region" aria-labelledby="factsheet-caption" class="table-responsive">
         <table style="width: 100%; border-collapse: collapse; text-align: left; background: var(--bg-card); border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--border-glass); font-size: 14px;">
           <caption id="factsheet-caption" style="text-align: left; padding: 0 0 12px 0; color: var(--text-muted); font-size: 13px;">
             Product facts accurate as of v25.1.0 Build 279 in December 2026.
@@ -163,7 +164,7 @@
             </tr>
             <tr>
               <th scope="row" style="padding: 14px 20px; color: var(--text-primary);">Privacy &amp; Security</th>
-              <td style="padding: 14px 20px; color: var(--text-secondary);">100% offline local storage, zero account requirement, zero ads, optional AES-256-CBC and PBKDF2 encrypted `.medifamily` backup and `.medifamilyprofile` caregiver transfer archives</td>
+              <td style="padding: 14px 20px; color: var(--text-secondary);">100% offline local storage, zero account requirement, zero ads, optional AES-256-CBC and PBKDF2 encrypted <code>.medifamily</code> backup and <code>.medifamilyprofile</code> caregiver transfer archives</td>
             </tr>
           </tbody>
         </table>
@@ -199,6 +200,56 @@
   <!-- Footer -->
   <footer class="footer">
     <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="logo" style="margin-bottom: 14px;">
+            <picture class="brand-picture">
+              <source srcset="/assets/branding/mas_labs_horizontal_lockup_nav.webp?v=276.1" type="image/webp">
+              <img src="/assets/branding/mas_labs_horizontal_lockup_nav.png?v=276.1" alt="MAS Labs" class="footer-brand-lockup" width="95" height="34" loading="lazy" decoding="async">
+            </picture>
+            <span class="nav-brand-divider" style="font-size: 16px;">/</span>
+            <span class="nav-product-group">
+              <picture class="brand-picture">
+                <source srcset="/assets/medifamily-icon-nav.webp" type="image/webp">
+                <img src="/assets/medifamily-icon-nav.png" alt="MediFamily App Icon" class="footer-app-icon" width="24" height="24" loading="lazy" decoding="async">
+              </picture>
+              <span class="nav-product-tag" style="font-size: 14px;">MediFamily</span>
+            </span>
+          </div>
+          <p style="color: var(--text-muted); font-size: 13.5px; line-height: 1.6; max-width: 340px;">
+            The 100% on-device private family health organizer, pill reminder, and encrypted records vault. Zero cloud tracking.
+          </p>
+        </div>
+
+        <div>
+          <h4 style="color: var(--text-primary); font-size: 14px; text-transform: uppercase; margin-bottom: 16px; letter-spacing: 0.05em;">Specialized Guides</h4>
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 13.5px;">
+            <li><a href="/offline-medication-tracker/" style="color: var(--text-secondary); text-decoration: none;">Offline Medication Tracker</a></li>
+            <li><a href="/family-health-organizer/" style="color: var(--text-secondary); text-decoration: none;">Family Health Organizer</a></li>
+            <li><a href="/private-medical-records-vault/" style="color: var(--text-secondary); text-decoration: none;">Private Records Vault</a></li>
+            <li><a href="/no-account-medication-tracker/" style="color: var(--text-secondary); text-decoration: none;">No-Account Medication Tracker</a></li>
+            <li><a href="/ad-free-private-pill-reminder/" style="color: var(--text-secondary); text-decoration: none;">Ad-Free Private Pill Reminder</a></li>
+            <li><a href="/multi-profile-family-pill-tracker/" style="color: var(--text-secondary); text-decoration: none;">Multi-Profile Family Tracker</a></li>
+            <li><a href="/tools/printable-medication-schedule/" style="color: var(--text-secondary); text-decoration: none;">Printable Pill Schedule Tool</a></li>
+            <li><a href="/press/" style="color: var(--primary-cyan); text-decoration: none;">Press &amp; Media Kit</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 style="color: var(--text-primary); font-size: 14px; text-transform: uppercase; margin-bottom: 16px; letter-spacing: 0.05em;">Legal &amp; Support</h4>
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 13.5px;">
+            <li><a href="/privacy.html" style="color: var(--text-secondary); text-decoration: none;">Privacy Policy</a></li>
+            <li><a href="/terms.html" style="color: var(--text-secondary); text-decoration: none;">Terms of Service</a></li>
+            <li><a href="mailto:info@maslabs.app" style="color: var(--text-secondary); text-decoration: none;">info@maslabs.app</a></li>
+            <li><a href="mailto:support@maslabs.app" style="color: var(--text-secondary); text-decoration: none;">support@maslabs.app</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="margin-top: 32px; padding: 18px 24px; background: rgba(255, 255, 255, 0.02); border: 1px solid var(--border-glass); border-radius: var(--radius-md); font-size: 12.5px; line-height: 1.6; color: var(--text-muted); text-align: center;">
+        <strong>Consumer Non-Medical Disclaimer:</strong> MediFamily is a personal household organizer and daily routine reminder utility. It is not a medical device, does not diagnose, treat, cure, or prevent any medical condition, and does not provide clinical advice or drug dosage calculations. All vital signs are manually recorded by the user from their own home measurement equipment.
+      </div>
+
       <div class="footer-bottom">
         <div>&copy; 2026 MAS Labs. All rights reserved. MediFamily&trade; is a trademark of MAS Labs.</div>
         <div style="display: flex; gap: 20px;">

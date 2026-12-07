@@ -9,8 +9,8 @@
   --bg-glass: rgba(15, 23, 42, 0.75);
   
   --text-primary: #f8fafc;
-  --text-secondary: #94a3b8;
-  --text-muted: #64748b;
+  --text-secondary: #a8b8ce;
+  --text-muted: #8899b0;
   
   --primary-blue: #0284c7;
   --primary-cyan: #06b6d4;
@@ -242,7 +242,7 @@ picture.brand-picture {
 
 .footer-brand-lockup {
   height: 34px !important;
-  width: auto !important;
+  width: 95px !important;
   max-width: 108px !important;
   min-width: unset !important;
   min-height: unset !important;
@@ -300,6 +300,33 @@ picture.brand-picture {
   color: #ffffff !important;
   border-color: var(--primary-blue);
   box-shadow: var(--shadow-glow);
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: var(--gradient-hero);
+  color: #ffffff;
+  font-weight: 700;
+  border: none;
+  border-radius: var(--radius-full);
+  box-shadow: 0 8px 24px rgba(6, 182, 212, 0.3);
+  text-decoration: none;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(6, 182, 212, 0.45);
+  color: #ffffff;
+}
+
+.btn-primary:focus-visible {
+  outline: 3px solid var(--primary-cyan);
+  outline-offset: 3px;
 }
 
 .mobile-menu-btn {
@@ -514,7 +541,7 @@ picture.brand-picture {
   text-transform: uppercase;
   letter-spacing: 1.5px;
   margin-bottom: 12px;
-  display: block;
+  display: inline-block;
 }
 
 .section-title {
@@ -862,9 +889,18 @@ picture.brand-picture {
 
 .footer-grid {
   display: grid;
-  grid-template-columns: 2fr 1fr 1fr 1.2fr;
+  grid-template-columns: 1.8fr 1fr 1fr;
   gap: 32px;
   margin-bottom: 40px;
+}
+
+.footer-grid:has(> :nth-child(4):last-child) {
+  grid-template-columns: 1.8fr 1fr 1.15fr 1.15fr;
+}
+
+.footer-grid:has(> :nth-child(5)) {
+  grid-template-columns: 1.6fr 0.9fr 1.35fr 0.95fr 1.15fr;
+  gap: 28px;
 }
 
 .footer-col h4 {
@@ -1199,10 +1235,10 @@ picture.brand-picture {
   font-size: 13px;
   color: var(--text-secondary);
   margin-bottom: 11px;
-  line-height: 1.4;
-  display: flex;
-  align-items: flex-start;
-  gap: 8px;
+  line-height: 1.45;
+  display: block;
+  position: relative;
+  padding-left: 22px;
 }
 
 .pricing-features-list li strong {
@@ -1214,6 +1250,12 @@ picture.brand-picture {
   font-weight: 800;
   font-size: 13px;
   flex-shrink: 0;
+}
+
+.pricing-features-list li .check-icon {
+  position: absolute;
+  left: 0;
+  top: 1px;
 }
 
 .gold-check {
@@ -1418,7 +1460,7 @@ picture.brand-picture {
     top: 100%;
     left: 0;
     right: 0;
-    background: rgba(15, 23, 42, 0.98);
+    background: #0f172a;
     padding: 24px;
     gap: 16px;
     backdrop-filter: blur(16px);
@@ -1448,10 +1490,22 @@ picture.brand-picture {
   .pledge-grid { grid-template-columns: repeat(2, 1fr); }
   .security-grid { grid-template-columns: 1fr; }
   .contact-grid { grid-template-columns: 1fr; }
-  .footer-grid { grid-template-columns: 1fr; }
+  .footer-grid,
+  .footer-grid:has(> :nth-child(4):last-child),
+  .footer-grid:has(> :nth-child(5)) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 768px) {
+  .footer-grid,
+  .footer-grid:has(> :nth-child(4):last-child),
+  .footer-grid:has(> :nth-child(5)) {
+    grid-template-columns: 1fr;
+  }
+  .table-scroll-hint {
+    display: block;
+  }
   .hero { padding: 130px 0 60px; }
   .hero-title { font-size: 34px; }
   .hero-subtitle { font-size: 16px; }
@@ -2209,6 +2263,46 @@ picture.brand-picture {
 /* ==========================================================================
    Competitor Comparison Table (Rule 28/29 Viewport Shield)
    ========================================================================== */
+.table-responsive {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  max-width: 100%;
+  border-radius: var(--radius-lg);
+}
+
+.table-responsive table caption {
+  padding: 14px 18px !important;
+  text-align: left;
+}
+
+.table-scroll-hint {
+  display: none;
+  font-size: 12.5px;
+  color: var(--text-secondary);
+  margin-top: 18px;
+  margin-bottom: 8px;
+  text-align: right;
+}
+
+@media (max-width: 768px) {
+  .table-scroll-hint {
+    display: block;
+  }
+}
+
+@media (max-width: 360px) {
+  .sticky-bar-content {
+    gap: 8px;
+  }
+  .sticky-btn {
+    padding: 7px 10px;
+    font-size: 11.5px;
+  }
+  .sticky-subtitle {
+    font-size: 10px;
+  }
+}
+
 .comparison-table-wrapper {
   width: 100%;
   overflow-x: auto;

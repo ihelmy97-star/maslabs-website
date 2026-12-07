@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
   
-  <link rel="stylesheet" href="/styles.css?v=276.2">
+  <link rel="stylesheet" href="/styles.css?v=280.0">
   <style>
     .video-card {
       background: var(--bg-glass);
@@ -28,6 +28,7 @@
       margin-bottom: 36px;
       backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
+      min-width: 0;
     }
     .video-responsive-wrapper {
       position: relative;
@@ -94,10 +95,11 @@
       margin-top: 28px;
       border-top: 1px solid var(--border-glass);
       padding-top: 24px;
+      min-width: 0;
     }
     .chapter-list {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
       gap: 12px;
       margin-top: 16px;
     }
@@ -109,6 +111,11 @@
       display: flex;
       align-items: flex-start;
       gap: 12px;
+      min-width: 0;
+    }
+    .chapter-item > div {
+      min-width: 0;
+      overflow-wrap: break-word;
     }
     .timestamp-badge {
       background: rgba(6, 182, 212, 0.15);
@@ -134,7 +141,7 @@
     }
     .compliance-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
       gap: 20px;
       margin-top: 24px;
     }
@@ -143,19 +150,28 @@
       border: 1px solid var(--border-glass);
       border-radius: var(--radius-md);
       padding: 20px;
+      min-width: 0;
     }
     .compliance-card h3 {
       font-size: 16px;
       margin-bottom: 8px;
       color: var(--primary-cyan);
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       gap: 8px;
     }
     .compliance-card p {
       font-size: 13px;
       color: var(--text-secondary);
       line-height: 1.5;
+    }
+    @media (max-width: 640px) {
+      .legal-container {
+        padding: 18px 14px !important;
+      }
+      .video-card {
+        padding: 16px 14px;
+      }
     }
   </style>
 </head>
@@ -186,6 +202,8 @@
         <li><a href="terms.html">Terms of Use</a></li>
         <li><a href="/#contact" class="btn-nav">Contact Us</a></li>
       </ul>
+
+      <button class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
     </div>
   </header>
 
@@ -195,7 +213,7 @@
       <!-- Title & Header -->
       <div style="text-align: center; margin-bottom: 36px;">
         <span class="section-tag" style="background: rgba(6, 182, 212, 0.15); color: var(--primary-cyan); border: 1px solid rgba(6, 182, 212, 0.3); padding: 4px 14px; border-radius: 20px; font-size: 12px; font-weight: 600; text-transform: uppercase;">Apple App Review Certification</span>
-        <h1 style="font-size: 36px; margin-top: 12px; margin-bottom: 12px;">App Review Demonstration</h1>
+        <h1 style="font-size: clamp(24px, 6vw, 36px); line-height: 1.2; overflow-wrap: break-word; margin-top: 12px; margin-bottom: 12px;">App Review Demonstration</h1>
         <p style="color: var(--text-secondary); font-size: 14px;">
           <strong>iOS App Version:</strong> 24.9.7 (Build 273) &bull; <strong>Submission ID:</strong> <code>123e9897-58d5-4032-88ab-07be8232174c</code> &bull; <strong>Guideline:</strong> 2.1 Information Needed
         </p>
@@ -341,32 +359,32 @@
 
         <div class="compliance-grid">
           <div class="compliance-card">
-            <h3>🔒 Zero-Knowledge & Serverless</h3>
+            <h3><span aria-hidden="true">🔒</span><span>Zero-Knowledge & Serverless</span></h3>
             <p>MediFamily requires <strong>no account creation, no login, and no passwords</strong>. All health records, medications, and vitals are stored strictly in the local sandboxed device file system with AES-256 encryption.</p>
           </div>
 
           <div class="compliance-card">
-            <h3>🗑️ Account Deletion (Guideline 5.1.1(v))</h3>
+            <h3><span aria-hidden="true">🗑️</span><span>Account Deletion (Guideline 5.1.1(v))</span></h3>
             <p>Because user identity is not stored on remote servers, account deletion is achieved via <strong>1-tap Local Profile Deletion</strong>. Deleting a profile completely and permanently purges all associated records with zero cloud trace.</p>
           </div>
 
           <div class="compliance-card">
-            <h3>🚫 Zero User-Generated Content (UGC)</h3>
+            <h3><span aria-hidden="true">🚫</span><span>Zero User-Generated Content (UGC)</span></h3>
             <p>MediFamily is a <strong>private household utility</strong>. There are no social feeds, public forums, user-to-user messaging, or public sharing features. Therefore, UGC reporting and blocking mechanisms (Guideline 1.2) do not apply.</p>
           </div>
 
           <div class="compliance-card">
-            <h3>💳 100% Native Apple StoreKit 2</h3>
+            <h3><span aria-hidden="true">💳</span><span>100% Native Apple StoreKit 2</span></h3>
             <p>All monetization is handled natively through Apple In-App Purchase (StoreKit 2). MediFamily offers Monthly ($5.99), Annual ($49.99), and Lifetime ($99.99) tiers, with full "Restore Purchases" support.</p>
           </div>
 
           <div class="compliance-card">
-            <h3>🩺 Non-SaMD Health Organizer</h3>
+            <h3><span aria-hidden="true">🩺</span><span>Non-SaMD Health Organizer</span></h3>
             <p>MediFamily is an <strong>informational scheduling and wellness tool</strong>. It is NOT a Software as a Medical Device (SaMD) under FDA, EU MDR, or UK MHRA regulations, and does not provide clinical diagnoses or treatment advice.</p>
           </div>
 
           <div class="compliance-card">
-            <h3>🌍 100% Global Feature Parity</h3>
+            <h3><span aria-hidden="true">🌍</span><span>100% Global Feature Parity</span></h3>
             <p>MediFamily functions identically across all 175 App Store countries and regions worldwide with zero geofencing, regional locks, or regional content variances.</p>
           </div>
         </div>
@@ -385,7 +403,7 @@
     </div>
   </footer>
 
-  <script src="/script.js?v=276.2" defer></script>
+  <script src="/script.js?v=279.1" defer></script>
 
 </body>
 </html>
