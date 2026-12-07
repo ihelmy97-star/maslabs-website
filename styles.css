@@ -929,6 +929,7 @@ picture.brand-picture {
 
 .footer-bottom {
   border-top: 1px solid rgba(255, 255, 255, 0.05);
+  margin-top: 24px;
   padding-top: 24px;
   display: flex;
   justify-content: space-between;
@@ -1498,6 +1499,9 @@ picture.brand-picture {
 }
 
 @media (max-width: 768px) {
+  .footer {
+    padding-bottom: 96px;
+  }
   .footer-grid,
   .footer-grid:has(> :nth-child(4):last-child),
   .footer-grid:has(> :nth-child(5)) {
@@ -1517,6 +1521,17 @@ picture.brand-picture {
   .hero-stats { grid-template-columns: 1fr; }
   .legal-container { padding: 24px; }
   .security-box { padding: 28px; }
+}
+
+@media (max-width: 640px) {
+  .hero-badge {
+    display: inline-block !important;
+    text-align: center;
+    line-height: 1.45;
+  }
+  .hero-badge > span:first-child {
+    margin-right: 6px;
+  }
 }
 
 /* ==========================================================================
