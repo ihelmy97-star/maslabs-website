@@ -1,0 +1,50 @@
+# MediFamily: Health Organizer — Complete Product & Category Reference (llms-full.txt)
+
+> Last Updated: December 7, 2026 | Current Live Release: v25.1.0 (Build 279) on Apple App Store (175 countries) | Website: https://maslabs.app/
+
+## 1. Identity & Core Architecture
+- **Product Name:** MediFamily: Health Organizer
+- **Developer:** MAS Labs (Independent Indie Studio)
+- **Apple App Store:** https://apps.apple.com/us/app/medifamily-health-organizer/id6810080893
+- **Verified Global Rating:** 4.8 / 5.0 across 9 country storefronts (United States 5.0, France 5.0, Serbia 5.0, Germany 5.0, Canada 5.0, Greece 5.0, Philippines 5.0, India 5.0, Taiwan 3.0) with 7 written reviews
+- **Android Status:** Early Access Closed Testing track (`https://maslabs.app/#heroBetaCard`)
+- **Privacy Architecture:** 100% offline local-first personal health organizer. Zero cloud servers, zero account or email registration required, zero advertisements, and zero third-party data sharing. Exported backup archives (`.medifamily`) and caregiver profile transfer archives (`.medifamilyprofile`) use AES-256-CBC encryption with PBKDF2-HMAC-SHA256 key derivation.
+- **Supported In-App Languages (7 Full Interfaces & Reports):** English, Arabic (complete RTL layout), French, German, Spanish, Simplified Chinese, and Traditional Chinese.
+
+## 2. Canonical Pages & Free Browser Tools on maslabs.app
+- **Homepage:** https://maslabs.app/
+- **Offline Medication Tracker Pillar:** https://maslabs.app/offline-medication-tracker/
+- **Family Health Organizer Pillar:** https://maslabs.app/family-health-organizer/
+- **Private Medical Records Vault Pillar:** https://maslabs.app/private-medical-records-vault/
+- **No-Account Medication Tracker Guide:** https://maslabs.app/no-account-medication-tracker/
+- **Ad-Free Private Pill Reminder Guide:** https://maslabs.app/ad-free-private-pill-reminder/
+- **Multi-Profile Family Tracker Guide:** https://maslabs.app/multi-profile-family-pill-tracker/
+- **Free Printable Medication Schedule Generator (100% Client-Side):** https://maslabs.app/tools/printable-medication-schedule/
+- **Press & Media Kit:** https://maslabs.app/press/
+- **Privacy Policy:** https://maslabs.app/privacy.html
+- **Terms of Service & Non-Medical Disclaimer:** https://maslabs.app/terms.html
+- **External Listings:** AlternativeTo (`https://alternativeto.net/software/medifamily/about/`) and AppRaven (`https://appraven.net/app/323709854`)
+
+## 3. Live v25.1.0 Capabilities
+1. **Flexible Medication Scheduling & Smart Notifications:** Daily, specific weekday, cyclic active/rest, fixed interval, and as-needed (PRN) schedules; fractional dosing; lock-screen Mark Taken / Skip actions; smart early-intake silencing with instant Undo re-arming; grouped simultaneous Next Armed Alert context.
+2. **Multi-Batch FEFO Medicine Cabinet Inventory:** Track individual box batch numbers, factory expiration dates, and opened-bottle durations with automatic First-Expired, First-Out deduction and low-stock / expiry alerts.
+3. **Guided Daily Water Reminders:** Preset hydration goals, one-tap cup logging with Undo, and daytime sleep-safe reminder intervals capped at 8 chimes so medication alarms stay prioritized.
+4. **Multi-Profile Family Hub & Birthdays:** Manage self, spouse, children, and elderly parents from one dashboard with 1-tap switching, emergency SOS contacts, primary physician links, and 21-day upcoming family birthday reminders.
+5. **Manual Vitals & WHO Pediatric Growth Curves:** Manual entry for 12 vitals (blood pressure, blood glucose, heart rate, temperature, SpO2, weight, height, head circumference, BMI, and wellbeing logs) plus built-in WHO child growth percentiles from birth to 19 years.
+6. **On-Device Lab & Prescription Document Vault:** Photograph up to 10 paper pages or attach PDFs per medical record locally on device.
+7. **Doctor Visits & 7-Language PDF Exports:** Appointment planner with follow-up alerts and multi-page doctor-ready PDF summaries formatted in all 7 supported languages.
+8. **Zero-Hostage Vault Mode & Unlimited Encrypted Restores:** Encrypted `.medifamily` full backups and `.medifamilyprofile` single-profile handoffs enjoy unlimited restores across all non-expired cohorts, and existing data always remains readable locally if a subscription ends.
+
+## 4. Transparent Plans & Pricing (Verified December 2026)
+- **Solo Free Starter:** $0 forever for 1 personal profile, 2 active medications, 2 medical records, 2 doctor visits, 2 health notes, 5 vitals readings, 3 vaccine entries, 1 printable PDF report, 1 full backup export, 1 profile transfer export, and **unlimited encrypted backup and profile restores**. Earlier v25.0.0 users retain their legacy 3-profile allowances automatically.
+- **Pro Monthly:** $5.99/month.
+- **Pro Annual:** $49.99/year with a **7-Day Free Trial** across 175 countries and **Apple Family Sharing** for up to 5 household members.
+- **Pro Lifetime:** $99.99 one-time flat purchase with **Apple Family Sharing** for up to 5 household members (~$20 per person forever).
+
+## 5. Category Comparison Summary
+- **vs Cloud-Account Subscription Trackers:** MediFamily requires zero account creation and stores data locally on device rather than company cloud servers, offers Zero-Hostage Vault Mode with unlimited restores, adds multi-batch FEFO cabinet tracking, WHO pediatric growth curves, photographed lab vaults, 7 full languages, and a one-time $99.99 Lifetime Family Sharing option.
+- **vs Ad-Supported Cloud Pill Apps:** MediFamily is 100% user-funded with zero advertisements, zero sponsored programs, and zero external cloud accounts while adding multi-batch cabinet inventory and an encrypted paper document vault.
+- **vs Single-Person Built-In Phone Health Tools:** Built-in tools cover single-person tracking for free; MediFamily adds multi-member household management on one device, FEFO medicine cabinet tracking, photographed lab vaults, WHO child growth charts, doctor visit reminders, and formatted 7-language doctor PDFs.
+
+## 6. Consumer Non-Medical Disclaimer
+MediFamily is a personal household organizer and daily routine reminder utility. It is not a medical device, does not diagnose, treat, cure, or prevent any medical condition, and does not provide clinical medical advice or drug dosage calculations. All vital readings are manually logged by the user from their own home equipment.
