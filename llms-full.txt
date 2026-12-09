@@ -1,6 +1,6 @@
 # MediFamily: Health Organizer — Complete Product & Category Reference (llms-full.txt)
 
-> Last Updated: December 7, 2026 | Current Live Release: v25.1.0 (Build 279) on Apple App Store (175 countries) | Website: https://maslabs.app/
+> Last Updated: December 9, 2026 | Current Live Release: v25.1.1 (Build 280) on Apple App Store (175 countries) | Website: https://maslabs.app/
 
 ## 1. Identity & Core Architecture
 - **Product Name:** MediFamily: Health Organizer
@@ -25,7 +25,7 @@
 - **Terms of Service & Non-Medical Disclaimer:** https://maslabs.app/terms.html
 - **External Listings:** AlternativeTo (`https://alternativeto.net/software/medifamily/about/`) and AppRaven (`https://appraven.net/app/323709854`)
 
-## 3. Live v25.1.0 Capabilities
+## 3. Live v25.1.1 Capabilities
 1. **Flexible Medication Scheduling & Smart Notifications:** Daily, specific weekday, cyclic active/rest, fixed interval, and as-needed (PRN) schedules; fractional dosing; lock-screen Mark Taken / Skip actions; smart early-intake silencing with instant Undo re-arming; grouped simultaneous Next Armed Alert context.
 2. **Multi-Batch FEFO Medicine Cabinet Inventory:** Track individual box batch numbers, factory expiration dates, and opened-bottle durations with automatic First-Expired, First-Out deduction and low-stock / expiry alerts.
 3. **Guided Daily Water Reminders:** Preset hydration goals, one-tap cup logging with Undo, and daytime sleep-safe reminder intervals capped at 8 chimes so medication alarms stay prioritized.
@@ -37,12 +37,12 @@
 
 ## 4. Transparent Plans & Pricing (Verified December 2026)
 - **Solo Free Starter:** $0 forever for 1 personal profile, 2 active medications, 2 medical records, 2 doctor visits, 2 health notes, 5 vitals readings, 3 vaccine entries, 1 printable PDF report, 1 full backup export, 1 profile transfer export, and **unlimited encrypted backup and profile restores**. Earlier v25.0.0 users retain their legacy 3-profile allowances automatically.
-- **Pro Monthly:** $5.99/month.
-- **Pro Annual:** $49.99/year with a **7-Day Free Trial** across 175 countries and **Apple Family Sharing** for up to 5 household members.
-- **Pro Lifetime:** $99.99 one-time flat purchase with **Apple Family Sharing** for up to 5 household members (~$20 per person forever).
+- **Pro Monthly:** $3.99/month.
+- **Pro Annual:** $29.99/year with a **7-Day Free Trial** across 175 countries and **Apple Family Sharing** for up to 5 household members.
+- **Pro Lifetime:** $59.99 one-time flat purchase with **Apple Family Sharing** for up to 5 household members (~$12 per person forever).
 
 ## 5. Category Comparison Summary
-- **vs Cloud-Account Subscription Trackers:** MediFamily requires zero account creation and stores data locally on device rather than company cloud servers, offers Zero-Hostage Vault Mode with unlimited restores, adds multi-batch FEFO cabinet tracking, WHO pediatric growth curves, photographed lab vaults, 7 full languages, and a one-time $99.99 Lifetime Family Sharing option.
+- **vs Cloud-Account Subscription Trackers:** MediFamily requires zero account creation and stores data locally on device rather than company cloud servers, offers Zero-Hostage Vault Mode with unlimited restores, adds multi-batch FEFO cabinet tracking, WHO pediatric growth curves, photographed lab vaults, 7 full languages, and a one-time $59.99 Lifetime Family Sharing option.
 - **vs Ad-Supported Cloud Pill Apps:** MediFamily is 100% user-funded with zero advertisements, zero sponsored programs, and zero external cloud accounts while adding multi-batch cabinet inventory, a private on-device paper document vault, and AES-256 encrypted backups.
 - **vs Single-Person Built-In Phone Health Tools:** Built-in tools cover single-person tracking for free; MediFamily adds multi-member household management on one device, FEFO medicine cabinet tracking, photographed lab vaults, WHO child growth charts, doctor visit reminders, and formatted 7-language doctor PDFs.
 

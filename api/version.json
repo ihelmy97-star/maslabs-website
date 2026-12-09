@@ -42,19 +42,19 @@
     "monthly_discount_percent": 0,
     "banner_text": "",
     "banner_text_ar": "",
-    "annual_anchor_usd": 49.99,
-    "lifetime_anchor_usd": 99.99,
-    "monthly_anchor_usd": 5.99,
-    "annual_base_usd": 49.99,
-    "lifetime_base_usd": 99.99,
-    "monthly_base_usd": 5.99
+    "annual_anchor_usd": 29.99,
+    "lifetime_anchor_usd": 59.99,
+    "monthly_anchor_usd": 3.99,
+    "annual_base_usd": 29.99,
+    "lifetime_base_usd": 59.99,
+    "monthly_base_usd": 3.99
   },
   "closed_beta": {
     "is_active": true,
     "android_status": "Closed Testing Track (v24.9.8 Build 275)",
     "ios_status": "Live on Apple App Store (v25.1.1 Build 280)",
     "target_testers": 20,
-    "reward": "MediFamily Pro Lifetime Membership ($99.99 Value)"
+    "reward": "MediFamily Pro Lifetime Membership ($59.99 Value)"
   },
   "announcement": {
     "id": "v25_1_1_welcome",

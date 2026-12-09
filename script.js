@@ -381,7 +381,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 <strong>Founding Tester Roster:</strong> Your Apple ID is registered for upcoming feature previews and founder program communication.
               </li>
               <li>
-                <strong>Lifetime Pro Reward:</strong> Explore everyday health routines and share your constructive app feedback to receive your complimentary $99.99 Lifetime Pro promo benefits!
+                <strong>Lifetime Pro Reward:</strong> Explore everyday health routines and share your constructive app feedback to receive your complimentary $59.99 Lifetime Pro promo benefits!
               </li>
             `;
           } else {
@@ -393,7 +393,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 <strong>Direct Store Opt-In Link:</strong> Check your inbox for your official Google Play invitation link with 1-tap download access.
               </li>
               <li>
-                <strong>Lifetime Pro Reward:</strong> Actively test core features, explore everyday health routines, and submit your feedback throughout the early access phase to receive your permanent $99.99 Lifetime Pro Code upon public launch!
+                <strong>Lifetime Pro Reward:</strong> Actively test core features, explore everyday health routines, and submit your feedback throughout the early access phase to receive your permanent $59.99 Lifetime Pro Code upon public launch!
               </li>
             `;
           }
@@ -487,8 +487,8 @@ document.addEventListener('DOMContentLoaded', () => {
     .then(res => res.json())
     .then(data => {
       if (data && data.latest_version) {
-        // Enforce floor defense: never allow cached stale responses (< 279) to downgrade display
-        const buildNum = Math.max(Number(data.latest_build) || 279, 279);
+        // Enforce floor defense: never allow cached stale responses (< 280) to downgrade display
+        const buildNum = Math.max(Number(data.latest_build) || 280, 280);
         const fullVersionBuild = `v${data.latest_version} (Build ${buildNum})`;
         
         // Update Hero Badge
@@ -569,29 +569,29 @@ document.addEventListener('DOMContentLoaded', () => {
           if (bannerText && promo.banner_text) bannerText.textContent = promo.banner_text;
 
           if (annualAnchor) {
-            annualAnchor.textContent = `$${(promo.annual_anchor_usd || 49.99).toFixed(2)}`;
+            annualAnchor.textContent = `$${(promo.annual_anchor_usd || 29.99).toFixed(2)}`;
             annualAnchor.style.display = 'inline';
           }
           if (lifetimeAnchor) {
-            lifetimeAnchor.textContent = `$${(promo.lifetime_anchor_usd || 99.99).toFixed(2)}`;
+            lifetimeAnchor.textContent = `$${(promo.lifetime_anchor_usd || 59.99).toFixed(2)}`;
             lifetimeAnchor.style.display = 'inline';
           }
           if (monthlyAnchor) {
-            monthlyAnchor.textContent = `$${(promo.monthly_anchor_usd || 5.99).toFixed(2)}`;
+            monthlyAnchor.textContent = `$${(promo.monthly_anchor_usd || 3.99).toFixed(2)}`;
             monthlyAnchor.style.display = 'inline';
           }
 
-          const annualBaseUsd = Number(promo.annual_base_usd || 34.99);
+          const annualBaseUsd = Number(promo.annual_base_usd || 29.99);
           if (annualPrice) annualPrice.textContent = `$${annualBaseUsd.toFixed(2)}`;
           if (annualRibbon) annualRibbon.textContent = `\u2B50 7-DAY FREE TRIAL \u2022 SAVE ${promo.annual_discount_percent || 30}%`;
           if (annualPill) annualPill.textContent = 'Special Offer Rate';
           if (annualSubtext) annualSubtext.innerHTML = `7 Days Free &bull; Then $${annualBaseUsd.toFixed(2)}/year &bull; Family Sharing included`;
 
-          if (lifetimePrice) lifetimePrice.textContent = `$${(promo.lifetime_base_usd || 69.99).toFixed(2)}`;
+          if (lifetimePrice) lifetimePrice.textContent = `$${(promo.lifetime_base_usd || 59.99).toFixed(2)}`;
           if (monthlyPrice) monthlyPrice.textContent = `$${(promo.monthly_base_usd || 3.99).toFixed(2)}`;
 
-          const lifetimeBaseUsd = Number(promo.lifetime_base_usd || 69.99);
-          const isBlackFridayLifetime = lifetimeBaseUsd <= 49.99;
+          const lifetimeBaseUsd = Number(promo.lifetime_base_usd || 59.99);
+          const isBlackFridayLifetime = lifetimeBaseUsd <= 29.99;
           const perPersonUsd = Math.max(1, Math.round(lifetimeBaseUsd / 5));
           if (lifetimeRibbon) {
             lifetimeRibbon.textContent = isBlackFridayLifetime
@@ -609,12 +609,15 @@ document.addEventListener('DOMContentLoaded', () => {
           if (lifetimeAnchor) lifetimeAnchor.style.display = 'none';
           if (monthlyAnchor) monthlyAnchor.style.display = 'none';
 
-          if (annualPrice) annualPrice.textContent = '$49.99';
+          const annualBaseUsd = Number(promo && promo.annual_base_usd ? promo.annual_base_usd : 29.99);
+          const lifetimeBaseUsd = Number(promo && promo.lifetime_base_usd ? promo.lifetime_base_usd : 59.99);
+          const monthlyBaseUsd = Number(promo && promo.monthly_base_usd ? promo.monthly_base_usd : 3.99);
+          if (annualPrice) annualPrice.textContent = `$${annualBaseUsd.toFixed(2)}`;
           if (annualRibbon) annualRibbon.textContent = '\u2B50 7-DAY FREE TRIAL INCLUDED';
           if (annualPill) annualPill.textContent = 'Standard Annual Plan';
-          if (annualSubtext) annualSubtext.innerHTML = '7 Days Free &bull; Then $49.99/year &bull; Family Sharing included';
-          if (lifetimePrice) lifetimePrice.textContent = '$99.99';
-          if (monthlyPrice) monthlyPrice.textContent = '$5.99';
+          if (annualSubtext) annualSubtext.innerHTML = `7 Days Free &bull; Then $${annualBaseUsd.toFixed(2)}/year &bull; Family Sharing included`;
+          if (lifetimePrice) lifetimePrice.textContent = `$${lifetimeBaseUsd.toFixed(2)}`;
+          if (monthlyPrice) monthlyPrice.textContent = `$${monthlyBaseUsd.toFixed(2)}`;
           if (lifetimeRibbon) lifetimeRibbon.textContent = '\u{1F451} BEST VALUE \u2022 OWN FOREVER';
           if (lifetimeSubtext) lifetimeSubtext.innerHTML = 'One-time payment &bull; Family Sharing included';
         }
