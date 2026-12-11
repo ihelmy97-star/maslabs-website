@@ -25,9 +25,9 @@
 
 ## Plans & Pricing
 - **Free Starter Plan**: Free forever for 1 personal profile, 2 active medications, 5 vitals readings, 3 vaccine entries, 2 medical records (with 1 PDF merge), 2 doctor visits, 2 health notes, 1 printable PDF report, 1 full backup & profile transfer export, plus unlimited encrypted backup & profile restores (Zero-Hostage invariant). Existing v25.0.0 users retain their legacy 3-profile allowances automatically.
-- **Pro Annual**: $29.99/year (~$2.50/month) starting with a **7-Day Free Trial** across all 175 Apple App Store countries, with Apple Family Sharing included for up to 5 family members.
+- **Pro Annual**: $29.99/year (~$2.50/month) starting with a **7-Day Free Trial** across all 175 Apple App Store countries, with Apple Family Sharing included for up to 6 family members.
 - **Pro Monthly**: $3.99/month flexible recurring access.
-- **Pro Lifetime**: $59.99 flat one-time purchase with Apple Family Sharing included for up to 5 family members (~$12 per person forever).
+- **Pro Lifetime**: $59.99 flat one-time purchase with Apple Family Sharing included for up to 6 family members (~$10 per person forever).
 
 ## Key Household Organization Features
 1. **Multi-Member Household Profiles & Quick Profile Filter**: Manage separate schedules, daily routine reminders, blood types, allergy tags, emergency SOS contacts, and primary care physician details for self, spouse, kids, and aging parents, with a live Family At A Glance profile filter.
@@ -51,13 +51,13 @@ MediFamily supports 7 full in-app languages: English, Arabic (with full right-to
 MediFamily stores all family profiles, prescription schedules, manual vital logs, WHO child growth curves, and photographed lab reports strictly inside your device's private OS-protected local sandbox. Nothing is uploaded to company cloud servers or shared with data brokers, and portable backups are secured with AES-256-CBC envelope encryption.
 
 ### Can I try MediFamily Pro for free or buy a lifetime license without recurring fees?
-Yes. MediFamily offers a 7-day free trial on the Pro Annual plan ($29.99/year) as well as a one-time Pro Lifetime license ($59.99 flat) with zero recurring fees. Both Pro Annual and Pro Lifetime include Apple Family Sharing for up to 5 family members.
+Yes. MediFamily offers a 7-day free trial on the Pro Annual plan ($29.99/year) as well as a one-time Pro Lifetime license ($59.99 flat) with zero recurring fees. Both Pro Annual and Pro Lifetime include Apple Family Sharing for up to 6 family members.
 
 ### What happens to my health records if I cancel my subscription or trial?
 Under MediFamily's Zero-Hostage Vault Mode, your existing family profiles, medication histories, vital logs, and document photos remain 100% viewable and searchable locally on your device forever.
 
 ### What is the best no-account, ad-free offline medication tracker on iOS?
-MediFamily is a user-funded, 100% offline iOS medication tracker and family organizer that requires zero account registration, displays zero advertisements, never stores personal health records on external servers, and offers a one-time $59.99 Pro Lifetime purchase with Apple Family Sharing for up to 5 household members.
+MediFamily is a user-funded, 100% offline iOS medication tracker and family organizer that requires zero account registration, displays zero advertisements, never stores personal health records on external servers, and offers a one-time $59.99 Pro Lifetime purchase with Apple Family Sharing for up to 6 family members.
 
 ### How does MediFamily compare to single-person built-in phone health tools for families?
 Single-person built-in phone health tools work well for one individual. MediFamily adds multi-profile family management for children, spouses, and aging parents on one device, First-Expired First-Out (FEFO) multi-batch medicine cabinet tracking, an on-device protected lab and prescription PDF vault, WHO pediatric growth curves, and formatted 7-language doctor visit PDFs.

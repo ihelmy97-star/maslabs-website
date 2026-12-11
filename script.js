@@ -592,7 +592,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
           const lifetimeBaseUsd = Number(promo.lifetime_base_usd || 59.99);
           const isBlackFridayLifetime = lifetimeBaseUsd <= 29.99;
-          const perPersonUsd = Math.max(1, Math.round(lifetimeBaseUsd / 5));
+          const perPersonUsd = Math.max(1, Math.round(lifetimeBaseUsd / 6));
           if (lifetimeRibbon) {
             lifetimeRibbon.textContent = isBlackFridayLifetime
               ? `\u{1F451} BLACK FRIDAY \u2022 ${promo.lifetime_discount_percent || 70}% OFF`
@@ -600,7 +600,7 @@ document.addEventListener('DOMContentLoaded', () => {
           }
           if (lifetimeSubtext) {
             lifetimeSubtext.innerHTML = isBlackFridayLifetime
-              ? `Black Friday Offer &bull; ~$${perPersonUsd}/person for 5 Family Members`
+              ? `Black Friday Offer &bull; ~$${perPersonUsd}/person for 6 Family Members`
               : 'Pays for itself in ~2 years &bull; Family Sharing included';
           }
         } else {

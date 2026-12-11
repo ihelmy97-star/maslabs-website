@@ -38,8 +38,8 @@
 ## 4. Transparent Plans & Pricing (Verified December 2026)
 - **Solo Free Starter:** $0 forever for 1 personal profile, 2 active medications, 2 medical records, 2 doctor visits, 2 health notes, 5 vitals readings, 3 vaccine entries, 1 printable PDF report, 1 full backup export, 1 profile transfer export, and **unlimited encrypted backup and profile restores**. Earlier v25.0.0 users retain their legacy 3-profile allowances automatically.
 - **Pro Monthly:** $3.99/month.
-- **Pro Annual:** $29.99/year with a **7-Day Free Trial** across 175 countries and **Apple Family Sharing** for up to 5 household members.
-- **Pro Lifetime:** $59.99 one-time flat purchase with **Apple Family Sharing** for up to 5 household members (~$12 per person forever).
+- **Pro Annual:** $29.99/year with a **7-Day Free Trial** across 175 countries and **Apple Family Sharing** for up to 6 family members.
+- **Pro Lifetime:** $59.99 one-time flat purchase with **Apple Family Sharing** for up to 6 family members (~$10 per person forever).
 
 ## 5. Category Comparison Summary
 - **vs Cloud-Account Subscription Trackers:** MediFamily requires zero account creation and stores data locally on device rather than company cloud servers, offers Zero-Hostage Vault Mode with unlimited restores, adds multi-batch FEFO cabinet tracking, WHO pediatric growth curves, photographed lab vaults, 7 full languages, and a one-time $59.99 Lifetime Family Sharing option.
