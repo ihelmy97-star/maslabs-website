@@ -674,4 +674,22 @@ document.addEventListener('DOMContentLoaded', () => {
       { passive: true }
     );
   }
+
+  // 8. App Store In-App Event Banner Date Gate (Auto-Switch Live / Auto-Expire)
+  const heroEventBanner = document.getElementById('heroEventBanner');
+  if (heroEventBanner) {
+    const startDate = heroEventBanner.dataset.eventStart || '2026-12-22';
+    const endDate = heroEventBanner.dataset.eventEnd || '2027-01-21';
+    const now = new Date();
+    const localDate = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
+    const heroEventCta = document.getElementById('heroEventCta');
+    const heroEventBadgeText = document.getElementById('heroEventBadgeText');
+
+    if (localDate > endDate) {
+      heroEventBanner.hidden = true;
+    } else if (localDate >= startDate) {
+      if (heroEventCta) heroEventCta.textContent = 'Open Event on App Store \u2192';
+      if (heroEventBadgeText) heroEventBadgeText.textContent = 'LIVE ON APP STORE \u2022 THROUGH JAN 21';
+    }
+  }
 });
