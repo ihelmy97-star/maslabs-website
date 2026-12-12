@@ -52,7 +52,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
   
-  <link rel="stylesheet" href="/styles.css?v=282.0">
+  <link rel="stylesheet" href="/styles.css?v=283.0">
 
   <!-- Schema.org Structured Data (@graph: SoftwareApplication + Organization + WebSite + FAQPage) -->
   <script type="application/ld+json">
@@ -230,7 +230,7 @@
         <li><a href="#about">About</a></li>
         <li><a href="/privacy.html">Privacy Policy</a></li>
         <li><a href="/terms.html">Terms of Use</a></li>
-        <li><a href="#heroBetaCard" class="btn-nav-beta" id="navBetaBtn">🧪 Join Early Access</a></li>
+        <li><a href="/gallery/" class="btn-nav-gallery" id="navGalleryBtn">Stories &amp; Gallery</a></li>
         <li><a href="#contact" class="btn-nav">Contact Us</a></li>
       </ul>
 
@@ -274,7 +274,7 @@
             </div>
             <div class="store-btn-text">
               <span>GET IT ON</span>
-              <strong>Google Play <span class="coming-soon-badge beta-active-badge">Early Access</span></strong>
+              <strong>Google Play <span class="coming-soon-badge">Notify Me</span></strong>
             </div>
           </button>
 
@@ -320,66 +320,6 @@
           </div>
         </aside>
 
-        <!-- ========================================================================== -->
-        <!-- Early Access & Founding Tester Program Banner                             -->
-        <!-- Active during Google Play Production Rollout & Early Access Phases        -->
-        <!-- ========================================================================== -->
-        <div class="hero-beta-card" id="heroBetaCard" hidden>
-          <div class="hero-beta-topbar">
-            <div class="hero-beta-badge">
-              <span class="pulse-dot"></span>
-              <span>EXCLUSIVE FOUNDING TESTER PROGRAM</span>
-            </div>
-            <div class="hero-beta-quota">
-              <span>🎯 Target: 20 Founding Testers</span>
-            </div>
-          </div>
-
-          <h3 class="hero-beta-title">
-            Help Shape MediFamily & Unlock <span class="gradient-text">Free Lifetime Pro</span>
-          </h3>
-
-          <p class="hero-beta-desc">
-            We are actively onboarding dedicated Android testers for our Google Play Early Access. Actively test core features, explore everyday health routines, provide constructive feedback, and suggest enhancements throughout the early access phase to unlock a complimentary <strong>MediFamily Pro Lifetime Membership ($59.99 Value)</strong> upon public release.
-          </p>
-
-          <div class="hero-beta-action-row">
-            <button class="btn-beta-pulse" id="heroBetaActionBtn" aria-label="Apply for early access">
-              <span class="btn-beta-pulse-text">🧪 Apply for Early Access</span>
-              <span class="btn-shimmer"></span>
-            </button>
-            <div class="beta-status-note">
-              <span class="status-check">✓</span> Zero ads, zero cloud health data &bull; 100% On-device privacy
-            </div>
-          </div>
-
-          <div class="beta-perks-row">
-            <div class="beta-perk-item">
-              <span class="perk-icon">
-                <svg viewBox="0 0 512 512" width="18" height="18" aria-hidden="true" style="display:block;">
-                  <path fill="#4285F4" d="M32.5 3.3C18.6 11 9.6 25.8 9.6 42.6v426.8c0 16.8 9 31.6 22.9 39.3l228.8-228.8L32.5 3.3z"/>
-                  <path fill="#FBBC04" d="M367.9 155.8L261.3 256l106.6 100.2 59.9-34.3c17.1-9.8 27.6-28 27.6-47.8 0-19.8-10.5-38-27.6-47.8l-59.9-34.3l0 0.2"/>
-                  <path fill="#EA4335" d="M261.3 256L32.5 484.7c11.9 6.6 26.6 6.3 38.6-0.6l296.8-172.3L261.3 256z"/>
-                  <path fill="#34A853" d="M367.9 155.8L71.1 27.9C59.1 21 44.4 20.7 32.5 27.3L261.3 256l106.6-100.2z"/>
-                </svg>
-              </span>
-              <span><strong>Google Play</strong> (Early Access)</span>
-            </div>
-            <div class="beta-perk-item">
-              <span class="perk-icon">
-                <svg viewBox="0 0 170 170" width="18" height="18" fill="currentColor" aria-hidden="true" style="display:block;">
-                  <path d="M150.37 130.25c-2.45 5.66-5.35 10.87-8.71 15.66-4.58 6.53-8.33 11.05-11.22 13.56-4.48 4.12-9.28 6.23-14.42 6.35-3.69 0-8.14-1.05-13.32-3.18-5.19-2.12-9.97-3.17-14.34-3.17-4.58 0-9.49 1.05-14.75 3.17-5.26 2.13-9.5 3.24-12.74 3.35-4.35.13-9.16-1.9-14.42-6.08-3.69-3.08-7.7-7.92-12.04-14.52-6.53-9.92-11.58-21.2-15.15-33.84-3.57-12.65-5.36-24.62-5.36-35.91 0-14.53 3.65-26.68 10.96-36.46 7.3-9.78 16.54-14.77 27.7-14.99 4.36 0 9.29 1.16 14.79 3.48 5.5 2.32 9.07 3.59 10.72 3.8 2.07-.33 5.76-1.63 11.07-3.9 5.3-2.28 9.94-3.32 13.91-3.14 10.36.54 18.91 4.3 25.66 11.28 6.75 6.98 10.85 15.22 12.3 24.71-11.01 6.64-16.41 15.77-16.19 27.39.22 9.04 3.73 16.71 10.53 23 6.8 6.29 14.88 9.77 24.24 10.43-1.63 5.43-3.73 11.08-6.31 16.94l.01-.01zM119.22 33.39c0-6.19 2.28-12.05 6.84-17.58 4.56-5.54 10.22-9.44 16.98-11.71.43 1.52.65 3.04.65 4.56 0 6.08-2.39 12.04-7.17 17.88-4.78 5.83-10.54 9.68-17.3 11.55v-4.7z"/>
-                </svg>
-              </span>
-              <span><strong>Apple App Store</strong> (Available Now)</span>
-            </div>
-            <div class="beta-perk-item">
-              <span class="perk-icon">🎁</span>
-              <span><strong>$59.99 Value</strong> Free Lifetime Key</span>
-            </div>
-          </div>
-        </div>
-
         <!-- Hero Feature Badges -->
         <div class="hero-stats">
           <div class="stat-card">
@@ -397,6 +337,141 @@
             <div class="stat-title">AES-256 Envelope Backups</div>
             <div class="stat-desc">Zero-Knowledge backups with 16-Character Emergency Recovery Key protection.</div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Everyday Family Stories Showcase -->
+    <section id="product-showcase" class="section showcase-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Everyday Family Stories</span>
+          <h2 class="section-title">See MediFamily Solve Real Family Moments</h2>
+          <p class="section-desc section-subtitle">
+            Short real-app stories showing how families organize routines, child growth curves, and AES-256 encrypted backups offline. Watch with captions in 7 languages or tap for English voiceover.
+          </p>
+        </div>
+
+        <div
+          class="story-carousel"
+          role="region"
+          aria-roledescription="carousel"
+          aria-label="Everyday Family Stories"
+          data-story-carousel
+        >
+          <div class="story-toolbar" data-carousel-chrome hidden>
+            <nav class="story-chapters" aria-label="Choose a family story" data-story-markers></nav>
+            <div class="story-nav-buttons">
+              <button type="button" class="story-nav-btn" data-direction="previous" aria-label="Previous story">
+                <span aria-hidden="true">&#8592;</span>
+              </button>
+              <button type="button" class="story-nav-btn" data-direction="next" aria-label="Next story">
+                <span aria-hidden="true">&#8594;</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="story-track" tabindex="0" role="group" aria-label="Everyday Family Stories video rail" data-story-track>
+            <article
+              class="story-slide"
+              role="group"
+              aria-roledescription="slide"
+              aria-label="1 of 1"
+              data-marker-name="Watching Baby Leo Grow"
+            >
+              <div class="story-card">
+                <div class="story-media-col">
+                  <div class="story-video-frame">
+                    <video
+                      class="story-video"
+                      loading="lazy"
+                      preload="none"
+                      muted
+                      playsinline
+                      loop
+                      width="540"
+                      height="960"
+                      poster="/assets/demo/pilot_01_poster.webp"
+                      data-src-muted="/assets/demo/pilot_01_watching_baby_leo_grow_web.mp4"
+                      data-src-voiced="/assets/demo/pilot_01_watching_baby_leo_grow_web_voiced.mp4"
+                      aria-label="Everyday Family Story: Watching Baby Leo Grow using MediFamily WHO growth charts"
+                    >
+                      <source data-src="/assets/demo/pilot_01_watching_baby_leo_grow_web.mp4" type="video/mp4">
+                      <track kind="subtitles" src="/assets/demo/subtitles/pilot_01_en.vtt" srclang="en" label="English" default>
+                      <track kind="subtitles" src="/assets/demo/subtitles/pilot_01_ar.vtt" srclang="ar" label="العربية">
+                      <track kind="subtitles" src="/assets/demo/subtitles/pilot_01_de.vtt" srclang="de" label="Deutsch">
+                      <track kind="subtitles" src="/assets/demo/subtitles/pilot_01_es.vtt" srclang="es" label="Español">
+                      <track kind="subtitles" src="/assets/demo/subtitles/pilot_01_fr.vtt" srclang="fr" label="Français">
+                      <track kind="subtitles" src="/assets/demo/subtitles/pilot_01_zh.vtt" srclang="zh" label="简体中文">
+                      <track kind="subtitles" src="/assets/demo/subtitles/pilot_01_zh-Hant.vtt" srclang="zh-Hant" label="繁體中文">
+                    </video>
+                  </div>
+                </div>
+
+                <div class="story-details-col">
+                  <span class="story-kicker">Everyday Family Story #1</span>
+                  <h3 class="story-title">Watching Baby Leo Grow</h3>
+                  <p class="story-summary">
+                    Replace crumpled pediatric checkup cards with separate family profiles, official WHO weight and height percentile charts, and 100% offline AES-256 backups on your iPhone.
+                  </p>
+
+                  <div class="story-controls-group">
+                    <button
+                      type="button"
+                      class="story-sound-btn"
+                      data-sound-toggle
+                      aria-pressed="false"
+                    >
+                      <svg class="story-sound-icon story-sound-icon-on" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+                        <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+                        <path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+                      </svg>
+                      <svg class="story-sound-icon story-sound-icon-off" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+                        <line x1="23" y1="9" x2="17" y2="15"/>
+                        <line x1="17" y1="9" x2="23" y2="15"/>
+                      </svg>
+                      <span class="story-sound-label">Listen With English Voiceover</span>
+                    </button>
+
+                    <div class="story-lang-wrap" role="group" aria-label="Select story subtitle language">
+                      <span class="story-lang-label">Captions &amp; Story Language (English Default):</span>
+                      <div class="story-lang-pills">
+                        <button type="button" class="story-lang-btn" data-lang="en" aria-pressed="true">EN</button>
+                        <button type="button" class="story-lang-btn" data-lang="ar" aria-pressed="false">العربية</button>
+                        <button type="button" class="story-lang-btn" data-lang="de" aria-pressed="false">Deutsch</button>
+                        <button type="button" class="story-lang-btn" data-lang="es" aria-pressed="false">Español</button>
+                        <button type="button" class="story-lang-btn" data-lang="fr" aria-pressed="false">Français</button>
+                        <button type="button" class="story-lang-btn" data-lang="zh" aria-pressed="false">简体中文</button>
+                        <button type="button" class="story-lang-btn" data-lang="zh-Hant" aria-pressed="false">繁體中文</button>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="story-cta-row">
+                    <a
+                      href="https://apps.apple.com/us/app/medifamily-pill-reminder/id6810080893"
+                      class="btn btn-primary"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Download Free on App Store
+                    </a>
+                    <a href="/gallery/" class="btn btn-secondary">
+                      Open Stories &amp; Media Gallery
+                    </a>
+                  </div>
+
+                  <p class="story-disclaimer">
+                    Sample family organizer demonstration. MediFamily is not a medical device and does not diagnose, treat, cure, or prevent any medical condition.
+                  </p>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <p class="sr-only" role="status" aria-live="polite" data-story-status></p>
         </div>
       </div>
     </section>
@@ -1439,18 +1514,23 @@
   </main>
 
   <!-- ========================================================================== -->
-  <!-- Interactive Early Access Registration Modal (Dual-Platform Flow)          -->
+  <!-- Android Launch Notification & Platform Waitlist Modal                     -->
   <!-- ========================================================================== -->
   <div id="betaInviteModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="betaModalTitle">
     <div class="modal-box beta-modal-box">
       <button class="modal-close" id="betaModalCloseBtn" aria-label="Close modal">&times;</button>
-      
-      <!-- Application Form View -->
+
+      <!-- Waitlist Form View -->
       <div id="betaFormView">
-        <div class="modal-icon">🧪</div>
-        <h3 class="modal-title" id="betaModalTitle">Join MediFamily Early Access</h3>
-        <p class="modal-desc">
-          Test early pre-release builds, help ensure rock-solid stability and daily reliability, and receive a permanent <strong>Free Pro Lifetime Membership ($59.99 Value)</strong>.
+        <div class="modal-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="color: #38bdf8;">
+            <path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/>
+            <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+          </svg>
+        </div>
+        <h3 class="modal-title" id="betaModalTitle">Get Notified When MediFamily Launches on Android</h3>
+        <p class="modal-desc" id="betaModalDesc">
+          MediFamily is available now on the Apple App Store. Enter your email and we will notify you once the public Google Play release opens.
         </p>
 
         <!-- Platform Switcher Tabs -->
@@ -1465,7 +1545,7 @@
               </svg>
             </span>
             <span class="tab-label">Google Play</span>
-            <span class="tab-pill tab-pill-active">Rollout In Review</span>
+            <span class="tab-pill">Coming Soon</span>
           </button>
           <button type="button" class="platform-tab" id="tabIos" role="tab" aria-selected="false">
             <span class="tab-icon">
@@ -1484,7 +1564,7 @@
             MediFamily is Officially Live on the Apple App Store!
           </p>
           <p style="font-size: 12px; color: var(--text-secondary); margin: 0 0 12px 0; line-height: 1.4;">
-            No waiting list required for iOS. You can download and install Latest Version directly right now:
+            No waiting list required for iOS. You can download and install the latest version right now:
           </p>
           <a href="https://apps.apple.com/app/id6810080893?pt=128312089&ct=maslabs_web_beta_card&mt=8" target="_blank" rel="noopener noreferrer" class="btn-primary" style="padding: 10px 18px; font-size: 13px; text-decoration: none; justify-content: center; display: inline-flex; width: 100%;">
             Download on Apple App Store &rarr;
@@ -1495,7 +1575,7 @@
         <div class="modal-error-banner" id="modalErrorBanner" style="display:none;" role="alert"></div>
 
         <form id="betaTesterForm" autocomplete="on" novalidate>
-          <input type="hidden" id="betaPlatformInput" name="platform" value="Android (Google Play)">
+          <input type="hidden" id="betaPlatformInput" name="platform" value="Android Launch Waitlist">
           <input type="hidden" id="formOpenTimestamp" name="form_timestamp" value="">
 
           <!-- Client-Side Form Security: Anti-Spam Decoy Field -->
@@ -1507,109 +1587,93 @@
           <!-- Email Field -->
           <div class="form-group">
             <label for="betaEmail" id="betaEmailLabel" class="form-label">
-              Google Play Account Email (@gmail.com) <span class="req-star">*</span>
+              Email Address <span class="req-star">*</span>
             </label>
-            <input 
-              type="email" 
-              id="betaEmail" 
-              name="email" 
-              class="form-input" 
-              required 
-              placeholder="your.name@gmail.com"
+            <input
+              type="email"
+              id="betaEmail"
+              name="email"
+              class="form-input"
+              required
+              placeholder="you@example.com"
               autocomplete="email"
               inputmode="email"
             >
             <small class="input-hint" id="betaEmailHint">
-              Must be your personal Google account email (@gmail.com) registered to your Android device's Google Play Store.
+              Enter any valid email address to receive a single notification when MediFamily launches publicly on Google Play.
             </small>
           </div>
 
           <!-- Device Model (Optional) -->
           <div class="form-group">
             <label for="betaDevice" id="betaDeviceLabel" class="form-label">
-              Phone Model & OS Version <span class="optional-tag">(Optional)</span>
+              Phone Model &amp; OS Version <span class="optional-tag">(Optional)</span>
             </label>
-            <input 
-              type="text" 
-              id="betaDevice" 
-              name="device" 
-              class="form-input" 
-              placeholder="e.g., Samsung Galaxy S23, Google Pixel 8, Android 14"
+            <input
+              type="text"
+              id="betaDevice"
+              name="device"
+              class="form-input"
+              placeholder="e.g., Samsung Galaxy S25, Google Pixel 9, Android 15"
             >
           </div>
 
-          <!-- 1-Tap Smart Human Verification (Bot Protection) -->
+          <!-- 1-Tap Human Confirmation -->
           <div class="form-group human-verify-wrap">
             <label class="human-checkbox-label">
               <input type="checkbox" id="betaHumanCheck" required>
               <span class="custom-checkbox"></span>
-              <span class="human-verify-text" id="betaHumanCheckText">I am a human tester excited to test MediFamily on my device</span>
+              <span class="human-verify-text" id="betaHumanCheckText">I would like to receive a single email when MediFamily launches on Android</span>
             </label>
-          </div>
-
-          <!-- Lifetime Membership Guarantee Badge -->
-          <div class="reward-pledge-box">
-            <div class="reward-pledge-icon">🎁</div>
-            <div class="reward-pledge-text">
-              <strong>Founding Tester Covenant & Reward:</strong>
-              <span>Install MediFamily, actively test all core features, and share your feedback and enhancement suggestions throughout the early access phase to unlock your official <strong>Lifetime Pro Promo Code ($59.99 Value)</strong> when we launch publicly.</span>
-            </div>
           </div>
 
           <!-- Action Buttons -->
           <button type="submit" class="btn-beta-submit" id="betaSubmitBtn">
-            <span class="btn-submit-text" id="betaSubmitBtnText">🚀 Submit Tester Application</span>
+            <span class="btn-submit-text" id="betaSubmitBtnText">Notify Me at Android Launch</span>
             <span class="btn-submit-spinner" style="display: none;"></span>
           </button>
 
           <p class="modal-privacy-note" id="modalPrivacyNote">
-            🔒 Your email is used exclusively to grant early access in Google Play Console. Zero marketing spam, zero third-party sharing.
+            Your email is used only to send a single public launch notification when MediFamily opens on Google Play. Zero marketing spam, zero third-party sharing.
           </p>
         </form>
       </div>
 
-      <!-- Application Success Confirmation View (Hidden by default) -->
+      <!-- Waitlist Success Confirmation View (Hidden by default) -->
       <div id="betaSuccessView" style="display: none;">
-        <div class="modal-icon success-icon">🎉</div>
-        <h3 class="modal-title" id="betaSuccessTitle">Application Submitted!</h3>
+        <div class="modal-icon success-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: #34d399;">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+            <polyline points="22 4 12 14.01 9 11.01"/>
+          </svg>
+        </div>
+        <h3 class="modal-title" id="betaSuccessTitle">You're on the Waitlist!</h3>
         <p class="modal-desc" id="betaSuccessDesc">
-          Thank you for joining MediFamily's Founding Tester Community! We've recorded your email address:
+          Thank you for joining the MediFamily Android Launch Waitlist. We saved your email address:
         </p>
 
         <div class="success-email-card">
-          <strong id="confirmedEmailText">tester@example.com</strong>
-          <span class="badge-pill-success" id="confirmedPlatformBadge">Google Play Early Access</span>
+          <strong id="confirmedEmailText">family@example.com</strong>
+          <span class="badge-pill-success" id="confirmedPlatformBadge">Android Launch Waitlist</span>
         </div>
 
         <div class="next-steps-card">
           <h4>What Happens Next?</h4>
           <ol class="next-steps-list" id="betaNextStepsList">
             <li>
-              <strong>Console Access Approval:</strong> Our team will add your email to the authorized Google Play Early Access list within a couple of hours.
+              <strong>Waitlist Saved:</strong> Your email is recorded on our Android Launch Waitlist.
             </li>
             <li>
-              <strong>Direct Store Opt-In Link:</strong> Check your inbox for your official Google Play invitation link with 1-tap download access.
+              <strong>Single Launch Announcement:</strong> We will send one email notification with the official Google Play Store link once public release opens.
             </li>
             <li>
-              <strong>Lifetime Pro Reward:</strong> Actively test core features, explore everyday health routines, and submit your feedback throughout the early access phase to receive your permanent $59.99 Lifetime Pro Code upon public launch!
+              <strong>Available Now on iOS:</strong> Multi-device households can download MediFamily immediately on the Apple App Store below.
             </li>
           </ol>
         </div>
 
-        <!-- Android Success Links -->
-        <div id="androidSuccessLinks" style="background: rgba(2, 132, 199, 0.08); border: 1px solid rgba(2, 132, 199, 0.25); border-radius: 12px; padding: 16px 18px; margin-top: 16px; text-align: center;">
-          <p style="font-size: 12px; color: var(--text-secondary); margin: 0 0 12px 0; line-height: 1.4;">
-            Once your email is added in Google Play Console (within a couple of hours), open the official Early Access opt-in page to join and unlock Google Play installation:
-          </p>
-          <div style="display: flex; flex-direction: column; gap: 8px;">
-            <a href="https://play.google.com/apps/testing/com.mas.labs.medifamily" target="_blank" rel="noopener noreferrer" class="btn-primary" style="padding: 10px 18px; font-size: 13.5px; text-decoration: none; justify-content: center;">
-              Accept Early Access Invite (Web Opt-In)
-            </a>
-          </div>
-        </div>
-
         <!-- Apple App Store Live Download Card -->
-        <div id="iosSuccessLinks" style="display: none; background: rgba(16, 185, 129, 0.08); border: 1px solid rgba(16, 185, 129, 0.35); border-radius: 12px; padding: 16px 18px; margin-top: 16px; text-align: center;">
+        <div id="iosSuccessLinks" style="display: block; background: rgba(16, 185, 129, 0.08); border: 1px solid rgba(16, 185, 129, 0.35); border-radius: 12px; padding: 16px 18px; margin-top: 16px; text-align: center;">
           <p style="font-size: 13px; color: var(--text-primary); margin: 0 0 8px 0; line-height: 1.4; font-weight: 700;">
             MediFamily iOS is Live on the Apple App Store!
           </p>
@@ -1624,7 +1688,7 @@
         </div>
 
         <button type="button" class="btn-nav" id="betaSuccessCloseBtn" style="width: 100%; padding: 12px; margin-top: 20px; font-weight: 700; cursor: pointer;">
-          Done &mdash; Can't Wait! ✨
+          Done
         </button>
       </div>
 
@@ -1686,6 +1750,7 @@
             <li><a href="/ad-free-private-pill-reminder/">Ad-Free Private Pill Reminder</a></li>
             <li><a href="/multi-profile-family-pill-tracker/">Multi-Profile Family Tracker</a></li>
             <li><a href="/tools/printable-medication-schedule/">Printable Pill Chart Tool</a></li>
+            <li><a href="/gallery/">Stories &amp; Gallery</a></li>
             <li><a href="/press/">Press &amp; Media Kit</a></li>
           </ul>
         </div>
@@ -1694,7 +1759,7 @@
           <h4>Official App Stores</h4>
           <ul class="footer-links">
             <li><a href="https://apps.apple.com/app/id6810080893?pt=128312089&ct=maslabs_web_footer&mt=8" target="_blank" rel="noopener noreferrer">Apple App Store (iOS)</a></li>
-            <li><a href="#early-access" class="trigger-beta-modal" data-platform="android">Google Play Store (Testers)</a></li>
+            <li><a href="#android-waitlist" class="trigger-beta-modal" data-platform="android">Google Play (Notify Me)</a></li>
           </ul>
         </div>
 
@@ -1740,7 +1805,7 @@
     </div>
   </aside>
 
-  <script src="/script.js?v=281.0" defer></script>
+  <script src="/script.js?v=282.0" defer></script>
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1b0a5e4726fe4b5c878e50621562fa73"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

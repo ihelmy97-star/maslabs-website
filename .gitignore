@@ -19,3 +19,9 @@ credentials.json
 *.mov
 review-demo.mp4
 
+# Narrow exception for lean web product showcase media (<= 2.0 MiB per file)
+!assets/demo/*.mp4
+!assets/demo/*.m4a
+!assets/demo/*.vtt
+
+

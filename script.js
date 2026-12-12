@@ -4,29 +4,7 @@
 
 document.addEventListener('DOMContentLoaded', () => {
   // ==========================================================================
-  // Platform Visibility Gating for Android Early Access Hero Card
-  // Preserves zero layout shift on iOS, iPadOS, macOS, and Desktop visitors
-  // ==========================================================================
-  const heroBetaCard = document.getElementById('heroBetaCard');
-  const isAndroidVisitor = /Android/i.test(navigator.userAgent);
-  const isIOSVisitor = /(iPad|iPhone|iPod)/i.test(navigator.userAgent);
-  if (heroBetaCard) {
-    if (isAndroidVisitor || window.location.hash === '#heroBetaCard') {
-      heroBetaCard.hidden = false;
-    } else {
-      heroBetaCard.hidden = true;
-    }
-  }
-  // Hide Android Early Access nav button on iOS devices where the App Store release is already live
-  const navBetaBtn = document.getElementById('navBetaBtn');
-  if (navBetaBtn && isIOSVisitor && navBetaBtn.parentElement) {
-    navBetaBtn.parentElement.hidden = true;
-  }
-
-  // ==========================================================================
-  // Early Access Registration Webhook Configuration & Handlers
-  // Active during Google Play Production Rollout & Early Access Phases
-  // Deployed Webhook endpoint for tester registration & automated notifications
+  // Android Launch Waitlist Webhook Configuration & Handlers
   // ==========================================================================
   const BETA_WEBHOOK_URL = 'https://script.google.com/macros/s/AKfycbzYqA2az4ajpOqDgIrWPJ_Zzd40ZNAT4oEfkXkwSbMpMJdvARCEsYjxDTKXMbSnuAOF/exec';
 
@@ -57,7 +35,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const betaSuccessTitle = document.getElementById('betaSuccessTitle');
   const betaSuccessDesc = document.getElementById('betaSuccessDesc');
   const betaNextStepsList = document.getElementById('betaNextStepsList');
-  const androidSuccessLinks = document.getElementById('androidSuccessLinks');
+  const betaModalDesc = document.getElementById('betaModalDesc');
   const iosSuccessLinks = document.getElementById('iosSuccessLinks');
   const modalIosLiveCard = document.getElementById('modalIosLiveCard');
 
@@ -79,9 +57,9 @@ document.addEventListener('DOMContentLoaded', () => {
       const btnText = betaSubmitBtn.querySelector('.btn-submit-text');
       const btnSpinner = betaSubmitBtn.querySelector('.btn-submit-spinner');
       if (btnText) {
-        btnText.textContent = defaultPlatform === 'ios' 
-          ? 'Join iOS Founding Community' 
-          : 'Join Google Play Early Access';
+        btnText.textContent = defaultPlatform === 'ios'
+          ? 'Save Email for Updates'
+          : 'Notify Me at Android Launch';
       }
       if (btnSpinner) btnSpinner.style.display = 'none';
     }
@@ -117,14 +95,15 @@ document.addEventListener('DOMContentLoaded', () => {
       if (modalIosLiveCard) modalIosLiveCard.style.display = 'block';
       if (platformInput) platformInput.value = 'iOS (Apple App Store)';
       if (betaModalTitle) betaModalTitle.textContent = 'MediFamily on Apple App Store';
-      if (emailLabel) emailLabel.innerHTML = 'Apple ID Account Email <span class="req-star">*</span>';
-      if (emailInput) emailInput.placeholder = 'your.name@icloud.com';
-      if (emailHint) emailHint.textContent = 'MediFamily is live on the App Store! Enter your Apple ID email to join our iOS founding community and get early updates.';
-      if (betaDeviceLabel) betaDeviceLabel.innerHTML = 'iPhone / iPad Model & iOS Version <span class="optional-tag">(Optional)</span>';
-      if (deviceInput) deviceInput.placeholder = 'e.g., iPhone 15 Pro, iPhone 14, iOS 17 / iOS 18';
-      if (betaHumanCheckText) betaHumanCheckText.textContent = 'I am an Apple user excited to experience MediFamily on my device';
-      if (betaSubmitBtnText) betaSubmitBtnText.textContent = 'Join iOS Founding Community';
-      if (modalPrivacyNote) modalPrivacyNote.textContent = 'Your email is used exclusively for MediFamily launch notifications and community updates. Zero marketing spam, zero third-party sharing.';
+      if (betaModalDesc) betaModalDesc.textContent = 'MediFamily is live on the Apple App Store worldwide. Optionally leave your email below to receive major update announcements.';
+      if (emailLabel) emailLabel.innerHTML = 'Email Address <span class="req-star">*</span>';
+      if (emailInput) emailInput.placeholder = 'you@example.com';
+      if (emailHint) emailHint.textContent = 'Optional announcement list for iOS updates and new offline features.';
+      if (betaDeviceLabel) betaDeviceLabel.innerHTML = 'iPhone / iPad Model &amp; iOS Version <span class="optional-tag">(Optional)</span>';
+      if (deviceInput) deviceInput.placeholder = 'e.g., iPhone 17 Pro, iPad Air, iOS 18';
+      if (betaHumanCheckText) betaHumanCheckText.textContent = 'I would like to receive major release announcements from MediFamily';
+      if (betaSubmitBtnText) betaSubmitBtnText.textContent = 'Save Email for Updates';
+      if (modalPrivacyNote) modalPrivacyNote.textContent = 'Your email is used exclusively for MediFamily release notifications. Zero marketing spam, zero third-party sharing.';
     } else {
       if (tabAndroid) {
         tabAndroid.classList.add('active');
@@ -135,16 +114,17 @@ document.addEventListener('DOMContentLoaded', () => {
         tabIos.setAttribute('aria-selected', 'false');
       }
       if (modalIosLiveCard) modalIosLiveCard.style.display = 'none';
-      if (platformInput) platformInput.value = 'Android (Google Play)';
-      if (betaModalTitle) betaModalTitle.textContent = 'Join MediFamily Early Access';
-      if (emailLabel) emailLabel.innerHTML = 'Google Play Account Email (@gmail.com) <span class="req-star">*</span>';
-      if (emailInput) emailInput.placeholder = 'your.name@gmail.com';
-      if (emailHint) emailHint.textContent = 'Must be your personal Google account email (@gmail.com) registered to your Android device\'s Google Play Store.';
-      if (betaDeviceLabel) betaDeviceLabel.innerHTML = 'Phone Model & Android Version <span class="optional-tag">(Optional)</span>';
-      if (deviceInput) deviceInput.placeholder = 'e.g., Samsung Galaxy S23, Google Pixel 8, Android 14';
-      if (betaHumanCheckText) betaHumanCheckText.textContent = 'I am a human tester excited to test MediFamily on my device';
-      if (betaSubmitBtnText) betaSubmitBtnText.textContent = 'Join Google Play Early Access';
-      if (modalPrivacyNote) modalPrivacyNote.textContent = 'Your email is used exclusively to grant early access in Google Play Console. Zero marketing spam, zero third-party sharing.';
+      if (platformInput) platformInput.value = 'Android Launch Waitlist';
+      if (betaModalTitle) betaModalTitle.textContent = 'Get Notified When MediFamily Launches on Android';
+      if (betaModalDesc) betaModalDesc.textContent = 'MediFamily is available now on the Apple App Store. Enter your email and we will notify you once the public Google Play release opens.';
+      if (emailLabel) emailLabel.innerHTML = 'Email Address <span class="req-star">*</span>';
+      if (emailInput) emailInput.placeholder = 'you@example.com';
+      if (emailHint) emailHint.textContent = 'Enter any valid email address to receive a single notification when MediFamily launches publicly on Google Play.';
+      if (betaDeviceLabel) betaDeviceLabel.innerHTML = 'Phone Model &amp; OS Version <span class="optional-tag">(Optional)</span>';
+      if (deviceInput) deviceInput.placeholder = 'e.g., Samsung Galaxy S25, Google Pixel 9, Android 15';
+      if (betaHumanCheckText) betaHumanCheckText.textContent = 'I would like to receive a single email when MediFamily launches on Android';
+      if (betaSubmitBtnText) betaSubmitBtnText.textContent = 'Notify Me at Android Launch';
+      if (modalPrivacyNote) modalPrivacyNote.textContent = 'Your email is used only to send a single public launch notification when MediFamily opens on Google Play. Zero marketing spam, zero third-party sharing.';
     }
   }
 
@@ -155,10 +135,8 @@ document.addEventListener('DOMContentLoaded', () => {
     modalErrorBanner.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   }
 
-  // Trigger bindings: early access modal triggers (hero banner and nav)
-  const betaTriggers = document.querySelectorAll(
-    '#heroBetaActionBtn, #navBetaBtn, .trigger-beta-modal'
-  );
+  // Trigger bindings: Android waitlist and footer modal triggers (navbar links directly to /gallery/)
+  const betaTriggers = document.querySelectorAll('.trigger-beta-modal');
   betaTriggers.forEach((btn) => {
     btn.addEventListener('click', (e) => {
       e.preventDefault();
@@ -193,7 +171,7 @@ document.addEventListener('DOMContentLoaded', () => {
         // Direct App Store preview in new tab for Mac desktop users
         window.open(APP_STORE_PRICING_URL, '_blank', 'noopener,noreferrer');
       } else if (isAndroid) {
-        // Android users join the Google Play Closed Beta testing track
+        // Android visitors join the public launch notification waitlist
         openBetaModal('android');
       } else {
         // Windows/Linux PC users: open the platform choice modal with App Store prominent
@@ -261,13 +239,13 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
       }
 
-      // 3. Cyber-Defense Check: Human Checkbox
+      // 3. Human Confirmation Checkbox
       if (humanCheck && !humanCheck.checked) {
-        setModalError('Please check the box confirming you are a human tester.');
+        setModalError('Please check the confirmation box before submitting.');
         return;
       }
 
-      // 4. Input Validation: Email Address
+      // 4. Input Validation: Email Address (any valid email accepted)
       const emailVal = emailInput ? emailInput.value.trim() : '';
       const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
       if (!emailVal || !emailRegex.test(emailVal)) {
@@ -276,20 +254,7 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
       }
 
-      const platformVal = platformInput ? platformInput.value : 'Android (Google Play)';
-
-      // 4b. Strict Android Google Play Validation (Must be a Google Account / @gmail.com)
-      if (platformVal.includes('Android')) {
-        const lowerEmail = emailVal.toLowerCase();
-        const isNonGoogle = /@(yahoo\.|ymail\.|hotmail\.|outlook\.|live\.|msn\.|icloud\.|me\.|mac\.|aol\.|proton\.|protonmail\.)/i.test(lowerEmail);
-        const isGmail = lowerEmail.endsWith('@gmail.com') || lowerEmail.endsWith('@googlemail.com');
-
-        if (isNonGoogle || !isGmail) {
-          setModalError('Google Play Early Access requires an active Google Account email (@gmail.com). Non-Google emails (such as Yahoo, Outlook, or iCloud) cannot access the Google Play Store early access track.');
-          if (emailInput) emailInput.focus();
-          return;
-        }
-      }
+      const platformVal = platformInput ? platformInput.value : 'Android Launch Waitlist';
 
       // 5. Formula Injection Sanitization (Prepend ' if starts with =, +, -, @)
       const sanitizeInput = (str) => {
@@ -309,7 +274,7 @@ document.addEventListener('DOMContentLoaded', () => {
         betaSubmitBtn.disabled = true;
         const btnText = betaSubmitBtn.querySelector('.btn-submit-text');
         const btnSpinner = betaSubmitBtn.querySelector('.btn-submit-spinner');
-        if (btnText) btnText.textContent = 'Registering Your Access...';
+        if (btnText) btnText.textContent = 'Saving Your Email...';
         if (btnSpinner) btnSpinner.style.display = 'inline-block';
       }
 
@@ -357,18 +322,18 @@ document.addEventListener('DOMContentLoaded', () => {
         // Transition to Success Confirmation View
         if (confirmedEmailText) confirmedEmailText.textContent = cleanEmail.replace(/^'/, '');
         if (confirmedPlatformBadge) {
-          confirmedPlatformBadge.textContent = isIos 
-            ? 'Apple App Store (Official Release Live)' 
-            : 'Google Play Early Access';
+          confirmedPlatformBadge.textContent = isIos
+            ? 'Apple App Store (Available Now)'
+            : 'Android Launch Waitlist';
         }
 
         if (betaSuccessTitle) {
-          betaSuccessTitle.textContent = isIos ? 'Registration Confirmed!' : 'Application Submitted!';
+          betaSuccessTitle.textContent = isIos ? 'Email Saved!' : "You're on the Waitlist!";
         }
         if (betaSuccessDesc) {
           betaSuccessDesc.textContent = isIos
-            ? "Thank you for joining MediFamily's Apple Community! We've recorded your Apple ID email:"
-            : "Thank you for joining MediFamily's Founding Tester Community! We've recorded your email address:";
+            ? 'Thank you! Your email is saved for MediFamily iOS release updates:'
+            : 'Thank you for joining the MediFamily Android Launch Waitlist. We saved your email address:';
         }
 
         if (betaNextStepsList) {
@@ -378,32 +343,26 @@ document.addEventListener('DOMContentLoaded', () => {
                 <strong>Official App Store Access:</strong> MediFamily is available right now for direct download on the Apple App Store.
               </li>
               <li>
-                <strong>Founding Tester Roster:</strong> Your Apple ID is registered for upcoming feature previews and founder program communication.
-              </li>
-              <li>
-                <strong>Lifetime Pro Reward:</strong> Explore everyday health routines and share your constructive app feedback to receive your complimentary $59.99 Lifetime Pro promo benefits!
+                <strong>Release Updates Saved:</strong> Your email is registered for major offline feature updates. Zero spam, zero third-party sharing.
               </li>
             `;
           } else {
             betaNextStepsList.innerHTML = `
               <li>
-                <strong>Console Access Approval:</strong> Our team will add your email to the authorized Google Play Early Access list within a couple of hours.
+                <strong>Waitlist Saved:</strong> Your email is recorded on our Android Launch Waitlist.
               </li>
               <li>
-                <strong>Direct Store Opt-In Link:</strong> Check your inbox for your official Google Play invitation link with 1-tap download access.
+                <strong>Single Launch Announcement:</strong> We will send one email notification with the official Google Play Store link once public release opens.
               </li>
               <li>
-                <strong>Lifetime Pro Reward:</strong> Actively test core features, explore everyday health routines, and submit your feedback throughout the early access phase to receive your permanent $59.99 Lifetime Pro Code upon public launch!
+                <strong>Available Now on iOS:</strong> Multi-device households can download MediFamily immediately on the Apple App Store below.
               </li>
             `;
           }
         }
 
-        if (androidSuccessLinks) {
-          androidSuccessLinks.style.display = isIos ? 'none' : 'block';
-        }
         if (iosSuccessLinks) {
-          iosSuccessLinks.style.display = isIos ? 'block' : 'none';
+          iosSuccessLinks.style.display = 'block';
         }
 
         if (betaFormView) betaFormView.style.display = 'none';
@@ -415,15 +374,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
       } catch (err) {
         console.error('Submission error:', err);
-        setModalError('Connection error while sending application. Please check your internet connection and try again.');
+        setModalError('Connection error while saving your request. Please check your internet connection and try again.');
         if (betaSubmitBtn) {
           betaSubmitBtn.disabled = false;
           const btnText = betaSubmitBtn.querySelector('.btn-submit-text');
           const btnSpinner = betaSubmitBtn.querySelector('.btn-submit-spinner');
           if (btnText) {
-            btnText.textContent = platformVal.includes('Android') 
-              ? 'Join Google Play Early Access' 
-              : 'Join iOS Founding Community';
+            btnText.textContent = platformVal.includes('Android')
+              ? 'Notify Me at Android Launch'
+              : 'Save Email for Updates';
           }
           if (btnSpinner) btnSpinner.style.display = 'none';
         }
@@ -692,4 +651,313 @@ document.addEventListener('DOMContentLoaded', () => {
       if (heroEventBadgeText) heroEventBadgeText.textContent = 'LIVE ON APP STORE \u2022 THROUGH JAN 21';
     }
   }
+
+  // 9. Everyday Family Stories Showcase & Carousel Controller
+  (function initEverydayFamilyStories() {
+    const carousels = document.querySelectorAll('[data-story-carousel]');
+    if (!carousels.length) return;
+
+    const reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const supportsNativeMediaLazy = Object.hasOwn(HTMLMediaElement.prototype, 'loading');
+
+    function activateLazyVideo(video) {
+      if (video.dataset.hydrated === 'true') return;
+      const sources = video.querySelectorAll('source[data-src]');
+      for (const source of sources) {
+        if (!source.getAttribute('src') && source.dataset.src) {
+          source.src = source.dataset.src;
+        }
+      }
+      video.preload = 'metadata';
+      video.load();
+      video.dataset.hydrated = 'true';
+    }
+
+    function applySubtitleLanguage(video, lang) {
+      const tracks = video.textTracks;
+      if (!tracks) return;
+      const target = (lang || 'en').toLowerCase();
+      for (let i = 0; i < tracks.length; i += 1) {
+        const trackLang = (tracks[i].language || '').toLowerCase();
+        tracks[i].mode = trackLang === target ? 'showing' : 'disabled';
+      }
+    }
+
+    function pauseAllExcept(activeVideo) {
+      document.querySelectorAll('.story-video').forEach((v) => {
+        if (v !== activeVideo && !v.paused) {
+          v.pause();
+        }
+      });
+    }
+
+    // Defer video network traffic until approaching viewport (zero eager MP4 downloads)
+    const loadObserver = new IntersectionObserver(
+      (entries, observer) => {
+        for (const entry of entries) {
+          if (!entry.isIntersecting) continue;
+          const video = entry.target;
+          activateLazyVideo(video);
+          observer.unobserve(video);
+        }
+      },
+      { rootMargin: '200px 0px' },
+    );
+
+    // Play muted preview only when visible in viewport and reduced-motion is off
+    const playObserver = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          const video = entry.target;
+          if (entry.isIntersecting) {
+            activateLazyVideo(video);
+            if (!reducedMotionQuery.matches && video.dataset.userPaused !== 'true') {
+              video.play().catch(() => {});
+            }
+          } else if (!video.paused) {
+            video.pause();
+          }
+        }
+      },
+      { threshold: 0.35 },
+    );
+
+    function syncReducedMotion(prefersReduced) {
+      document.querySelectorAll('.story-video').forEach((video) => {
+        if (prefersReduced) {
+          video.removeAttribute('autoplay');
+          video.controls = true;
+          video.pause();
+        }
+      });
+    }
+    syncReducedMotion(reducedMotionQuery.matches);
+    reducedMotionQuery.addEventListener('change', (e) => syncReducedMotion(e.matches));
+
+    carousels.forEach((carousel) => {
+      const track = carousel.querySelector('[data-story-track]');
+      const slides = [...carousel.querySelectorAll('.story-slide')];
+      const chrome = carousel.querySelector('[data-carousel-chrome]');
+      const markersNav = carousel.querySelector('[data-story-markers]');
+      const prevBtn = carousel.querySelector('[data-direction="previous"]');
+      const nextBtn = carousel.querySelector('[data-direction="next"]');
+      const statusEl = carousel.querySelector('[data-story-status]');
+
+      slides.forEach((slide) => {
+        const video = slide.querySelector('.story-video');
+        const soundBtn = slide.querySelector('[data-sound-toggle]');
+        const langBtns = [...slide.querySelectorAll('.story-lang-btn')];
+        if (!video) return;
+
+        if (!supportsNativeMediaLazy) {
+          loadObserver.observe(video);
+        } else {
+          loadObserver.observe(video);
+        }
+        playObserver.observe(video);
+
+        // Default captions to currently selected language (EN by default) once metadata loads
+        video.addEventListener('loadedmetadata', () => {
+          const activeBtn = langBtns.find((b) => b.getAttribute('aria-pressed') === 'true');
+          applySubtitleLanguage(video, activeBtn ? activeBtn.dataset.lang : 'en');
+        });
+
+        let isSwappingVoiceoverSource = false;
+
+        function setSoundButtonState(isAudible) {
+          if (!soundBtn) return;
+          soundBtn.setAttribute('aria-pressed', String(isAudible));
+          const soundLabel = soundBtn.querySelector('.story-sound-label');
+          const nextLabel = isAudible ? 'Mute Story Voiceover' : 'Listen With English Voiceover';
+          if (soundLabel) {
+            soundLabel.textContent = nextLabel;
+          } else {
+            soundBtn.textContent = nextLabel;
+          }
+        }
+
+        function ensureVoicedSourceAndPlay(shouldPlay) {
+          const voicedSrc = video.dataset.srcVoiced;
+          const sourceEl = video.querySelector('source');
+          const alreadyVoiced = Boolean(voicedSrc && sourceEl && sourceEl.getAttribute('src') === voicedSrc);
+
+          if (!voicedSrc || !sourceEl || alreadyVoiced) {
+            const activeBtn = langBtns.find((b) => b.getAttribute('aria-pressed') === 'true');
+            applySubtitleLanguage(video, activeBtn ? activeBtn.dataset.lang : 'en');
+            if (shouldPlay && !isSwappingVoiceoverSource) {
+              video.play().catch(() => {});
+            }
+            return;
+          }
+
+          if (isSwappingVoiceoverSource) return;
+          isSwappingVoiceoverSource = true;
+          const resumeTime = Number.isFinite(video.currentTime) ? video.currentTime : 0;
+
+          const finishSwap = () => {
+            isSwappingVoiceoverSource = false;
+          };
+
+          video.addEventListener(
+            'loadedmetadata',
+            () => {
+              finishSwap();
+              if (resumeTime > 0 && resumeTime < (video.duration || 30)) {
+                video.currentTime = resumeTime;
+              }
+              const activeBtn = langBtns.find((b) => b.getAttribute('aria-pressed') === 'true');
+              applySubtitleLanguage(video, activeBtn ? activeBtn.dataset.lang : 'en');
+              if (shouldPlay) {
+                video.play().catch(() => {});
+              }
+            },
+            { once: true },
+          );
+          video.addEventListener('error', finishSwap, { once: true });
+
+          sourceEl.setAttribute('src', voicedSrc);
+          video.load();
+        }
+
+        video.addEventListener('volumechange', () => {
+          const isAudible = !video.muted && video.volume > 0;
+          setSoundButtonState(isAudible);
+          if (isAudible) {
+            pauseAllExcept(video);
+            video.dataset.hydrated = 'true';
+            video.preload = 'metadata';
+            video.controls = true;
+            video.dataset.userPaused = 'false';
+            ensureVoicedSourceAndPlay(true);
+          }
+        });
+
+        if (soundBtn) {
+          soundBtn.addEventListener('click', () => {
+            video.dataset.hydrated = 'true';
+            video.preload = 'metadata';
+
+            const enableAudible = video.muted || video.volume === 0;
+            if (enableAudible) {
+              pauseAllExcept(video);
+              if (video.volume === 0) {
+                video.volume = 1;
+              }
+              video.controls = true;
+              video.muted = false;
+              video.dataset.userPaused = 'false';
+              setSoundButtonState(true);
+              ensureVoicedSourceAndPlay(true);
+            } else {
+              video.muted = true;
+              setSoundButtonState(false);
+            }
+          });
+        }
+
+        langBtns.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const lang = btn.dataset.lang || 'en';
+            langBtns.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+            activateLazyVideo(video);
+            applySubtitleLanguage(video, lang);
+          });
+        });
+      });
+
+      // Multi-slide carousel navigation activates automatically when >= 2 stories exist
+      if (slides.length > 1 && track && chrome && markersNav) {
+        carousel.classList.add('has-multiple');
+        chrome.hidden = false;
+
+        let lastSettledIdx = 0;
+        let rafId = 0;
+        let scrollTimer = 0;
+
+        function scrollToSlide(slide) {
+          const targetLeft = slide.offsetLeft - Math.max(0, (track.clientWidth - slide.offsetWidth) / 2);
+          track.scrollTo({
+            left: targetLeft,
+            behavior: reducedMotionQuery.matches ? 'auto' : 'smooth',
+          });
+        }
+
+        slides.forEach((slide, idx) => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'story-chapter-btn';
+          b.textContent = slide.dataset.markerName || `Story ${idx + 1}`;
+          b.setAttribute('aria-label', `Go to ${b.textContent}`);
+          b.setAttribute('aria-current', idx === 0 ? 'true' : 'false');
+          b.addEventListener('click', () => scrollToSlide(slide));
+          markersNav.appendChild(b);
+        });
+
+        const markerBtns = [...markersNav.querySelectorAll('.story-chapter-btn')];
+
+        function nearestSlideIndex() {
+          const trackCenter = track.scrollLeft + track.clientWidth / 2;
+          let bestIdx = 0;
+          let bestDist = Infinity;
+          slides.forEach((s, i) => {
+            const center = s.offsetLeft + s.offsetWidth / 2;
+            const dist = Math.abs(center - trackCenter);
+            if (dist < bestDist) {
+              bestDist = dist;
+              bestIdx = i;
+            }
+          });
+          return bestIdx;
+        }
+
+        function syncMarkers(idx) {
+          markerBtns.forEach((b, i) => b.setAttribute('aria-current', String(i === idx)));
+        }
+
+        function onSettle() {
+          const idx = nearestSlideIndex();
+          syncMarkers(idx);
+          if (idx !== lastSettledIdx) {
+            lastSettledIdx = idx;
+            if (statusEl) statusEl.textContent = `Slide ${idx + 1} of ${slides.length}`;
+          }
+        }
+
+        if (prevBtn) {
+          prevBtn.addEventListener('click', () => {
+            const target = (nearestSlideIndex() - 1 + slides.length) % slides.length;
+            scrollToSlide(slides[target]);
+          });
+        }
+
+        if (nextBtn) {
+          nextBtn.addEventListener('click', () => {
+            const target = (nearestSlideIndex() + 1) % slides.length;
+            scrollToSlide(slides[target]);
+          });
+        }
+
+        track.addEventListener(
+          'scroll',
+          () => {
+            if (!rafId) {
+              rafId = window.requestAnimationFrame(() => {
+                rafId = 0;
+                syncMarkers(nearestSlideIndex());
+              });
+            }
+            if (!('onscrollend' in window)) {
+              window.clearTimeout(scrollTimer);
+              scrollTimer = window.setTimeout(onSettle, 120);
+            }
+          },
+          { passive: true },
+        );
+
+        if ('onscrollend' in window) {
+          track.addEventListener('scrollend', onSettle, { passive: true });
+        }
+      }
+    });
+  })();
 });
