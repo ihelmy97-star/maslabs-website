@@ -46,7 +46,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="/styles.css?v=281.0">
+  <link rel="stylesheet" href="/styles.css?v=287.0">
 
   <style>
     @page {
@@ -80,6 +80,12 @@
       align-items: end;
       gap: 16px;
       margin-bottom: 24px;
+    }
+
+    @media (min-width: 640px) {
+      .tool-grid-2 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
     }
 
     .field-group {
@@ -136,6 +142,12 @@
       grid-template-columns: repeat(auto-fit, minmax(min(185px, 100%), 1fr));
       gap: 14px;
       margin-bottom: 14px;
+    }
+
+    @media (min-width: 760px) {
+      .med-row-fields {
+        grid-template-columns: minmax(260px, 2.2fr) minmax(130px, 1.1fr) minmax(115px, 0.9fr) minmax(200px, 1.8fr);
+      }
     }
 
     .med-times-fieldset {
@@ -805,7 +817,7 @@
 
           <div class="tool-grid-2">
             <div class="field-group">
-              <label for="memberName">Family Member or Patient Name</label>
+              <label for="memberName">Family Member Name</label>
               <input type="text" id="memberName" name="member_name" class="tool-input" maxlength="80" placeholder="Example: Grandma Sarah" autocomplete="off">
             </div>
             <div class="field-group">
@@ -817,7 +829,7 @@
               <input type="text" id="allergiesInput" name="allergies" class="tool-input" maxlength="90" placeholder="Example: Penicillin (or None)" autocomplete="off">
             </div>
             <div class="field-group">
-              <label for="carePhone">Physician or Pharmacy Phone (Optional)</label>
+              <label for="carePhone">Doctor or Pharmacy Phone (Optional)</label>
               <input type="tel" id="carePhone" name="care_phone" class="tool-input" maxlength="40" placeholder="Example: (555) 014-8890" autocomplete="off">
             </div>
           </div>
@@ -938,7 +950,7 @@
           </p>
           <div style="margin-top: 16px;">
             <a href="https://alternativeto.net/software/medifamily/about/?utm_source=badge&utm_medium=referral" target="_blank" rel="noopener noreferrer" aria-label="MediFamily on AlternativeTo" style="display: inline-block;">
-              <img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="MediFamily | AlternativeTo" width="158" height="51" loading="lazy" decoding="async" style="width: 158px; height: 51px; max-width: 100%; border-radius: 6px; display: block;">
+              <img src="/assets/alternativeto-badge.svg" alt="MediFamily | AlternativeTo" width="158" height="51" loading="lazy" decoding="async" style="width: 158px; height: 51px; max-width: 100%; border-radius: 6px; display: block;">
             </a>
           </div>
         </div>

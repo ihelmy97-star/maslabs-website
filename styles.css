@@ -3052,6 +3052,24 @@ picture.brand-picture {
   font-weight: 500;
 }
 
+@media (min-width: 768px) {
+  .story-toolbar {
+    align-items: flex-start;
+  }
+
+  .story-chapters {
+    flex-wrap: wrap;
+    overflow-x: visible;
+    gap: 0.45rem;
+  }
+
+  .story-chapter-btn {
+    padding: 0.42rem 0.78rem;
+    font-size: 0.82rem;
+    min-height: 44px;
+  }
+}
+
 .story-chapter-btn[aria-current="true"] {
   background: rgba(13, 148, 136, 0.24);
   border-color: var(--primary-teal);
@@ -3294,18 +3312,19 @@ picture.brand-picture {
 .story-lang-pills {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.5rem;
+  gap: 0.35rem;
 }
 
 .story-lang-btn {
   min-height: 44px;
-  padding: 0.45rem 0.85rem;
+  padding: 0.38rem 0.64rem;
   border-radius: var(--radius-full);
   border: 1px solid var(--border-glass);
   background: rgba(30, 41, 59, 0.75);
   color: var(--text-secondary);
-  font-size: 0.82rem;
+  font-size: 0.80rem;
   font-weight: 500;
+  white-space: nowrap;
 }
 
 .story-lang-btn[aria-pressed="true"] {
