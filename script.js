@@ -769,6 +769,23 @@ document.addEventListener('DOMContentLoaded', () => {
 
       function syncMarkers(idx) {
         markerBtns.forEach((b, i) => b.setAttribute('aria-current', String(i === idx)));
+        const activeBtn = markerBtns[idx];
+        if (markersNav && activeBtn) {
+          const navLeft = markersNav.scrollLeft;
+          const navRight = navLeft + markersNav.clientWidth;
+          const btnLeft = activeBtn.offsetLeft;
+          const btnRight = btnLeft + activeBtn.offsetWidth;
+          if (btnLeft < navLeft || btnRight > navRight) {
+            const targetLeft = Math.max(
+              0,
+              btnLeft - (markersNav.clientWidth - activeBtn.offsetWidth) / 2,
+            );
+            markersNav.scrollTo({
+              left: targetLeft,
+              behavior: reducedMotionQuery.matches ? 'auto' : 'smooth',
+            });
+          }
+        }
       }
 
       function scrollToSlide(slide) {
