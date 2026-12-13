@@ -1,13 +1,13 @@
 # MediFamily: Health Organizer — Complete Product & Category Reference (llms-full.txt)
 
-> Last Updated: December 9, 2026 | Current Live Release: v25.1.1 (Build 280) on Apple App Store (175 countries) | Website: https://maslabs.app/
+> Last Updated: December 13, 2026 | Current Live Release: v25.1.2 (Build 281) on Apple App Store (175 countries) | Website: https://maslabs.app/
 
 ## 1. Identity & Core Architecture
 - **Product Name:** MediFamily: Health Organizer
 - **Developer:** MAS Labs (Independent Indie Studio)
 - **Apple App Store:** https://apps.apple.com/us/app/medifamily-health-organizer/id6810080893
 - **Verified Global Rating:** 4.8 / 5.0 across 9 country storefronts (United States 5.0, France 5.0, Serbia 5.0, Germany 5.0, Canada 5.0, Greece 5.0, Philippines 5.0, India 5.0, Taiwan 3.0) with 7 written reviews
-- **Android Status:** Early Access Closed Testing track (`https://maslabs.app/#heroBetaCard`)
+- **Android Status:** Public launch coming soon (waitlist open on `https://maslabs.app/`)
 - **Privacy Architecture:** 100% offline local-first personal health organizer. Zero cloud servers, zero account or email registration required, zero advertisements, and zero third-party data sharing. Exported backup archives (`.medifamily`) and caregiver profile transfer archives (`.medifamilyprofile`) use AES-256-CBC encryption with PBKDF2-HMAC-SHA256 key derivation.
 - **Supported In-App Languages (7 Full Interfaces & Reports):** English, Arabic (complete RTL layout), French, German, Spanish, Simplified Chinese, and Traditional Chinese.
 
@@ -20,12 +20,13 @@
 - **Ad-Free Private Pill Reminder Guide:** https://maslabs.app/ad-free-private-pill-reminder/
 - **Multi-Profile Family Tracker Guide:** https://maslabs.app/multi-profile-family-pill-tracker/
 - **Free Printable Medication Schedule Generator (100% Client-Side):** https://maslabs.app/tools/printable-medication-schedule/
+- **Everyday Family Stories & Gallery:** https://maslabs.app/gallery/
 - **Press & Media Kit:** https://maslabs.app/press/
 - **Privacy Policy:** https://maslabs.app/privacy.html
 - **Terms of Service & Non-Medical Disclaimer:** https://maslabs.app/terms.html
 - **External Listings:** AlternativeTo (`https://alternativeto.net/software/medifamily/about/`) and AppRaven (`https://appraven.net/app/323709854`)
 
-## 3. Live v25.1.1 Capabilities
+## 3. Live v25.1.2 Capabilities
 1. **Flexible Medication Scheduling & Smart Notifications:** Daily, specific weekday, cyclic active/rest, fixed interval, and as-needed (PRN) schedules; fractional dosing; lock-screen Mark Taken / Skip actions; smart early-intake silencing with instant Undo re-arming; grouped simultaneous Next Armed Alert context.
 2. **Multi-Batch FEFO Medicine Cabinet Inventory:** Track individual box batch numbers, factory expiration dates, and opened-bottle durations with automatic First-Expired, First-Out deduction and low-stock / expiry alerts.
 3. **Guided Daily Water Reminders:** Preset hydration goals, one-tap cup logging with Undo, and daytime sleep-safe reminder intervals capped at 8 chimes so medication alarms stay prioritized.

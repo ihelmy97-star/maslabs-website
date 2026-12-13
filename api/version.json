@@ -1,29 +1,29 @@
 {
-  "latest_version": "25.1.1",
-  "latest_build": 280,
-  "ios_latest_build": 280,
+  "latest_version": "25.1.2",
+  "latest_build": 281,
+  "ios_latest_build": 281,
   "android_latest_build": 275,
   "ios": {
-    "latest_version": "25.1.1",
-    "latest_build": 280,
+    "latest_version": "25.1.2",
+    "latest_build": 281,
     "store_url": "https://apps.apple.com/app/id6810080893"
   },
   "android": {
     "latest_version": "24.9.8",
     "latest_build": 275,
-    "staged_build": 280,
+    "staged_build": 281,
     "store_url": "https://play.google.com/store/apps/details?id=com.mas.labs.medifamily"
   },
-  "release_date": "2026-12-09",
-  "release_notes": "Upgraded AES-256 encrypted backup and single-profile transfer reliability with pre-flight free storage checks, custom label preservation, and instant profile refresh after restore, clearer onboarding feedback with double-tap protection on purchase and Offer Code controls, dynamic 7-language update notes, and refined review prompt timing and truthful local storage labels.",
-  "release_notes_ar": "تحسين موثوقية النسخ الاحتياطي المشفر AES-256 ونقل الملف الشخصي الفردي مع فحص مسبق لمساحة التخزين وحفظ التسميات المخصصة وتحديث الملفات فوراً بعد الاستعادة، وتوضيحات أوضح عند البداية مع حماية أزرار المشتريات ورموز العروض من النقر المزدوج، وملاحظات تحديث ديناميكية بجميع اللغات السبع، وضبط أدق لتوقيت طلب التقييم وعبارات الخصوصية المحلية.",
+  "release_date": "2026-12-13",
+  "release_notes": "Streamlined first-profile setup so new households can create Profile 1 right away, clearer Membership plans with transparent renewal disclosures and Apple Family Sharing for up to 6 family members on Annual and Lifetime, dynamic zero-profile safety recovery, cleaner 7-language plurals, accurate offline backup email helper text, and smoother rating prompt timing.",
+  "release_notes_ar": "تبسيط إعداد الملف الشخصي الأول لبدء العائلات بسرعة، ووضوح أكبر في شاشة العضوية مع تفاصيل التجديد التلقائي ومشاركة العائلة من Apple لما يصل إلى 6 أفراد في الباقة السنوية ومدى الحياة، وتحسين استعادة الشاشات عند خلو الملفات، وصيغ جمع أدق باللغات السبع، وتوضيح الحفظ المحلي لبريد النسخ الاحتياطي.",
   "release_notes_localized": {
-    "ar": "تحسين موثوقية النسخ الاحتياطي المشفر AES-256 ونقل الملف الشخصي الفردي مع فحص مسبق لمساحة التخزين وحفظ التسميات المخصصة وتحديث الملفات فوراً بعد الاستعادة، وتوضيحات أوضح عند البداية مع حماية أزرار المشتريات ورموز العروض من النقر المزدوج، وملاحظات تحديث ديناميكية بجميع اللغات السبع، وضبط أدق لتوقيت طلب التقييم وعبارات الخصوصية المحلية.",
-    "fr": "Fiabilité renforcée des sauvegardes chiffrées AES-256 et des transferts de profil avec contrôle préalable d'espace libre, conservation des libellés et actualisation immédiate après restauration, bannières d'accueil plus claires avec verrouillage anti-double appui lors des restaurations et codes d'offre, notes de mise à jour dynamiques en 7 langues et libellés de protection locale plus précis.",
-    "de": "Verbesserte Zuverlässigkeit für AES-256-Backups und Profiltransfers inkl. vorheriger Speicherplatzprüfung, Erhalt benutzerdefinierter Namen und sofortiger Profilaktualisierung nach der Wiederherstellung, klarere Startbanner mit Schutz vor Mehrfachtipps bei Kaufwiederherstellung und Angebotscodes, dynamische Update-Hinweise in 7 Sprachen sowie präzisere lokale Datenschutzangaben.",
-    "es": "Mayor fiabilidad en copias cifradas AES-256 y transferencias de perfil con verificación previa de espacio libre, conservación de etiquetas y actualización inmediata tras restaurar, avisos iniciales más claros con bloqueo contra doble toque al restaurar compras o canjear códigos de oferta, notas dinámicas en 7 idiomas y descripciones locales más precisas.",
-    "zh": "升级 AES-256 加密备份与单档案传输可靠性，新增导出前可用存储空间检查、自定义附件名称保留及恢复后即时刷新档案，优化初次引导提示并为恢复购买与优惠码按钮加入防连击锁定，支持 7 种语言动态更新说明，并统一准确的本地沙盒隐私描述。",
-    "zh-Hant": "升級 AES-256 加密備份與單一檔案傳輸可靠性，新增匯出前可用儲存空間檢查、自訂附件標籤保留與還原後即時更新檔案，最佳化首次導覽提示並為恢復購買與優惠代碼按鈕加入防連點保護，支援 7 種語言動態更新說明，並精準統一本機沙盒隱私文案。"
+    "ar": "تبسيط إعداد الملف الشخصي الأول لبدء العائلات بسرعة، ووضوح أكبر في شاشة العضوية مع تفاصيل التجديد التلقائي ومشاركة العائلة من Apple لما يصل إلى 6 أفراد في الباقة السنوية ومدى الحياة، وتحسين استعادة الشاشات عند خلو الملفات، وصيغ جمع أدق باللغات السبع، وتوضيح الحفظ المحلي لبريد النسخ الاحتياطي.",
+    "fr": "Configuration simplifiée du premier profil pour démarrer plus vite, écran Abonnement plus clair avec informations de renouvellement transparentes et Partage familial Apple pour jusqu'à 6 membres sur les formules Annuelle et À vie, récupération fluide sans profil actif, pluriels affinés en 7 langues et libellés plus précis pour l'e-mail de sauvegarde hors ligne.",
+    "de": "Schnellerer Einstieg durch vereinfachte Erstellung des ersten Profils, übersichtlichere Mitgliedschaftsseite mit klaren Verlängerungshinweisen und Apple Familienfreigabe für bis zu 6 Familienmitglieder bei Jahres- und Lifetime-Tarifen, sichere Rückkehr ohne aktives Profil, präzisere Pluralformen in 7 Sprachen sowie klarere Offline-Backup-Hinweise.",
+    "es": "Configuración más ágil del primer perfil para empezar de inmediato, pantalla de Membresía más clara con avisos transparentes de renovación y En Familia de Apple para hasta 6 familiares en los planes Anual y Vitalicio, recuperación dinámica sin perfil activo, plurales mejorados en 7 idiomas y texto más claro para el correo de respaldo sin conexión.",
+    "zh": "优化首个家庭成员档案创建体验以便快速开始，会员页面提供更清晰的自动续订说明以及年度与终身方案最多支持 6 位家庭成员的 Apple 家人共享，增强零档案状态安全恢复，完善 7 种语言复数语法与本地备份邮箱提示。",
+    "zh-Hant": "最佳化首個家庭成員檔案建立體驗以便快速上手，會員頁面提供更清楚的自動續訂說明與年度及終身方案最多支援 6 位家庭成員的 Apple 家人共享，強化零檔案狀態安全復原，完善 7 種語言複數文法與本機備份電子郵件說明。"
   },
   "min_supported_version": "22.0.0",
   "ios_store_url": "https://apps.apple.com/app/id6810080893",
@@ -52,56 +52,56 @@
   "closed_beta": {
     "is_active": true,
     "android_status": "Closed Testing Track (v24.9.8 Build 275)",
-    "ios_status": "Live on Apple App Store (v25.1.1 Build 280)",
+    "ios_status": "Live on Apple App Store (v25.1.2 Build 281)",
     "target_testers": 20,
     "reward": "MediFamily Pro Lifetime Membership ($59.99 Value)"
   },
   "announcement": {
-    "id": "v25_1_1_welcome",
+    "id": "v25_1_2_welcome",
     "is_enabled": true,
-    "start_local_date": "2026-12-09",
-    "end_local_date": "2027-01-15",
-    "title": "Welcome to MediFamily v25.1.1",
-    "message": "Safer encrypted backups, smoother store controls, and dynamic 7-language update notes are now live.",
-    "details": "What is new in MediFamily v25.1.1:\n\n- Safer Backups & Profile Transfers: Pre-flight free storage checks, preserved attachment labels, and instant profile refresh right after restore.\n- Smoother Store & Setup Controls: Clear inline status notices and double-tap protection across purchase restore and Offer Code buttons.\n- Dynamic 7-Language Release Notes: In-app update summaries now adapt smoothly across all 7 supported languages.\n- Clearer Privacy Labels: Accurate on-device sandbox and AES-256-CBC backup wording across the app.\n\nThank you for trusting MediFamily with your family's care.",
+    "start_local_date": "2026-12-13",
+    "end_local_date": "2027-01-20",
+    "title": "Welcome to MediFamily v25.1.2",
+    "message": "Faster first-profile setup, clearer Family Pro plans, and smoother 7-language reliability are now live.",
+    "details": "What is new in MediFamily v25.1.2:\n\n- Faster First-Profile Setup: New households can add their first family profile right away and open the Quick Tour anytime.\n- Clearer Family Pro Membership: Updated plan view with transparent renewal info, Free Starter labels, and Apple Family Sharing for up to 6 family members on Annual and Lifetime plans.\n- Dynamic Zero-Profile Safety & Grammar Polish: Safe recovery across screens when zero profiles exist, natural 7-language plurals, clear offline backup email helper text, and refined rating timing.\n\nThank you for trusting MediFamily with your family's care.",
     "cta_label": "View Details",
     "cta_action": "info",
     "accent_theme": "emerald",
     "localized": {
       "ar": {
-        "title": "مرحباً بك في MediFamily v25.1.1",
-        "message": "نسخ احتياطية مشفرة أكثر أماناً، استجابة أوضح للمشتريات، وملاحظات تحديث بجميع اللغات السبع.",
-        "details": "الجديد في MediFamily v25.1.1:\n\n- نسخ احتياطية ونقل ملفات أكثر أماناً: فحص مسبق للمساحة المتوفرة، حفظ تسميات المرفقات، وتحديث الملفات فوراً بعد الاستعادة.\n- أزرار وتنبيهات أوضح: إشعارات فورية داخل الشاشات مع حماية من النقر المزدوج عند استعادة المشتريات أو إدخال رموز العروض.\n- ملاحظات تحديث ديناميكية: عرض تفاصيل الإصدار بجميع لغات التطبيق السبع.\n- توضيحات خصوصية أدق: وصف واضح لحماية البيانات محلياً وتشفير النسخ الاحتياطية بمعيار AES-256-CBC.\n\nشكراً لثقتك في MediFamily لرعاية عائلتك.",
+        "title": "مرحباً بك في MediFamily v25.1.2",
+        "message": "إعداد أسرع للملف الشخصي الأول، عرض أوضح لخطط العائلة، واستقرار أعلى بجميع اللغات السبع.",
+        "details": "الجديد في MediFamily v25.1.2:\n\n- إعداد أسرع للملف الأول: يمكن للعائلات الجديدة إضافة أول ملف شخصي فوراً مع إمكانية فتح الجولة السريعة في أي وقت.\n- وضوح أكبر في شاشة العضوية: عرض شفاف لتفاصيل التجديد وتسميات باقة البداية المجانية ومشاركة العائلة من Apple لما يصل إلى 6 أفراد في الباقة السنوية ومدى الحياة.\n- أمان ودقة لغوية: استعادة آمنة عند خلو الملفات، صيغ جمع دقيقة بجميع اللغات السبع، توضيح حفظ بريد النسخ الاحتياطي محلياً، وضبط أدق لتوقيت طلب التقييم.\n\nشكراً لثقتك في MediFamily لرعاية عائلتك.",
         "cta_label": "عرض التفاصيل"
       },
       "fr": {
-        "title": "Bienvenue dans MediFamily v25.1.1",
-        "message": "Sauvegardes chiffrées plus sûres, commandes d'achat plus fluides et notes de mise à jour en 7 langues.",
-        "details": "Nouveautés de MediFamily v25.1.1 :\n\n- Sauvegardes et transferts plus sûrs : contrôle préalable d'espace disponible, conservation des noms de pièces jointes et actualisation immédiate des profils après restauration.\n- Commandes et messages plus clairs : bannières d'état visibles et protection anti-double appui lors de la restauration ou de l'utilisation de codes d'offre.\n- Notes de mise à jour dynamiques : descriptions adaptées dans les 7 langues de l'application.\n- Libellés de confidentialité précis : distinction claire entre espace privé protégé sur l'appareil et sauvegardes chiffrées AES-256-CBC.\n\nMerci de faire confiance à MediFamily pour la santé de votre famille.",
+        "title": "Bienvenue dans MediFamily v25.1.2",
+        "message": "Création plus rapide du premier profil, plans Famille plus clairs et fiabilité renforcée en 7 langues.",
+        "details": "Nouveautés de MediFamily v25.1.2 :\n\n- Premier profil simplifié : les nouveaux foyers ajoutent leur premier membre sans délai et peuvent consulter le guide à tout moment.\n- Abonnement plus lisible : affichage clair du renouvellement, libellés Starter gratuit et Partage familial Apple jusqu'à 6 membres sur Annuel et À vie.\n- Stabilité et précision linguistique : retour sécurisé sans profil actif, pluriels soignés en 7 langues, aide claire pour l'e-mail de sauvegarde hors ligne et sollicitation d'avis plus adaptée.\n\nMerci de faire confiance à MediFamily pour la santé de votre famille.",
         "cta_label": "Voir les détails"
       },
       "de": {
-        "title": "Willkommen bei MediFamily v25.1.1",
-        "message": "Sicherere verschlüsselte Backups, klarere Kauf-Steuerung und Update-Hinweise in 7 Sprachen.",
-        "details": "Neu in MediFamily v25.1.1:\n\n- Sicherere Backups und Profiltransfers: Speicherplatzprüfung vor dem Export, Erhalt benutzerdefinierter Dateinamen und sofortige Profilaktualisierung nach der Wiederherstellung.\n- Klarere Abläufe und Schaltflächen: Direkte Statushinweise sowie Schutz vor Mehrfachtipps bei Kaufwiederherstellung und Angebotscodes.\n- Dynamische Update-Hinweise: Versionsdetails werden in allen 7 App-Sprachen angezeigt.\n- Präzise Datenschutzhinweise: Klare Kennzeichnung der geschützten lokalen App-Sandbox und AES-256-CBC-Backups.\n\nVielen Dank, dass Sie MediFamily die Gesundheit Ihrer Familie anvertrauen.",
+        "title": "Willkommen bei MediFamily v25.1.2",
+        "message": "Schnellere Ersteinrichtung, klarere Familienpläne und flüssigere Abläufe in allen 7 Sprachen.",
+        "details": "Neu in MediFamily v25.1.2:\n\n- Schnellerer Einstieg: Neue Haushalte legen das erste Profil direkt an und öffnen die Kurztour jederzeit bei Bedarf.\n- Klarere Mitgliedschaftsseite: Transparente Verlängerungshinweise, Starter-Bezeichnungen sowie Apple Familienfreigabe für bis zu 6 Familienmitglieder im Jahres- und Lifetime-Tarif.\n- Mehr Sicherheit und Sprachpräzision: Sichere Navigation ohne aktives Profil, saubere Pluralformen in 7 Sprachen, klarer Hinweis zur lokalen Backup-E-Mail und besseres Bewertungstiming.\n\nVielen Dank, dass Sie MediFamily die Gesundheit Ihrer Familie anvertrauen.",
         "cta_label": "Details ansehen"
       },
       "es": {
-        "title": "Bienvenido a MediFamily v25.1.1",
-        "message": "Copias cifradas más fiables, controles de compra más claros y notas de versión en 7 idiomas.",
-        "details": "Novedades en MediFamily v25.1.1:\n\n- Copias y transferencias más seguras: verificación previa de espacio libre, conservación de etiquetas en adjuntos y recarga inmediata de perfiles tras restaurar.\n- Avisos y botones más claros: mensajes de estado visibles y bloqueo contra doble toque al restaurar compras o usar códigos de oferta.\n- Notas dinámicas en 7 idiomas: los detalles de cada actualización se muestran en todos los idiomas disponibles.\n- Etiquetas de privacidad precisas: descripción fiel de la protección local del dispositivo y del cifrado AES-256-CBC en copias exportadas.\n\nGracias por confiar en MediFamily para el cuidado de tu familia.",
+        "title": "Bienvenido a MediFamily v25.1.2",
+        "message": "Configuración inicial más rápida, planes familiares más claros y mayor fluidez en los 7 idiomas.",
+        "details": "Novedades en MediFamily v25.1.2:\n\n- Primer perfil más ágil: las familias nuevas crean su primer perfil de inmediato y abren el recorrido rápido cuando quieran.\n- Membresía más clara: detalles transparentes de renovación, etiquetas del plan Inicial gratuito y En Familia de Apple para hasta 6 miembros en planes Anual y Vitalicio.\n- Seguridad y precisión en 7 idiomas: recuperación segura sin perfiles activos, plurales cuidados, texto claro para el correo de respaldo sin conexión y mejor momento para valorar.\n\nGracias por confiar en MediFamily para el cuidado de tu familia.",
         "cta_label": "Ver detalles"
       },
       "zh": {
-        "title": "欢迎使用 MediFamily v25.1.1",
-        "message": "更稳健的加密备份、更流畅的购买交互体验与 7 种语言更新说明现已就绪。",
-        "details": "MediFamily v25.1.1 更新内容：\n\n- 更安全的备份与档案传输：新增导出前空间检查、保留附件名称，并在恢复后即时刷新家庭档案。\n- 更顺滑的购买与引导控制：提供清晰状态提示，并为恢复购买和优惠码兑换加入防连击锁定。\n- 7 种语言动态更新说明：应用内更新弹窗全面匹配全部 7 种支持语言。\n- 更清晰的隐私表述：准确说明本地受保护沙盒存储与导出备份的 AES-256-CBC 加密。\n\n感谢您信赖 MediFamily 守护全家健康。",
+        "title": "欢迎使用 MediFamily v25.1.2",
+        "message": "更快捷的首个档案创建、更清晰的家庭共享方案，以及更流畅的 7 语言体验现已上线。",
+        "details": "MediFamily v25.1.2 更新内容：\n\n- 更快捷的首个档案设置：新家庭用户可立即添加第一位成员档案，并随时开启快速导览。\n- 更清晰的会员方案页面：明确展示续订说明、免费入门标识，以及年度与终身方案最多支持 6 位家庭成员的 Apple 家人共享。\n- 零档案安全恢复与多语言细节优化：无档案状态自动安全引导、完善 7 种语言复数语法、清晰说明本地备份验证邮箱用途，并优化评分弹窗时机。\n\n感谢您信赖 MediFamily 守护全家健康。",
         "cta_label": "查看详情"
       },
       "zh-Hant": {
-        "title": "歡迎使用 MediFamily v25.1.1",
-        "message": "更穩健的加密備份、更流暢的購買操作與 7 種語言更新說明現已就緒。",
-        "details": "MediFamily v25.1.1 更新內容：\n\n- 更安全的備份與檔案傳輸：新增匯出前空間檢查、保留附件標籤，並在還原後即時更新家庭檔案。\n- 更順暢的購買與導覽控制：提供清楚的狀態提示，並為恢復購買與優惠代碼加入防連點保護。\n- 7 種語言動態更新說明：應用內更新視窗全面支援全部 7 種語言。\n- 更精準的隱私說明：清楚區分本機受保護沙盒儲存空間與匯出備份的 AES-256-CBC 加密。\n\n感謝您信賴 MediFamily 守護全家健康。",
+        "title": "歡迎使用 MediFamily v25.1.2",
+        "message": "更快速的首個檔案建立、更清楚的家庭共享方案，以及更流暢的 7 語言體驗現已上線。",
+        "details": "MediFamily v25.1.2 更新內容：\n\n- 更快速的首個檔案設定：新家庭用戶可立即新增第一位成員檔案，並隨時開啟快速導覽。\n- 更清楚的會員方案頁面：透明呈現續訂資訊、免費入門標示，以及年度與終身方案最多支援 6 位家庭成員的 Apple 家人共享。\n- 零檔案安全復原與多語言細節最佳化：無檔案狀態安全引導、完善 7 種語言複數文法、清楚說明本機備份電子郵件用途，並最佳化評分提示時機。\n\n感謝您信賴 MediFamily 守護全家健康。",
         "cta_label": "查看詳情"
       }
     }
