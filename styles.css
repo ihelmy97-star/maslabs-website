@@ -3007,6 +3007,10 @@ picture.brand-picture {
   flex-wrap: wrap;
 }
 
+.story-toolbar[hidden] {
+  display: none;
+}
+
 .story-chapters {
   display: flex;
   flex-wrap: wrap;
@@ -3078,6 +3082,7 @@ picture.brand-picture {
 }
 
 .story-track {
+  position: relative;
   display: flex;
   gap: 1.5rem;
   overflow-x: auto;
@@ -3361,6 +3366,10 @@ picture.brand-picture {
 
 .gallery-highlights-list strong {
   color: var(--text-primary);
+}
+
+.gallery-feature-card + .gallery-feature-card {
+  margin-top: 2rem;
 }
 
 @media (max-width: 420px) {

@@ -658,10 +658,21 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!carousels.length) return;
 
     const reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
-    const supportsNativeMediaLazy = Object.hasOwn(HTMLMediaElement.prototype, 'loading');
+
+    function syncSoundButton(soundBtn, isAudible) {
+      if (!soundBtn) return;
+      soundBtn.setAttribute('aria-pressed', String(isAudible));
+      const soundLabel = soundBtn.querySelector('.story-sound-label');
+      const nextLabel = isAudible ? 'Mute Story Voiceover' : 'Listen With English Voiceover';
+      if (soundLabel) {
+        soundLabel.textContent = nextLabel;
+      } else {
+        soundBtn.textContent = nextLabel;
+      }
+    }
 
     function activateLazyVideo(video) {
-      if (video.dataset.hydrated === 'true') return;
+      if (!video || video.dataset.hydrated === 'true') return;
       const sources = video.querySelectorAll('source[data-src]');
       for (const source of sources) {
         if (!source.getAttribute('src') && source.dataset.src) {
@@ -683,44 +694,21 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     }
 
-    function pauseAllExcept(activeVideo) {
+    function pauseAndMuteAllExcept(activeVideo) {
       document.querySelectorAll('.story-video').forEach((v) => {
-        if (v !== activeVideo && !v.paused) {
-          v.pause();
+        if (v !== activeVideo) {
+          if (!v.paused) {
+            v.pause();
+          }
+          if (!v.muted) {
+            v.muted = true;
+          }
+          const slide = v.closest('.story-slide');
+          const soundBtn = slide ? slide.querySelector('[data-sound-toggle]') : null;
+          syncSoundButton(soundBtn, false);
         }
       });
     }
-
-    // Defer video network traffic until approaching viewport (zero eager MP4 downloads)
-    const loadObserver = new IntersectionObserver(
-      (entries, observer) => {
-        for (const entry of entries) {
-          if (!entry.isIntersecting) continue;
-          const video = entry.target;
-          activateLazyVideo(video);
-          observer.unobserve(video);
-        }
-      },
-      { rootMargin: '200px 0px' },
-    );
-
-    // Play muted preview only when visible in viewport and reduced-motion is off
-    const playObserver = new IntersectionObserver(
-      (entries) => {
-        for (const entry of entries) {
-          const video = entry.target;
-          if (entry.isIntersecting) {
-            activateLazyVideo(video);
-            if (!reducedMotionQuery.matches && video.dataset.userPaused !== 'true') {
-              video.play().catch(() => {});
-            }
-          } else if (!video.paused) {
-            video.pause();
-          }
-        }
-      },
-      { threshold: 0.35 },
-    );
 
     function syncReducedMotion(prefersReduced) {
       document.querySelectorAll('.story-video').forEach((video) => {
@@ -743,18 +731,142 @@ document.addEventListener('DOMContentLoaded', () => {
       const nextBtn = carousel.querySelector('[data-direction="next"]');
       const statusEl = carousel.querySelector('[data-story-status]');
 
-      slides.forEach((slide) => {
+      if (!slides.length) return;
+
+      let activeIdx = 0;
+      let lastSettledIdx = 0;
+      let isTrackVisible = false;
+      let pendingTargetIdx = null;
+      let pendingResetTimer = 0;
+      let rafId = 0;
+      let scrollTimer = 0;
+      const markerBtns = [];
+
+      slides.forEach((slide, idx) => {
+        const video = slide.querySelector('.story-video');
+        if (video) {
+          video.dataset.slideActive = idx === 0 ? 'true' : 'false';
+        }
+      });
+
+      function nearestSlideIndex() {
+        if (!track) return 0;
+        const trackRect = track.getBoundingClientRect();
+        const trackCenter = trackRect.left + trackRect.width / 2;
+        let bestIdx = 0;
+        let bestDist = Infinity;
+        slides.forEach((s, i) => {
+          const slideRect = s.getBoundingClientRect();
+          const center = slideRect.left + slideRect.width / 2;
+          const dist = Math.abs(center - trackCenter);
+          if (dist < bestDist) {
+            bestDist = dist;
+            bestIdx = i;
+          }
+        });
+        return bestIdx;
+      }
+
+      function syncMarkers(idx) {
+        markerBtns.forEach((b, i) => b.setAttribute('aria-current', String(i === idx)));
+      }
+
+      function scrollToSlide(slide) {
+        if (!track || !slide) return;
+        const trackRect = track.getBoundingClientRect();
+        const slideRect = slide.getBoundingClientRect();
+        const delta = (slideRect.left + slideRect.width / 2) - (trackRect.left + trackRect.width / 2);
+        track.scrollTo({
+          left: Math.max(0, track.scrollLeft + delta),
+          behavior: reducedMotionQuery.matches ? 'auto' : 'smooth',
+        });
+      }
+
+      function activateSlide(idx, { announce = false } = {}) {
+        if (idx < 0 || idx >= slides.length) return;
+        activeIdx = idx;
+        syncMarkers(idx);
+        slides.forEach((slide, i) => {
+          const v = slide.querySelector('.story-video');
+          if (v) {
+            v.dataset.slideActive = i === idx ? 'true' : 'false';
+          }
+        });
+
+        const activeVideo = slides[idx].querySelector('.story-video');
+        pauseAndMuteAllExcept(activeVideo || null);
+
+        if (activeVideo) {
+          activateLazyVideo(activeVideo);
+          if (isTrackVisible && !reducedMotionQuery.matches && activeVideo.dataset.userPaused !== 'true') {
+            activeVideo.play().catch(() => {});
+          }
+        }
+
+        if (announce && idx !== lastSettledIdx) {
+          lastSettledIdx = idx;
+          if (statusEl) statusEl.textContent = `Slide ${idx + 1} of ${slides.length}`;
+        }
+      }
+
+      function goToSlide(targetIdx) {
+        pendingTargetIdx = targetIdx;
+        window.clearTimeout(pendingResetTimer);
+        pendingResetTimer = window.setTimeout(() => {
+          pendingTargetIdx = null;
+        }, 700);
+        activateSlide(targetIdx, { announce: true });
+        scrollToSlide(slides[targetIdx]);
+      }
+
+      // Defer video network traffic until approaching viewport (zero eager MP4 downloads)
+      const loadTarget = track || slides[0];
+      const loadObserver = new IntersectionObserver(
+        (entries, observer) => {
+          for (const entry of entries) {
+            if (!entry.isIntersecting) continue;
+            const activeVideo = slides[activeIdx] ? slides[activeIdx].querySelector('.story-video') : null;
+            activateLazyVideo(activeVideo);
+            observer.unobserve(entry.target);
+          }
+        },
+        { rootMargin: '150px 0px' },
+      );
+
+      // Play active slide muted preview only when visible in viewport and reduced-motion is off
+      const playObserver = new IntersectionObserver(
+        (entries) => {
+          for (const entry of entries) {
+            if (entry.isIntersecting) {
+              isTrackVisible = true;
+              const activeVideo = slides[activeIdx] ? slides[activeIdx].querySelector('.story-video') : null;
+              if (activeVideo) {
+                activateLazyVideo(activeVideo);
+                if (!reducedMotionQuery.matches && activeVideo.dataset.userPaused !== 'true') {
+                  activeVideo.play().catch(() => {});
+                }
+              }
+            } else {
+              isTrackVisible = false;
+              carousel.querySelectorAll('.story-video').forEach((v) => {
+                if (!v.paused) v.pause();
+              });
+            }
+          }
+        },
+        { threshold: 0.35 },
+      );
+
+      if (loadTarget) {
+        loadObserver.observe(loadTarget);
+        playObserver.observe(loadTarget);
+      }
+
+      slides.forEach((slide, slideIndex) => {
         const video = slide.querySelector('.story-video');
         const soundBtn = slide.querySelector('[data-sound-toggle]');
         const langBtns = [...slide.querySelectorAll('.story-lang-btn')];
         if (!video) return;
-
-        if (!supportsNativeMediaLazy) {
-          loadObserver.observe(video);
-        } else {
-          loadObserver.observe(video);
-        }
-        playObserver.observe(video);
 
         // Default captions to currently selected language (EN by default) once metadata loads
         video.addEventListener('loadedmetadata', () => {
@@ -764,18 +876,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
         let isSwappingVoiceoverSource = false;
 
-        function setSoundButtonState(isAudible) {
-          if (!soundBtn) return;
-          soundBtn.setAttribute('aria-pressed', String(isAudible));
-          const soundLabel = soundBtn.querySelector('.story-sound-label');
-          const nextLabel = isAudible ? 'Mute Story Voiceover' : 'Listen With English Voiceover';
-          if (soundLabel) {
-            soundLabel.textContent = nextLabel;
-          } else {
-            soundBtn.textContent = nextLabel;
-          }
-        }
-
         function ensureVoicedSourceAndPlay(shouldPlay) {
           const voicedSrc = video.dataset.srcVoiced;
           const sourceEl = video.querySelector('source');
@@ -784,7 +884,12 @@ document.addEventListener('DOMContentLoaded', () => {
           if (!voicedSrc || !sourceEl || alreadyVoiced) {
             const activeBtn = langBtns.find((b) => b.getAttribute('aria-pressed') === 'true');
             applySubtitleLanguage(video, activeBtn ? activeBtn.dataset.lang : 'en');
-            if (shouldPlay && !isSwappingVoiceoverSource) {
+            if (
+              shouldPlay &&
+              !isSwappingVoiceoverSource &&
+              video.dataset.slideActive !== 'false' &&
+              video.dataset.userPaused !== 'true'
+            ) {
               video.play().catch(() => {});
             }
             return;
@@ -807,7 +912,11 @@ document.addEventListener('DOMContentLoaded', () => {
               }
               const activeBtn = langBtns.find((b) => b.getAttribute('aria-pressed') === 'true');
               applySubtitleLanguage(video, activeBtn ? activeBtn.dataset.lang : 'en');
-              if (shouldPlay) {
+              if (
+                shouldPlay &&
+                video.dataset.slideActive !== 'false' &&
+                video.dataset.userPaused !== 'true'
+              ) {
                 video.play().catch(() => {});
               }
             },
@@ -821,9 +930,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
         video.addEventListener('volumechange', () => {
           const isAudible = !video.muted && video.volume > 0;
-          setSoundButtonState(isAudible);
+          syncSoundButton(soundBtn, isAudible);
           if (isAudible) {
-            pauseAllExcept(video);
+            pauseAndMuteAllExcept(video);
             video.dataset.hydrated = 'true';
             video.preload = 'metadata';
             video.controls = true;
@@ -839,18 +948,22 @@ document.addEventListener('DOMContentLoaded', () => {
 
             const enableAudible = video.muted || video.volume === 0;
             if (enableAudible) {
-              pauseAllExcept(video);
+              if (slideIndex !== activeIdx) {
+                activateSlide(slideIndex, { announce: false });
+                scrollToSlide(slide);
+              }
+              pauseAndMuteAllExcept(video);
               if (video.volume === 0) {
                 video.volume = 1;
               }
               video.controls = true;
               video.muted = false;
               video.dataset.userPaused = 'false';
-              setSoundButtonState(true);
+              syncSoundButton(soundBtn, true);
               ensureVoicedSourceAndPlay(true);
             } else {
               video.muted = true;
-              setSoundButtonState(false);
+              syncSoundButton(soundBtn, false);
             }
           });
         }
@@ -870,18 +983,6 @@ document.addEventListener('DOMContentLoaded', () => {
         carousel.classList.add('has-multiple');
         chrome.hidden = false;
 
-        let lastSettledIdx = 0;
-        let rafId = 0;
-        let scrollTimer = 0;
-
-        function scrollToSlide(slide) {
-          const targetLeft = slide.offsetLeft - Math.max(0, (track.clientWidth - slide.offsetWidth) / 2);
-          track.scrollTo({
-            left: targetLeft,
-            behavior: reducedMotionQuery.matches ? 'auto' : 'smooth',
-          });
-        }
-
         slides.forEach((slide, idx) => {
           const b = document.createElement('button');
           b.type = 'button';
@@ -889,58 +990,36 @@ document.addEventListener('DOMContentLoaded', () => {
           b.textContent = slide.dataset.markerName || `Story ${idx + 1}`;
           b.setAttribute('aria-label', `Go to ${b.textContent}`);
           b.setAttribute('aria-current', idx === 0 ? 'true' : 'false');
-          b.addEventListener('click', () => scrollToSlide(slide));
+          b.addEventListener('click', () => goToSlide(idx));
           markersNav.appendChild(b);
+          markerBtns.push(b);
         });
 
-        const markerBtns = [...markersNav.querySelectorAll('.story-chapter-btn')];
-
-        function nearestSlideIndex() {
-          const trackCenter = track.scrollLeft + track.clientWidth / 2;
-          let bestIdx = 0;
-          let bestDist = Infinity;
-          slides.forEach((s, i) => {
-            const center = s.offsetLeft + s.offsetWidth / 2;
-            const dist = Math.abs(center - trackCenter);
-            if (dist < bestDist) {
-              bestDist = dist;
-              bestIdx = i;
-            }
-          });
-          return bestIdx;
-        }
-
-        function syncMarkers(idx) {
-          markerBtns.forEach((b, i) => b.setAttribute('aria-current', String(i === idx)));
-        }
-
         function onSettle() {
+          pendingTargetIdx = null;
+          window.clearTimeout(pendingResetTimer);
           const idx = nearestSlideIndex();
-          syncMarkers(idx);
-          if (idx !== lastSettledIdx) {
-            lastSettledIdx = idx;
-            if (statusEl) statusEl.textContent = `Slide ${idx + 1} of ${slides.length}`;
-          }
+          activateSlide(idx, { announce: true });
         }
 
         if (prevBtn) {
           prevBtn.addEventListener('click', () => {
-            const target = (nearestSlideIndex() - 1 + slides.length) % slides.length;
-            scrollToSlide(slides[target]);
+            const base = pendingTargetIdx !== null ? pendingTargetIdx : nearestSlideIndex();
+            goToSlide((base - 1 + slides.length) % slides.length);
           });
         }
 
         if (nextBtn) {
           nextBtn.addEventListener('click', () => {
-            const target = (nearestSlideIndex() + 1) % slides.length;
-            scrollToSlide(slides[target]);
+            const base = pendingTargetIdx !== null ? pendingTargetIdx : nearestSlideIndex();
+            goToSlide((base + 1) % slides.length);
           });
         }
 
         track.addEventListener(
           'scroll',
           () => {
-            if (!rafId) {
+            if (pendingTargetIdx === null && !rafId) {
               rafId = window.requestAnimationFrame(() => {
                 rafId = 0;
                 syncMarkers(nearestSlideIndex());
@@ -948,7 +1027,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
             if (!('onscrollend' in window)) {
               window.clearTimeout(scrollTimer);
-              scrollTimer = window.setTimeout(onSettle, 120);
+              scrollTimer = window.setTimeout(onSettle, 140);
             }
           },
           { passive: true },

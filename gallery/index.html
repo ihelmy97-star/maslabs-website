@@ -43,7 +43,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="/styles.css?v=283.0">
+  <link rel="stylesheet" href="/styles.css?v=284.0">
 
   <!-- Schema.org Structured Data (@graph: BreadcrumbList + CollectionPage + VideoObject) -->
   <script type="application/ld+json">
@@ -79,16 +79,28 @@
           "url": "https://maslabs.app/",
           "email": "info@maslabs.app"
         },
-        "mainEntity": {
-          "@type": "VideoObject",
-          "name": "Everyday Family Story #1: Watching Baby Leo Grow",
-          "description": "Short real-app family organizer story showing how families replace paper checkup cards with separate profiles, official WHO growth percentile charts, and 100% offline AES-256 backups on iPhone.",
-          "thumbnailUrl": "https://maslabs.app/assets/demo/pilot_01_poster.webp",
-          "contentUrl": "https://maslabs.app/assets/demo/pilot_01_watching_baby_leo_grow_web_voiced.mp4",
-          "uploadDate": "2026-12-12",
-          "duration": "PT30S",
-          "inLanguage": ["en", "ar", "de", "es", "fr", "zh", "zh-Hant"]
-        }
+        "mainEntity": [
+          {
+            "@type": "VideoObject",
+            "name": "Everyday Family Story #1: Watching Baby Leo Grow",
+            "description": "Short real-app family organizer story showing how families replace paper checkup cards with separate profiles, official WHO growth percentile charts, and 100% offline AES-256 backups on iPhone.",
+            "thumbnailUrl": "https://maslabs.app/assets/demo/pilot_01_poster.webp",
+            "contentUrl": "https://maslabs.app/assets/demo/pilot_01_watching_baby_leo_grow_web_voiced.mp4",
+            "uploadDate": "2026-12-12",
+            "duration": "PT30S",
+            "inLanguage": ["en", "ar", "de", "es", "fr", "zh", "zh-Hant"]
+          },
+          {
+            "@type": "VideoObject",
+            "name": "Everyday Family Story #2: The Organized Doctor Visit",
+            "description": "Short real-app family organizer story showing how Sara opens her offline Health Summary PDF, complete vitals history, active supplement routines, and saved lab records in seconds with zero cloud accounts.",
+            "thumbnailUrl": "https://maslabs.app/assets/demo/story_02_poster.webp",
+            "contentUrl": "https://maslabs.app/assets/demo/story_02_organized_doctor_visit_web_voiced.mp4",
+            "uploadDate": "2026-12-13",
+            "duration": "PT30S",
+            "inLanguage": ["en", "ar", "de", "es", "fr", "zh", "zh-Hant"]
+          }
+        ]
       }
     ]
   }
@@ -157,7 +169,7 @@
     <section id="gallery-videos" class="section showcase-section" style="padding-top: 32px;">
       <div class="container">
         <div class="section-header">
-          <span class="section-tag">Featured Story</span>
+          <span class="section-tag">Featured Stories</span>
           <h2 class="section-title">Interactive Story Showcase</h2>
           <p class="section-desc">
             Select captions in any of our 7 supported languages or toggle English voiceover playback directly in your browser with zero third-party embeds or tracking cookies.
@@ -188,7 +200,7 @@
               class="story-slide"
               role="group"
               aria-roledescription="slide"
-              aria-label="1 of 1"
+              aria-label="1 of 2"
               data-marker-name="Watching Baby Leo Grow"
             >
               <div class="story-card">
@@ -225,6 +237,104 @@
                   <h3 class="story-title">Watching Baby Leo Grow</h3>
                   <p class="story-summary">
                     Replace crumpled pediatric checkup cards with separate family profiles, official WHO weight and height percentile charts, and 100% offline AES-256 backups on your iPhone.
+                  </p>
+
+                  <div class="story-controls-group">
+                    <button
+                      type="button"
+                      class="story-sound-btn"
+                      data-sound-toggle
+                      aria-pressed="false"
+                    >
+                      <svg class="story-sound-icon story-sound-icon-on" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+                        <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+                        <path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+                      </svg>
+                      <svg class="story-sound-icon story-sound-icon-off" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+                        <line x1="23" y1="9" x2="17" y2="15"/>
+                        <line x1="17" y1="9" x2="23" y2="15"/>
+                      </svg>
+                      <span class="story-sound-label">Listen With English Voiceover</span>
+                    </button>
+
+                    <div class="story-lang-wrap" role="group" aria-label="Select story subtitle language">
+                      <span class="story-lang-label">Captions &amp; Story Language (English Default):</span>
+                      <div class="story-lang-pills">
+                        <button type="button" class="story-lang-btn" data-lang="en" aria-pressed="true">EN</button>
+                        <button type="button" class="story-lang-btn" data-lang="ar" aria-pressed="false">العربية</button>
+                        <button type="button" class="story-lang-btn" data-lang="de" aria-pressed="false">Deutsch</button>
+                        <button type="button" class="story-lang-btn" data-lang="es" aria-pressed="false">Español</button>
+                        <button type="button" class="story-lang-btn" data-lang="fr" aria-pressed="false">Français</button>
+                        <button type="button" class="story-lang-btn" data-lang="zh" aria-pressed="false">简体中文</button>
+                        <button type="button" class="story-lang-btn" data-lang="zh-Hant" aria-pressed="false">繁體中文</button>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="story-cta-row">
+                    <a
+                      href="https://apps.apple.com/us/app/medifamily-pill-reminder/id6810080893"
+                      class="btn btn-primary"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Download Free on App Store
+                    </a>
+                    <a href="/" class="btn btn-secondary">
+                      Back to MediFamily Home
+                    </a>
+                  </div>
+
+                  <p class="story-disclaimer">
+                    Sample family organizer demonstration. MediFamily is not a medical device and does not diagnose, treat, cure, or prevent any medical condition.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="story-slide"
+              role="group"
+              aria-roledescription="slide"
+              aria-label="2 of 2"
+              data-marker-name="The Organized Doctor Visit"
+            >
+              <div class="story-card">
+                <div class="story-media-col">
+                  <div class="story-video-frame">
+                    <video
+                      class="story-video"
+                      loading="lazy"
+                      preload="none"
+                      muted
+                      playsinline
+                      loop
+                      width="540"
+                      height="960"
+                      poster="/assets/demo/story_02_poster.webp"
+                      data-src-muted="/assets/demo/story_02_organized_doctor_visit_web.mp4"
+                      data-src-voiced="/assets/demo/story_02_organized_doctor_visit_web_voiced.mp4"
+                      aria-label="Everyday Family Story: The Organized Doctor Visit showing MediFamily doctor-ready summary PDFs and offline records"
+                    >
+                      <source data-src="/assets/demo/story_02_organized_doctor_visit_web.mp4" type="video/mp4">
+                      <track kind="subtitles" src="/assets/demo/subtitles/story_02_en.vtt" srclang="en" label="English" default>
+                      <track kind="subtitles" src="/assets/demo/subtitles/story_02_ar.vtt" srclang="ar" label="العربية">
+                      <track kind="subtitles" src="/assets/demo/subtitles/story_02_de.vtt" srclang="de" label="Deutsch">
+                      <track kind="subtitles" src="/assets/demo/subtitles/story_02_es.vtt" srclang="es" label="Español">
+                      <track kind="subtitles" src="/assets/demo/subtitles/story_02_fr.vtt" srclang="fr" label="Français">
+                      <track kind="subtitles" src="/assets/demo/subtitles/story_02_zh.vtt" srclang="zh" label="简体中文">
+                      <track kind="subtitles" src="/assets/demo/subtitles/story_02_zh-Hant.vtt" srclang="zh-Hant" label="繁體中文">
+                    </video>
+                  </div>
+                </div>
+
+                <div class="story-details-col">
+                  <span class="story-kicker">Everyday Family Story #2</span>
+                  <h3 class="story-title">The Organized Doctor Visit</h3>
+                  <p class="story-summary">
+                    Walk into every appointment prepared with Sara's offline Health Summary PDF, complete vitals history, active supplement routines, and saved lab records in seconds. Zero cloud accounts and zero health data uploads.
                   </p>
 
                   <div class="story-controls-group">
@@ -353,6 +463,60 @@
           </div>
         </article>
 
+        <article class="story-card gallery-feature-card">
+          <div class="story-media-col">
+            <div class="gallery-phone-frame">
+              <img
+                src="/assets/demo/story_02_medical_vault_clean.webp"
+                alt="MediFamily Sara offline Medical Records vault showing Annual Lab Panel PDF attachment and blood pressure checkup notes"
+                class="gallery-shot-media"
+                width="540"
+                height="1174"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+          </div>
+
+          <div class="story-details-col">
+            <span class="story-kicker">Offline Medical Vault &amp; PDFs</span>
+            <h3 class="story-title">Every Lab File &amp; Doctor Summary Ready Offline</h3>
+            <p class="story-summary">
+              Store scanned lab PDFs, visit summaries, and family health history safely on your iPhone with zero cloud accounts and zero health data uploads.
+            </p>
+
+            <ul class="gallery-highlights-list">
+              <li>
+                <strong>Attach Lab PDFs &amp; Photos:</strong> Organize annual lab panels, imaging summaries, and visit notes inside your private on-device app sandbox.
+              </li>
+              <li>
+                <strong>Instant Search &amp; Category Filters:</strong> Filter files immediately by category, profile, or keyword during appointments.
+              </li>
+              <li>
+                <strong>Encrypted Local Backups:</strong> Back up your complete household vault offline with optional AES-256-CBC encrypted backups you control.
+              </li>
+            </ul>
+
+            <div class="story-cta-row">
+              <a
+                href="https://apps.apple.com/us/app/medifamily-pill-reminder/id6810080893"
+                class="btn btn-primary"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Download Free on App Store
+              </a>
+              <a href="/" class="btn btn-secondary">
+                Back to MediFamily Home
+              </a>
+            </div>
+
+            <p class="story-disclaimer">
+              Sample family organizer capture. MediFamily is not a medical device and does not diagnose, treat, cure, or prevent any medical condition.
+            </p>
+          </div>
+        </article>
+
         <div style="margin-top: 32px; padding: 18px 24px; background: rgba(255, 255, 255, 0.02); border: 1px solid var(--border-glass); border-radius: var(--radius-md); font-size: 13px; line-height: 1.6; color: var(--text-muted); text-align: center;">
           <strong>Consumer Non-Medical Disclaimer:</strong> MediFamily is a personal family health organizer and daily routine reminder utility. It is not a medical device, does not diagnose, treat, cure, or prevent any medical condition, and does not provide medical advice or dosage calculations.
         </div>
@@ -430,7 +594,7 @@
     </div>
   </footer>
 
-  <script src="/script.js?v=284.0" defer></script>
+  <script src="/script.js?v=285.0" defer></script>
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1b0a5e4726fe4b5c878e50621562fa73"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
