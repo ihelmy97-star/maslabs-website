@@ -726,7 +726,16 @@ document.addEventListener('DOMContentLoaded', () => {
       const track = carousel.querySelector('[data-story-track]');
       const slides = [...carousel.querySelectorAll('.story-slide')];
       const chrome = carousel.querySelector('[data-carousel-chrome]');
-      const markersNav = carousel.querySelector('[data-story-markers]');
+      const markersNav =
+        carousel.querySelector('[data-story-markers]') ||
+        carousel.querySelector('.story-chapters');
+      const dirBtn = carousel.querySelector('[data-story-dir-toggle]');
+      const dirLabel = carousel.querySelector('[data-story-dir-label]');
+      const dropdown = carousel.querySelector('[data-story-dropdown]');
+      const dropdownTitle = carousel.querySelector('[data-story-dropdown-title]');
+      const dropdownList = carousel.querySelector('[data-story-dropdown-list]');
+      const dropdownCloseBtn = carousel.querySelector('[data-story-dir-close]');
+      const counterEl = carousel.querySelector('[data-story-counter]');
       const prevBtn = carousel.querySelector('[data-direction="previous"]');
       const nextBtn = carousel.querySelector('[data-direction="next"]');
       const statusEl = carousel.querySelector('[data-story-status]');
@@ -741,6 +750,7 @@ document.addEventListener('DOMContentLoaded', () => {
       let rafId = 0;
       let scrollTimer = 0;
       const markerBtns = [];
+      const dropdownItems = [];
 
       slides.forEach((slide, idx) => {
         const video = slide.querySelector('.story-video');
@@ -767,24 +777,57 @@ document.addEventListener('DOMContentLoaded', () => {
         return bestIdx;
       }
 
+      function syncRailFades(rail) {
+        if (!rail) return;
+        const maxScroll = rail.scrollWidth - rail.clientWidth;
+        rail.classList.toggle('has-left', rail.scrollLeft > 4);
+        rail.classList.toggle('has-right', maxScroll > 4 && maxScroll - rail.scrollLeft > 4);
+      }
+
+      function updateCounter(idx) {
+        if (counterEl) {
+          counterEl.textContent = `${idx + 1} / ${slides.length}`;
+        }
+      }
+
+      function closeDropdown({ returnFocus = false } = {}) {
+        if (!dropdown || dropdown.hidden) return;
+        dropdown.hidden = true;
+        if (dirBtn) {
+          dirBtn.setAttribute('aria-expanded', 'false');
+          if (returnFocus) {
+            dirBtn.focus();
+          }
+        }
+      }
+
+      function openDropdown() {
+        if (!dropdown || !dropdown.hidden) return;
+        dropdown.hidden = false;
+        if (dirBtn) {
+          dirBtn.setAttribute('aria-expanded', 'true');
+        }
+      }
+
       function syncMarkers(idx) {
-        markerBtns.forEach((b, i) => b.setAttribute('aria-current', String(i === idx)));
+        markerBtns.forEach((b, i) => {
+          const active = i === idx;
+          b.setAttribute('aria-current', String(active));
+          b.classList.toggle('is-active', active);
+        });
+        dropdownItems.forEach((item, i) => {
+          item.setAttribute('aria-current', String(i === idx));
+        });
+        updateCounter(idx);
+
         const activeBtn = markerBtns[idx];
         if (markersNav && activeBtn) {
-          const navLeft = markersNav.scrollLeft;
-          const navRight = navLeft + markersNav.clientWidth;
-          const btnLeft = activeBtn.offsetLeft;
-          const btnRight = btnLeft + activeBtn.offsetWidth;
-          if (btnLeft < navLeft || btnRight > navRight) {
-            const targetLeft = Math.max(
-              0,
-              btnLeft - (markersNav.clientWidth - activeBtn.offsetWidth) / 2,
-            );
-            markersNav.scrollTo({
-              left: targetLeft,
-              behavior: reducedMotionQuery.matches ? 'auto' : 'smooth',
-            });
-          }
+          const targetLeft = activeBtn.offsetLeft - (markersNav.clientWidth - activeBtn.offsetWidth) / 2;
+          markersNav.scrollTo({
+            left: Math.max(0, targetLeft),
+            behavior: reducedMotionQuery.matches ? 'auto' : 'smooth',
+          });
+          syncRailFades(markersNav);
         }
       }
 
@@ -1000,17 +1043,130 @@ document.addEventListener('DOMContentLoaded', () => {
         carousel.classList.add('has-multiple');
         chrome.hidden = false;
 
+        if (dirLabel) {
+          dirLabel.textContent = `All ${slides.length} Stories`;
+        }
+        if (dropdownTitle) {
+          dropdownTitle.textContent = `All ${slides.length} Everyday Family Stories`;
+        }
+        updateCounter(0);
+
+        const categoryOrder = ['Medications', 'Records & Visits', 'Family & Privacy', 'Daily Habits'];
+        const groupedSlides = new Map();
+
         slides.forEach((slide, idx) => {
-          const b = document.createElement('button');
-          b.type = 'button';
-          b.className = 'story-chapter-btn';
-          b.textContent = slide.dataset.markerName || `Story ${idx + 1}`;
-          b.setAttribute('aria-label', `Go to ${b.textContent}`);
-          b.setAttribute('aria-current', idx === 0 ? 'true' : 'false');
-          b.addEventListener('click', () => goToSlide(idx));
-          markersNav.appendChild(b);
-          markerBtns.push(b);
+          const numBadge = String(idx + 1).padStart(2, '0');
+          const fullTitle = slide.dataset.markerName || `Story ${idx + 1}`;
+          const shortText = slide.dataset.shortLabel || fullTitle;
+          const category = (slide.dataset.storyCategory || 'More Stories').trim();
+
+          const chipBtn = document.createElement('button');
+          chipBtn.type = 'button';
+          chipBtn.className = 'story-chapter-btn';
+          if (idx === 0) chipBtn.classList.add('is-active');
+          chipBtn.setAttribute('aria-label', `Story ${idx + 1}: ${fullTitle}`);
+          chipBtn.setAttribute('aria-current', idx === 0 ? 'true' : 'false');
+
+          const numSpan = document.createElement('span');
+          numSpan.className = 'story-chip-num';
+          numSpan.textContent = numBadge;
+          const textSpan = document.createElement('span');
+          textSpan.textContent = shortText;
+          chipBtn.appendChild(numSpan);
+          chipBtn.appendChild(textSpan);
+
+          chipBtn.addEventListener('click', () => goToSlide(idx));
+          markersNav.appendChild(chipBtn);
+          markerBtns.push(chipBtn);
+
+          if (!groupedSlides.has(category)) {
+            groupedSlides.set(category, []);
+          }
+          groupedSlides.get(category).push({ idx, numBadge, fullTitle });
         });
+
+        if (dropdownList) {
+          const orderedCategories = [
+            ...categoryOrder.filter((cat) => groupedSlides.has(cat)),
+            ...[...groupedSlides.keys()].filter((cat) => !categoryOrder.includes(cat)),
+          ];
+
+          orderedCategories.forEach((category) => {
+            const groupEl = document.createElement('div');
+            groupEl.className = 'story-dropdown-group';
+
+            const groupTitle = document.createElement('div');
+            groupTitle.className = 'story-dropdown-group-title';
+            groupTitle.textContent = category;
+            groupEl.appendChild(groupTitle);
+
+            groupedSlides.get(category).forEach(({ idx, numBadge, fullTitle }) => {
+              const itemBtn = document.createElement('button');
+              itemBtn.type = 'button';
+              itemBtn.className = 'story-dropdown-item';
+              itemBtn.setAttribute('aria-current', idx === 0 ? 'true' : 'false');
+
+              const itemNum = document.createElement('span');
+              itemNum.className = 'story-chip-num';
+              itemNum.textContent = numBadge;
+              const itemLabel = document.createElement('span');
+              itemLabel.textContent = fullTitle;
+              itemBtn.appendChild(itemNum);
+              itemBtn.appendChild(itemLabel);
+
+              itemBtn.addEventListener('click', () => {
+                goToSlide(idx);
+                closeDropdown();
+              });
+              groupEl.appendChild(itemBtn);
+              dropdownItems[idx] = itemBtn;
+            });
+
+            dropdownList.appendChild(groupEl);
+          });
+        }
+
+        if (dirBtn && dropdown) {
+          dirBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            if (dropdown.hidden) {
+              openDropdown();
+            } else {
+              closeDropdown();
+            }
+          });
+        }
+
+        if (dropdownCloseBtn) {
+          dropdownCloseBtn.addEventListener('click', () => {
+            closeDropdown({ returnFocus: true });
+          });
+        }
+
+        document.addEventListener('click', (e) => {
+          if (dropdown && !dropdown.hidden && !chrome.contains(e.target)) {
+            closeDropdown();
+          }
+        });
+
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && dropdown && !dropdown.hidden) {
+            e.preventDefault();
+            closeDropdown({ returnFocus: true });
+          }
+        });
+
+        markersNav.addEventListener(
+          'scroll',
+          () => syncRailFades(markersNav),
+          { passive: true },
+        );
+        window.addEventListener(
+          'resize',
+          () => syncRailFades(markersNav),
+          { passive: true },
+        );
+        window.requestAnimationFrame(() => syncRailFades(markersNav));
 
         function onSettle() {
           pendingTargetIdx = null;

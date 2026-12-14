@@ -43,7 +43,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="/styles.css?v=287.0">
+  <link rel="stylesheet" href="/styles.css?v=289.0">
 
   <!-- Schema.org Structured Data (@graph: BreadcrumbList + CollectionPage + VideoObject) -->
   <script type="application/ld+json">
@@ -263,15 +263,34 @@
           aria-label="Everyday Family Stories Gallery"
           data-story-carousel
         >
-          <div class="story-toolbar" data-carousel-chrome hidden>
-            <nav class="story-chapters" aria-label="Choose a family story" data-story-markers></nav>
-            <div class="story-nav-buttons">
-              <button type="button" class="story-nav-btn" data-direction="previous" aria-label="Previous story">
-                <span aria-hidden="true">&#8592;</span>
+          <div class="story-nav-bar" data-carousel-chrome hidden>
+            <div class="story-chapters" role="region" aria-label="Choose a story" data-story-markers></div>
+
+            <div class="story-controls-row">
+              <button
+                type="button"
+                class="story-dir-btn"
+                data-story-dir-toggle
+                aria-expanded="false"
+                aria-controls="gallery-story-dropdown"
+              >
+                <span data-story-dir-label>All 10 Stories</span>
+                <span aria-hidden="true">&#9662;</span>
               </button>
-              <button type="button" class="story-nav-btn" data-direction="next" aria-label="Next story">
-                <span aria-hidden="true">&#8594;</span>
-              </button>
+
+              <div class="story-stepper">
+                <button type="button" class="story-nav-btn" data-direction="previous" aria-label="Previous story">&#8592;</button>
+                <span class="story-counter" data-story-counter aria-live="polite">1 / 10</span>
+                <button type="button" class="story-nav-btn" data-direction="next" aria-label="Next story">&#8594;</button>
+              </div>
+            </div>
+
+            <div id="gallery-story-dropdown" class="story-dropdown" data-story-dropdown hidden role="region" aria-label="All stories grouped by category">
+              <div class="story-dropdown-header">
+                <span class="story-dropdown-heading" data-story-dropdown-title>All 10 Everyday Family Stories</span>
+                <button type="button" class="story-dropdown-close" data-story-dir-close aria-label="Close stories list">Close</button>
+              </div>
+              <div class="story-dropdown-list" data-story-dropdown-list></div>
             </div>
           </div>
 
@@ -282,6 +301,8 @@
               aria-roledescription="slide"
               aria-label="1 of 10"
               data-marker-name="The Medicine Cabinet Challenge"
+              data-short-label="Cabinet Stock"
+              data-story-category="Medications"
             >
               <div class="story-card">
                 <div class="story-media-col">
@@ -380,6 +401,8 @@
               aria-roledescription="slide"
               aria-label="2 of 10"
               data-marker-name="The Organized Doctor Visit"
+              data-short-label="Doctor Visit"
+              data-story-category="Records &amp; Visits"
             >
               <div class="story-card">
                 <div class="story-media-col">
@@ -478,6 +501,8 @@
               aria-roledescription="slide"
               aria-label="3 of 10"
               data-marker-name="Watching Baby Leo Grow"
+              data-short-label="Baby Growth"
+              data-story-category="Family &amp; Privacy"
             >
               <div class="story-card">
                 <div class="story-media-col">
@@ -576,6 +601,8 @@
               aria-roledescription="slide"
               aria-label="4 of 10"
               data-marker-name="No More Double-Dose Guessing"
+              data-short-label="Double-Dose"
+              data-story-category="Medications"
             >
               <div class="story-card">
                 <div class="story-media-col">
@@ -674,6 +701,8 @@
               aria-roledescription="slide"
               aria-label="5 of 10"
               data-marker-name="The Busy-Day Reminder Rescue"
+              data-short-label="Reminder Rescue"
+              data-story-category="Medications"
             >
               <div class="story-card">
                 <div class="story-media-col">
@@ -772,6 +801,8 @@
               aria-roledescription="slide"
               aria-label="6 of 10"
               data-marker-name="One Vault for the Whole Household"
+              data-short-label="Household Vault"
+              data-story-category="Family &amp; Privacy"
             >
               <div class="story-card">
                 <div class="story-media-col">
@@ -870,6 +901,8 @@
               aria-roledescription="slide"
               aria-label="7 of 10"
               data-marker-name="Lost Phone, Calm Encrypted Recovery"
+              data-short-label="Cloud Recovery"
+              data-story-category="Family &amp; Privacy"
             >
               <div class="story-card">
                 <div class="story-media-col">
@@ -968,6 +1001,8 @@
               aria-roledescription="slide"
               aria-label="8 of 10"
               data-marker-name="The Weekend Family Handoff"
+              data-short-label="Family Handoff"
+              data-story-category="Records &amp; Visits"
             >
               <div class="story-card">
                 <div class="story-media-col">
@@ -1066,6 +1101,8 @@
               aria-roledescription="slide"
               aria-label="9 of 10"
               data-marker-name="Two Languages, One Family"
+              data-short-label="7 Languages"
+              data-story-category="Family &amp; Privacy"
             >
               <div class="story-card">
                 <div class="story-media-col">
@@ -1164,6 +1201,8 @@
               aria-roledescription="slide"
               aria-label="10 of 10"
               data-marker-name="The Desk Hydration Nudge"
+              data-short-label="Hydration Nudge"
+              data-story-category="Daily Habits"
             >
               <div class="story-card">
                 <div class="story-media-col">
@@ -1890,7 +1929,7 @@
     </div>
   </footer>
 
-  <script src="/script.js?v=286.0" defer></script>
+  <script src="/script.js?v=287.0" defer></script>
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1b0a5e4726fe4b5c878e50621562fa73"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
