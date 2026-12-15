@@ -938,6 +938,202 @@ picture.brand-picture {
   gap: 16px;
 }
 
+/* Two-Tier Multi-App Footer Social Groups */
+.footer-social-groups {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.footer-social-groups.footer-legal-social {
+  margin-top: 0;
+}
+
+.footer-social-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer-social-label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  line-height: 1.2;
+}
+
+.footer-social-divider {
+  width: 1px;
+  height: 40px;
+  background: var(--border-glass);
+  align-self: flex-end;
+  flex-shrink: 0;
+}
+
+.footer-social-links {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-social-link {
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border-glass);
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.footer-social-link svg {
+  width: 20px;
+  height: 20px;
+  display: block;
+  fill: currentColor;
+  flex: none;
+  pointer-events: none;
+}
+
+.footer-social-link:hover {
+  color: #14b8a6;
+  border-color: rgba(20, 184, 166, 0.55);
+  background: rgba(20, 184, 166, 0.14);
+  transform: translateY(-2px);
+}
+
+.footer-social-link:focus-visible {
+  outline: 2px solid #14b8a6;
+  outline-offset: 2px;
+  color: #14b8a6;
+  border-color: #14b8a6;
+}
+
+@media (max-width: 280px) {
+  .footer-social-divider {
+    display: none;
+  }
+}
+
+/* Press Kit Official Channels & Media Links */
+.press-channels-section {
+  padding: 0 0 64px;
+}
+
+.press-channels-container {
+  max-width: 920px;
+}
+
+.press-channels-intro {
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.6;
+  margin-top: 8px;
+  margin-bottom: 22px;
+}
+
+.press-channels-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+  gap: 24px;
+}
+
+.press-channel-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-glass);
+  border-radius: var(--radius-lg);
+  padding: 26px;
+}
+
+.press-channel-card h3 {
+  font-size: 18px;
+  margin-bottom: 14px;
+  color: var(--text-primary);
+}
+
+.press-channel-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.press-channel-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-glass);
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.press-channel-link:hover {
+  color: #14b8a6;
+  border-color: rgba(20, 184, 166, 0.55);
+  background: rgba(20, 184, 166, 0.12);
+}
+
+.press-channel-link:focus-visible {
+  outline: 2px solid #14b8a6;
+  outline-offset: 2px;
+  color: #14b8a6;
+  border-color: #14b8a6;
+}
+
+.press-channel-icon {
+  width: 20px;
+  height: 20px;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.press-channel-icon svg {
+  width: 20px;
+  height: 20px;
+  display: block;
+  fill: currentColor;
+  flex: none;
+  pointer-events: none;
+}
+
+.press-channel-meta {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.press-channel-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.press-channel-link:hover .press-channel-name,
+.press-channel-link:focus-visible .press-channel-name {
+  color: #5eead4;
+}
+
+.press-channel-handle {
+  font-size: 12.5px;
+  color: var(--primary-cyan);
+  overflow-wrap: anywhere;
+}
+
 /* Toast Notification */
 .toast {
   position: fixed;
