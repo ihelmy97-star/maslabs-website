@@ -6,8 +6,21 @@
     "latest_build": 1,
     "staged_build": 1,
     "min_supported_version": "1.0.0",
-    "release_date": "2026-11-15",
-    "release_notes": "Initial release preparation.",
+    "release_date": "2026-12-20",
+    "release_notes": "Initial release of AutoFamily with offline vehicle maintenance schedules, service logs, fuel and EV tracking, spare parts inventory, digital glovebox, Zero-GPS Special Trips, and AES-256-CBC encrypted local backups.",
+    "release_notes_localized": {
+      "en": "Initial release of AutoFamily with offline vehicle maintenance schedules, service logs, fuel and EV tracking, spare parts inventory, digital glovebox, Zero-GPS Special Trips, and AES-256-CBC encrypted local backups.",
+      "ar": "الإصدار الأول من AutoFamily لإدارة صيانة المركبات دون إنترنت، وسجلات الخدمة، والوقود والمركبات الكهربائية، وقطع الغيار، والدرج الرقمي، والرحلات الخاصة دون GPS، والنسخ الاحتياطي المحلي المشفر AES-256-CBC.",
+      "fr": "Première version d'AutoFamily avec gestion hors ligne de l'entretien, carnets de service, suivi carburant et EV, pièces détachées, boîte à gants numérique, trajets spéciaux sans GPS et sauvegardes locales chiffrées AES-256-CBC.",
+      "de": "Erste Version von AutoFamily mit Offline-Wartungsplänen, Serviceprotokollen, Kraftstoff- und EV-Tracking, Ersatzteillager, digitalem Handschuhfach, GPS-freien Sonderfahrten und AES-256-CBC-verschlüsselten lokalen Backups.",
+      "es": "Lanzamiento inicial de AutoFamily con mantenimiento sin conexión, historial de servicio, control de combustible y EV, repuestos, guantera digital, viajes especiales sin GPS y copias locales cifradas con AES-256-CBC.",
+      "pt": "Lançamento inicial do AutoFamily com manutenção offline, registros de serviço, combustível e EV, estoque de peças, porta-luvas digital, viagens especiais sem GPS e backups locais criptografados AES-256-CBC.",
+      "zh": "AutoFamily 首发版本，支持离线车辆保养计划、维修日志、燃油与电动车记录、备件库存、电子手套箱、无 GPS 特殊行程以及 AES-256-CBC 本地加密备份。",
+      "zh-Hant": "AutoFamily 首發版本，支援離線車輛保養計畫、維修紀錄、燃油與電動車追蹤、備件庫存、電子手套箱、無 GPS 特殊行程以及 AES-256-CBC 本機加密備份。",
+      "ru": "Первый выпуск AutoFamily с офлайн-графиками ТО, историей обслуживания, учетом топлива и EV, складом запчастей, цифровым бардачком, спецпоездками без GPS и локальными резервными копиями с шифрованием AES-256-CBC.",
+      "ko": "오프라인 차량 정비 일정, 서비스 기록, 주유 및 EV 추적, 부품 재고, 디지털 글러브박스, 무 GPS 특별 주행, AES-256-CBC 암호화 로컬 백업을 지원하는 AutoFamily 첫 출시 버전입니다.",
+      "vi": "Phiên bản đầu tiên của AutoFamily với lịch bảo dưỡng ngoại tuyến, nhật ký dịch vụ, theo dõi nhiên liệu và xe điện, kho phụ tùng, ngăn đựng giấy tờ số, chuyến đi đặc biệt không GPS và sao lưu cục bộ mã hóa AES-256-CBC."
+    },
     "store_url": ""
   },
   "android": {
@@ -15,8 +28,21 @@
     "latest_build": 1,
     "staged_build": 1,
     "min_supported_version": "1.0.0",
-    "release_date": "2026-11-15",
-    "release_notes": "Initial release preparation.",
+    "release_date": "2026-12-20",
+    "release_notes": "Initial release of AutoFamily with offline vehicle maintenance schedules, service logs, fuel and EV tracking, spare parts inventory, digital glovebox, Zero-GPS Special Trips, and AES-256-CBC encrypted local backups.",
+    "release_notes_localized": {
+      "en": "Initial release of AutoFamily with offline vehicle maintenance schedules, service logs, fuel and EV tracking, spare parts inventory, digital glovebox, Zero-GPS Special Trips, and AES-256-CBC encrypted local backups.",
+      "ar": "الإصدار الأول من AutoFamily لإدارة صيانة المركبات دون إنترنت، وسجلات الخدمة، والوقود والمركبات الكهربائية، وقطع الغيار، والدرج الرقمي، والرحلات الخاصة دون GPS، والنسخ الاحتياطي المحلي المشفر AES-256-CBC.",
+      "fr": "Première version d'AutoFamily avec gestion hors ligne de l'entretien, carnets de service, suivi carburant et EV, pièces détachées, boîte à gants numérique, trajets spéciaux sans GPS et sauvegardes locales chiffrées AES-256-CBC.",
+      "de": "Erste Version von AutoFamily mit Offline-Wartungsplänen, Serviceprotokollen, Kraftstoff- und EV-Tracking, Ersatzteillager, digitalem Handschuhfach, GPS-freien Sonderfahrten und AES-256-CBC-verschlüsselten lokalen Backups.",
+      "es": "Lanzamiento inicial de AutoFamily con mantenimiento sin conexión, historial de servicio, control de combustible y EV, repuestos, guantera digital, viajes especiales sin GPS y copias locales cifradas con AES-256-CBC.",
+      "pt": "Lançamento inicial do AutoFamily com manutenção offline, registros de serviço, combustível e EV, estoque de peças, porta-luvas digital, viagens especiais sem GPS e backups locais criptografados AES-256-CBC.",
+      "zh": "AutoFamily 首发版本，支持离线车辆保养计划、维修日志、燃油与电动车记录、备件库存、电子手套箱、无 GPS 特殊行程以及 AES-256-CBC 本地加密备份。",
+      "zh-Hant": "AutoFamily 首發版本，支援離線車輛保養計畫、維修紀錄、燃油與電動車追蹤、備件庫存、電子手套箱、無 GPS 特殊行程以及 AES-256-CBC 本機加密備份。",
+      "ru": "Первый выпуск AutoFamily с офлайн-графиками ТО, историей обслуживания, учетом топлива и EV, складом запчастей, цифровым бардачком, спецпоездками без GPS и локальными резервными копиями с шифрованием AES-256-CBC.",
+      "ko": "오프라인 차량 정비 일정, 서비스 기록, 주유 및 EV 추적, 부품 재고, 디지털 글러브박스, 무 GPS 특별 주행, AES-256-CBC 암호화 로컬 백업을 지원하는 AutoFamily 첫 출시 버전입니다.",
+      "vi": "Phiên bản đầu tiên của AutoFamily với lịch bảo dưỡng ngoại tuyến, nhật ký dịch vụ, theo dõi nhiên liệu và xe điện, kho phụ tùng, ngăn đựng giấy tờ số, chuyến đi đặc biệt không GPS và sao lưu cục bộ mã hóa AES-256-CBC."
+    },
     "store_url": ""
   },
   "promo_campaign": {
