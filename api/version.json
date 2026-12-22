@@ -57,51 +57,51 @@
     "reward": "MediFamily Pro Lifetime Membership ($59.99 Value)"
   },
   "announcement": {
-    "id": "v25_1_2_welcome",
+    "id": "year_end_cabinet_reset_2026",
     "is_enabled": true,
-    "start_local_date": "2026-12-13",
-    "end_local_date": "2027-01-20",
-    "title": "Welcome to MediFamily v25.1.2",
-    "message": "Faster first-profile setup, clearer Family Pro plans, and smoother 7-language reliability are now live.",
-    "details": "What is new in MediFamily v25.1.2:\n\n- Faster First-Profile Setup: New households can add their first family profile right away and open the Quick Tour anytime.\n- Clearer Family Pro Membership: Updated plan view with transparent renewal info, Free Starter labels, and Apple Family Sharing for up to 6 family members on Annual and Lifetime plans.\n- Dynamic Zero-Profile Safety & Grammar Polish: Safe recovery across screens when zero profiles exist, natural 7-language plurals, clear offline backup email helper text, and refined rating timing.\n\nThank you for trusting MediFamily with your family's care.",
+    "start_local_date": "2026-12-22",
+    "end_local_date": "2027-01-21",
+    "title": "Year-End Pill Cabinet Reset",
+    "message": "Check box expiry dates, refresh refill alerts, and export a clean family PDF before 2027.",
+    "details": "Join the Year-End Pill Cabinet Reset through January 21:\n\n- Check Expiry Dates: Review every box and batch in your household cabinet so expired items are cleared before 2027.\n- Refresh Refill Alerts: Update stock counts and daily schedules across all family profiles in one private offline vault.\n- Export a Clean Family PDF: Generate an updated household summary ready for your next doctor visit, saved privately on your device.\n\nThank you for organizing your family routine with MediFamily.",
     "cta_label": "View Details",
     "cta_action": "info",
     "accent_theme": "emerald",
     "localized": {
       "ar": {
-        "title": "مرحباً بك في MediFamily v25.1.2",
-        "message": "إعداد أسرع للملف الشخصي الأول، عرض أوضح لخطط العائلة، واستقرار أعلى بجميع اللغات السبع.",
-        "details": "الجديد في MediFamily v25.1.2:\n\n- إعداد أسرع للملف الأول: يمكن للعائلات الجديدة إضافة أول ملف شخصي فوراً مع إمكانية فتح الجولة السريعة في أي وقت.\n- وضوح أكبر في شاشة العضوية: عرض شفاف لتفاصيل التجديد وتسميات باقة البداية المجانية ومشاركة العائلة من Apple لما يصل إلى 6 أفراد في الباقة السنوية ومدى الحياة.\n- أمان ودقة لغوية: استعادة آمنة عند خلو الملفات، صيغ جمع دقيقة بجميع اللغات السبع، توضيح حفظ بريد النسخ الاحتياطي محلياً، وضبط أدق لتوقيت طلب التقييم.\n\nشكراً لثقتك في MediFamily لرعاية عائلتك.",
+        "title": "تحدي ترتيب خزانة الأدوية لنهاية العام",
+        "message": "راجع تواريخ صلاحية العلب، حدّث تنبيهات إعادة التزويد، وصدّر ملخص عائلتك بملف PDF قبل 2027.",
+        "details": "شارك في تحدي ترتيب خزانة الأدوية لنهاية العام حتى 21 يناير:\n\n- مراجعة تواريخ الصلاحية: افحص كل علبة ودفعة في خزانة المنزل للتخلص من الأصناف المنتهية قبل 2027.\n- تحديث تنبيهات المخزون: اضبط الكميات وجداول التذكير اليومية لجميع أفراد العائلة في خزنة واحدة خاصة دون إنترنت.\n- تصدير ملخص عائلي جاهز: أنشئ تقرير PDF محدّثاً ليكون جاهزاً لزيارتك القادمة للطبيب مع بقاء بياناتك على جهازك.\n\nشكراً لاختيارك MediFamily لتنظيم روتين عائلتك اليومي.",
         "cta_label": "عرض التفاصيل"
       },
       "fr": {
-        "title": "Bienvenue dans MediFamily v25.1.2",
-        "message": "Création plus rapide du premier profil, plans Famille plus clairs et fiabilité renforcée en 7 langues.",
-        "details": "Nouveautés de MediFamily v25.1.2 :\n\n- Premier profil simplifié : les nouveaux foyers ajoutent leur premier membre sans délai et peuvent consulter le guide à tout moment.\n- Abonnement plus lisible : affichage clair du renouvellement, libellés Starter gratuit et Partage familial Apple jusqu'à 6 membres sur Annuel et À vie.\n- Stabilité et précision linguistique : retour sécurisé sans profil actif, pluriels soignés en 7 langues, aide claire pour l'e-mail de sauvegarde hors ligne et sollicitation d'avis plus adaptée.\n\nMerci de faire confiance à MediFamily pour la santé de votre famille.",
+        "title": "Bilan de fin d'année de l'armoire",
+        "message": "Vérifiez les dates d'expiration, mettez à jour vos rappels de stock et exportez un PDF familial clair.",
+        "details": "Participez au défi Bilan de fin d'année jusqu'au 21 janvier :\n\n- Vérifier les dates d'expiration : passez en revue chaque boîte et chaque lot de votre foyer avant 2027.\n- Actualiser vos alertes de stock : mettez à jour les quantités restantes et les routines quotidiennes de chaque profil hors ligne.\n- Exporter un PDF familial clair : créez un récapitulatif à jour prêt pour votre prochain rendez-vous chez le médecin, enregistré en privé sur votre appareil.\n\nMerci d'organiser le quotidien de votre famille avec MediFamily.",
         "cta_label": "Voir les détails"
       },
       "de": {
-        "title": "Willkommen bei MediFamily v25.1.2",
-        "message": "Schnellere Ersteinrichtung, klarere Familienpläne und flüssigere Abläufe in allen 7 Sprachen.",
-        "details": "Neu in MediFamily v25.1.2:\n\n- Schnellerer Einstieg: Neue Haushalte legen das erste Profil direkt an und öffnen die Kurztour jederzeit bei Bedarf.\n- Klarere Mitgliedschaftsseite: Transparente Verlängerungshinweise, Starter-Bezeichnungen sowie Apple Familienfreigabe für bis zu 6 Familienmitglieder im Jahres- und Lifetime-Tarif.\n- Mehr Sicherheit und Sprachpräzision: Sichere Navigation ohne aktives Profil, saubere Pluralformen in 7 Sprachen, klarer Hinweis zur lokalen Backup-E-Mail und besseres Bewertungstiming.\n\nVielen Dank, dass Sie MediFamily die Gesundheit Ihrer Familie anvertrauen.",
+        "title": "Jahresend-Check der Hausapotheke",
+        "message": "Prüfen Sie Ablaufdaten, aktualisieren Sie Vorratshinweise und exportieren Sie Ihr aktuelles Familien-PDF.",
+        "details": "Machen Sie bis zum 21. Januar beim Jahresend-Check der Hausapotheke mit:\n\n- Ablaufdaten prüfen: Kontrollieren Sie alle Packungen und Chargen im Haushalt noch vor 2027.\n- Vorratshinweise aktualisieren: Bringen Sie Bestände und tägliche Zeitpläne aller Familienprofile offline auf den neuesten Stand.\n- Aktuelles Familien-PDF exportieren: Erstellen Sie eine übersichtliche Zusammenfassung für den nächsten Arztbesuch, privat auf Ihrem Gerät gespeichert.\n\nVielen Dank, dass Sie Ihren Familienalltag mit MediFamily organisieren.",
         "cta_label": "Details ansehen"
       },
       "es": {
-        "title": "Bienvenido a MediFamily v25.1.2",
-        "message": "Configuración inicial más rápida, planes familiares más claros y mayor fluidez en los 7 idiomas.",
-        "details": "Novedades en MediFamily v25.1.2:\n\n- Primer perfil más ágil: las familias nuevas crean su primer perfil de inmediato y abren el recorrido rápido cuando quieran.\n- Membresía más clara: detalles transparentes de renovación, etiquetas del plan Inicial gratuito y En Familia de Apple para hasta 6 miembros en planes Anual y Vitalicio.\n- Seguridad y precisión en 7 idiomas: recuperación segura sin perfiles activos, plurales cuidados, texto claro para el correo de respaldo sin conexión y mejor momento para valorar.\n\nGracias por confiar en MediFamily para el cuidado de tu familia.",
+        "title": "Revisión de fin de año del botiquín",
+        "message": "Revisa fechas de caducidad, actualiza alertas de reposición y exporta tu PDF familiar claro antes de 2027.",
+        "details": "Únete a la Revisión de fin de año del botiquín hasta el 21 de enero:\n\n- Revisar fechas de caducidad: comprueba cada caja y lote de tu hogar para despejar los productos vencidos antes de 2027.\n- Actualizar alertas de existencias: pon al día las cantidades y rutinas diarias de todos los perfiles familiares sin conexión.\n- Exportar un PDF familiar claro: genera un resumen actualizado listo para tu próxima visita al médico, guardado de forma privada en tu dispositivo.\n\nGracias por organizar la rutina de tu familia con MediFamily.",
         "cta_label": "Ver detalles"
       },
       "zh": {
-        "title": "欢迎使用 MediFamily v25.1.2",
-        "message": "更快捷的首个档案创建、更清晰的家庭共享方案，以及更流畅的 7 语言体验现已上线。",
-        "details": "MediFamily v25.1.2 更新内容：\n\n- 更快捷的首个档案设置：新家庭用户可立即添加第一位成员档案，并随时开启快速导览。\n- 更清晰的会员方案页面：明确展示续订说明、免费入门标识，以及年度与终身方案最多支持 6 位家庭成员的 Apple 家人共享。\n- 零档案安全恢复与多语言细节优化：无档案状态自动安全引导、完善 7 种语言复数语法、清晰说明本地备份验证邮箱用途，并优化评分弹窗时机。\n\n感谢您信赖 MediFamily 守护全家健康。",
+        "title": "年底家庭药箱整理挑战",
+        "message": "在 2027 年前核对药盒有效期、更新补货提醒，并离线导出清晰的家庭 PDF 汇总。",
+        "details": "欢迎在 1 月 21 日前参与年底家庭药箱整理挑战：\n\n- 核对有效期：逐一检查家中每一盒与每一批次的有效期，在 2027 年前清理过期物品。\n- 更新补货与日程：在本地私密空间中离线更新所有家庭成员的库存数量与每日提醒。\n- 导出家庭 PDF 汇总：生成最新的家庭清单，随时带去见医生，所有数据仅保留在您的设备本地。\n\n感谢您使用 MediFamily 规划全家日常。",
         "cta_label": "查看详情"
       },
       "zh-Hant": {
-        "title": "歡迎使用 MediFamily v25.1.2",
-        "message": "更快速的首個檔案建立、更清楚的家庭共享方案，以及更流暢的 7 語言體驗現已上線。",
-        "details": "MediFamily v25.1.2 更新內容：\n\n- 更快速的首個檔案設定：新家庭用戶可立即新增第一位成員檔案，並隨時開啟快速導覽。\n- 更清楚的會員方案頁面：透明呈現續訂資訊、免費入門標示，以及年度與終身方案最多支援 6 位家庭成員的 Apple 家人共享。\n- 零檔案安全復原與多語言細節最佳化：無檔案狀態安全引導、完善 7 種語言複數文法、清楚說明本機備份電子郵件用途，並最佳化評分提示時機。\n\n感謝您信賴 MediFamily 守護全家健康。",
+        "title": "年底家庭藥箱整理挑戰",
+        "message": "在 2027 年前核對藥盒有效期限、更新補貨提醒，並離線匯出清晰的家庭 PDF 彙整。",
+        "details": "歡迎在 1 月 21 日前參與年底家庭藥箱整理挑戰：\n\n- 核對有效期限：逐一檢查家中每一盒與每一批次的有效期限，在 2027 年前清理過期品項。\n- 更新補貨與日程：在本機私密空間中離線更新所有家庭成員的庫存數量與每日提醒。\n- 匯出家庭 PDF 彙整：產生最新的家庭清單，隨時帶去見醫師，所有資料僅保留在您的裝置本機。\n\n感謝您使用 MediFamily 規劃全家日常。",
         "cta_label": "查看詳情"
       }
     }
