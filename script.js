@@ -155,7 +155,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Dedicated Pricing Cards Conversion Router (Direct App Store on Apple, Beta Modal on Android/Desktop)
   const pricingButtons = document.querySelectorAll('.pricing-btn, .trigger-pricing-plan');
-  const APP_STORE_PRICING_URL = 'https://apps.apple.com/app/id6810080893?pt=128312089&ct=maslabs_web_pricing&mt=8';
+  const APP_STORE_PRICING_URL = 'https://apps.apple.com/app/apple-store/id6810080893?pt=128312089&ct=maslabs_web_pricing&mt=8';
 
   pricingButtons.forEach((btn) => {
     btn.addEventListener('click', (e) => {
