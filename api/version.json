@@ -1,29 +1,29 @@
 {
-  "latest_version": "25.1.2",
-  "latest_build": 281,
-  "ios_latest_build": 281,
+  "latest_version": "25.1.3",
+  "latest_build": 282,
+  "ios_latest_build": 282,
   "android_latest_build": 275,
   "ios": {
-    "latest_version": "25.1.2",
-    "latest_build": 281,
+    "latest_version": "25.1.3",
+    "latest_build": 282,
     "store_url": "https://apps.apple.com/app/id6810080893"
   },
   "android": {
     "latest_version": "24.9.8",
     "latest_build": 275,
-    "staged_build": 281,
+    "staged_build": 282,
     "store_url": "https://play.google.com/store/apps/details?id=com.mas.labs.medifamily"
   },
-  "release_date": "2026-12-13",
-  "release_notes": "Streamlined first-profile setup so new households can create Profile 1 right away, clearer Membership plans with transparent renewal disclosures and Apple Family Sharing for up to 6 family members on Annual and Lifetime, dynamic zero-profile safety recovery, cleaner 7-language plurals, accurate offline backup email helper text, and smoother rating prompt timing.",
-  "release_notes_ar": "تبسيط إعداد الملف الشخصي الأول لبدء العائلات بسرعة، ووضوح أكبر في شاشة العضوية مع تفاصيل التجديد التلقائي ومشاركة العائلة من Apple لما يصل إلى 6 أفراد في الباقة السنوية ومدى الحياة، وتحسين استعادة الشاشات عند خلو الملفات، وصيغ جمع أدق باللغات السبع، وتوضيح الحفظ المحلي لبريد النسخ الاحتياطي.",
+  "release_date": "2026-12-24",
+  "release_notes": "Sharper visual accuracy and smoother daily reliability: fixed decimal percentile label formatting on WHO child growth curves (such as 56th, 48.1th, and 49.8th Percentile), improved column spacing and removed a stray separator in the Family Health Summary PDF vitals table, and refined foreground session resume and native rating prompt timing.",
+  "release_notes_ar": "دقة عرض أفضل واستقرار أعلى للاستخدام اليومي: تصحيح تنسيق تسميات النسب المئوية العشرية في منحنيات نمو الأطفال من منظمة الصحة العالمية مثل 56 و48.1 و49.8، وتحسين توزيع أعمدة جدول القياسات في ملف PDF لملخص العائلة وإزالة الفاصلة الزائدة، وتحسين استئناف الجلسة وتوقيت طلب التقييم الأصلي.",
   "release_notes_localized": {
-    "ar": "تبسيط إعداد الملف الشخصي الأول لبدء العائلات بسرعة، ووضوح أكبر في شاشة العضوية مع تفاصيل التجديد التلقائي ومشاركة العائلة من Apple لما يصل إلى 6 أفراد في الباقة السنوية ومدى الحياة، وتحسين استعادة الشاشات عند خلو الملفات، وصيغ جمع أدق باللغات السبع، وتوضيح الحفظ المحلي لبريد النسخ الاحتياطي.",
-    "fr": "Configuration simplifiée du premier profil pour démarrer plus vite, écran Abonnement plus clair avec informations de renouvellement transparentes et Partage familial Apple pour jusqu'à 6 membres sur les formules Annuelle et À vie, récupération fluide sans profil actif, pluriels affinés en 7 langues et libellés plus précis pour l'e-mail de sauvegarde hors ligne.",
-    "de": "Schnellerer Einstieg durch vereinfachte Erstellung des ersten Profils, übersichtlichere Mitgliedschaftsseite mit klaren Verlängerungshinweisen und Apple Familienfreigabe für bis zu 6 Familienmitglieder bei Jahres- und Lifetime-Tarifen, sichere Rückkehr ohne aktives Profil, präzisere Pluralformen in 7 Sprachen sowie klarere Offline-Backup-Hinweise.",
-    "es": "Configuración más ágil del primer perfil para empezar de inmediato, pantalla de Membresía más clara con avisos transparentes de renovación y En Familia de Apple para hasta 6 familiares en los planes Anual y Vitalicio, recuperación dinámica sin perfil activo, plurales mejorados en 7 idiomas y texto más claro para el correo de respaldo sin conexión.",
-    "zh": "优化首个家庭成员档案创建体验以便快速开始，会员页面提供更清晰的自动续订说明以及年度与终身方案最多支持 6 位家庭成员的 Apple 家人共享，增强零档案状态安全恢复，完善 7 种语言复数语法与本地备份邮箱提示。",
-    "zh-Hant": "最佳化首個家庭成員檔案建立體驗以便快速上手，會員頁面提供更清楚的自動續訂說明與年度及終身方案最多支援 6 位家庭成員的 Apple 家人共享，強化零檔案狀態安全復原，完善 7 種語言複數文法與本機備份電子郵件說明。"
+    "ar": "دقة عرض أفضل واستقرار أعلى للاستخدام اليومي: تصحيح تنسيق تسميات النسب المئوية العشرية في منحنيات نمو الأطفال من منظمة الصحة العالمية مثل 56 و48.1 و49.8، وتحسين توزيع أعمدة جدول القياسات في ملف PDF لملخص العائلة وإزالة الفاصلة الزائدة، وتحسين استئناف الجلسة وتوقيت طلب التقييم الأصلي.",
+    "fr": "Affichage plus précis et fiabilité renforcée au quotidien : correction du format des étiquettes de percentiles décimaux sur les courbes de croissance OMS, meilleur espacement des colonnes et retrait d'un tiret superflu dans le tableau du résumé familial PDF, ainsi qu'une reprise en premier plan et un timing d'invite de notation natif affinés.",
+    "de": "Präzisere Darstellung und höhere Zuverlässigkeit im Alltag: korrigierte Formatierung dezimaler Perzentil-Beschriftungen in WHO-Wachstumskurven wie 56, 48.1 und 49.8, verbesserte Spaltenabstände ohne überflüssigen Trennstrich in der Vitalwert-Tabelle des Familien-PDFs sowie verfeinerte Sitzungswiederaufnahme und natives Bewertungs-Timing.",
+    "es": "Mayor precisión visual y fiabilidad diaria: formato corregido para etiquetas de percentiles decimales en curvas de crecimiento de la OMS como 56, 48.1 y 49.8, mejor alineación de columnas sin un guion sobrante en la tabla del resumen familiar PDF y mejoras al reanudar la sesión y en el momento de la solicitud nativa de valoración.",
+    "zh": "更精准的界面显示与更稳定的日常体验：修复世界卫生组织儿童成长曲线中小数百分位标签格式（如 56、48.1 与 49.8），优化家庭汇总 PDF 测量表格列宽并移除多余分隔符，同时完善应用切回前台时的会话处理与原生评分提示时机。",
+    "zh-Hant": "更精準的介面顯示與更穩定的日常體驗：修正世界衛生組織兒童成長曲線中小數百分位標籤格式（如 56、48.1 與 49.8），最佳化家庭彙整 PDF 測量表格欄寬並移除多餘分隔符號，同時完善 App 切回前景時的階段處理與原生評分提示時機。"
   },
   "min_supported_version": "22.0.0",
   "ios_store_url": "https://apps.apple.com/app/id6810080893",
@@ -52,7 +52,7 @@
   "closed_beta": {
     "is_active": true,
     "android_status": "Closed Testing Track (v24.9.8 Build 275)",
-    "ios_status": "Live on Apple App Store (v25.1.2 Build 281)",
+    "ios_status": "Live on Apple App Store (v25.1.3 Build 282)",
     "target_testers": 20,
     "reward": "MediFamily Pro Lifetime Membership ($59.99 Value)"
   },

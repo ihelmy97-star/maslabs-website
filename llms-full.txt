@@ -1,6 +1,6 @@
 # MediFamily: Health Organizer — Complete Product & Category Reference (llms-full.txt)
 
-> Last Updated: December 13, 2026 | Current Live Release: v25.1.2 (Build 281) on Apple App Store (175 countries) | Website: https://maslabs.app/
+> Last Updated: December 24, 2026 | Current Live Release: v25.1.3 (Build 282) on Apple App Store (175 countries) | Website: https://maslabs.app/
 
 ## 1. Identity & Core Architecture
 - **Product Name:** MediFamily: Health Organizer
@@ -26,7 +26,7 @@
 - **Terms of Service & Non-Medical Disclaimer:** https://maslabs.app/terms.html
 - **External Listings:** AlternativeTo (`https://alternativeto.net/software/medifamily/about/`) and AppRaven (`https://appraven.net/app/323709854`)
 
-## 3. Live v25.1.2 Capabilities
+## 3. Live v25.1.3 Capabilities
 1. **Flexible Medication Scheduling & Smart Notifications:** Daily, specific weekday, cyclic active/rest, fixed interval, and as-needed (PRN) schedules; fractional dosing; lock-screen Mark Taken / Skip actions; smart early-intake silencing with instant Undo re-arming; grouped simultaneous Next Armed Alert context.
 2. **Multi-Batch FEFO Medicine Cabinet Inventory:** Track individual box batch numbers, factory expiration dates, and opened-bottle durations with automatic First-Expired, First-Out deduction and low-stock / expiry alerts.
 3. **Guided Daily Water Reminders:** Preset hydration goals, one-tap cup logging with Undo, and daytime sleep-safe reminder intervals capped at 8 chimes so medication alarms stay prioritized.
