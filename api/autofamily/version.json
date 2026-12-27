@@ -53,9 +53,9 @@
     "banner_text": "",
     "monthly_anchor_usd": 3.99,
     "annual_anchor_usd": 19.99,
-    "lifetime_anchor_usd": 49.99,
+    "lifetime_anchor_usd": 39.99,
     "monthly_base_usd": 3.99,
     "annual_base_usd": 19.99,
-    "lifetime_base_usd": 49.99
+    "lifetime_base_usd": 39.99
   }
 }
