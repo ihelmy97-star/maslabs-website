@@ -36,7 +36,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="/styles.css?v=276.1">
-  <link rel="stylesheet" href="/autofamily/autofamily.css?v=3">
+  <link rel="stylesheet" href="/autofamily/autofamily.css?v=4">
 
   <script type="application/ld+json">
   {
@@ -147,6 +147,221 @@
           <span>Terms &amp; Disclaimer</span>
         </a>
       </div>
+    </section>
+
+    <!-- App Screenshot Showcase -->
+    <section id="screenshots" class="af-section" aria-labelledby="screenshots-heading">
+      <div class="af-section-header">
+        <span class="section-tag">Visual Tour</span>
+        <h2 id="screenshots-heading">Inside AutoFamily in Dark Mode</h2>
+        <p>Swipe through all 10 approved app screens capturing the cockpit, garage hub, schedules, fuel insights, Owner Maintenance Passport PDF, receipts, glovebox, spare parts, encrypted backups, and offline VIN tools.</p>
+      </div>
+
+      <div class="af-showcase-bar">
+        <p class="af-showcase-hint">Select any screen to inspect it full size.</p>
+        <div class="af-showcase-controls">
+          <button type="button" class="af-showcase-btn" data-af-scroll="prev" aria-label="Scroll screenshots left">&larr;</button>
+          <span class="af-showcase-counter" id="afShowcaseCounter" aria-live="polite">1 / 10</span>
+          <button type="button" class="af-showcase-btn" data-af-scroll="next" aria-label="Scroll screenshots right">&rarr;</button>
+        </div>
+      </div>
+
+      <div class="af-showcase-track" id="afShowcaseTrack" role="region" aria-label="AutoFamily Dark Mode screenshots">
+        <figure class="af-shot-card">
+          <button type="button" class="af-shot-trigger" data-shot-base="01_Command_Every_Car_Cockpit" data-shot-title="Command Every Car at a Glance" data-shot-sub="Readiness score, odometer alerts &amp; quick logs" aria-label="Expand screenshot 1: Command Every Car at a Glance">
+            <picture>
+              <source srcset="/autofamily/assets/screenshots/01_Command_Every_Car_Cockpit.webp?v=1" type="image/webp">
+              <img src="/autofamily/assets/screenshots/01_Command_Every_Car_Cockpit.png?v=1" alt="AutoFamily Digital Cockpit in Dark Mode showing 2023 Horizon Tourer SE readiness score, odometer alerts, quick action buttons, and 30-day running-cost telemetry" class="af-shot-media" width="1320" height="2868" loading="lazy" decoding="async" fetchpriority="low">
+            </picture>
+          </button>
+          <figcaption class="af-shot-caption">
+            <div class="af-shot-meta">
+              <span class="af-shot-index">01</span>
+              <span class="af-shot-kicker">Smart Garage Cockpit</span>
+            </div>
+            <span class="af-shot-title">Command Every Car at a Glance</span>
+            <span class="af-shot-sub">Readiness score, odometer alerts &amp; quick logs</span>
+          </figcaption>
+        </figure>
+
+        <figure class="af-shot-card">
+          <button type="button" class="af-shot-trigger" data-shot-base="02_Every_Family_Car_My_Garage" data-shot-title="Every Family Car, One Private Hub" data-shot-sub="Manage sedans, SUVs &amp; EVs with zero accounts" aria-label="Expand screenshot 2: Every Family Car, One Private Hub">
+            <picture>
+              <source srcset="/autofamily/assets/screenshots/02_Every_Family_Car_My_Garage.webp?v=1" type="image/webp">
+              <img src="/autofamily/assets/screenshots/02_Every_Family_Car_My_Garage.png?v=1" alt="AutoFamily My Garage hub in Dark Mode listing Hybrid Sedan, Gasoline SUV, and Battery Electric EV cards with road-ready badges and quick cockpit navigation" class="af-shot-media" width="1320" height="2868" loading="lazy" decoding="async" fetchpriority="low">
+            </picture>
+          </button>
+          <figcaption class="af-shot-caption">
+            <div class="af-shot-meta">
+              <span class="af-shot-index">02</span>
+              <span class="af-shot-kicker">Multi-Vehicle Garage</span>
+            </div>
+            <span class="af-shot-title">Every Family Car, One Private Hub</span>
+            <span class="af-shot-sub">Manage sedans, SUVs &amp; EVs with zero accounts</span>
+          </figcaption>
+        </figure>
+
+        <figure class="af-shot-card">
+          <button type="button" class="af-shot-trigger" data-shot-base="03_Never_Miss_Car_Service" data-shot-title="Never Miss a Car Service" data-shot-sub="Smart mileage &amp; date intervals for every car" aria-label="Expand screenshot 3: Never Miss a Car Service">
+            <picture>
+              <source srcset="/autofamily/assets/screenshots/03_Never_Miss_Car_Service.webp?v=1" type="image/webp">
+              <img src="/autofamily/assets/screenshots/03_Never_Miss_Car_Service.png?v=1" alt="AutoFamily Maintenance Hub schedules view in Dark Mode displaying dual mileage and calendar countdown bars for Brake Fluid Flush and Tire Rotation" class="af-shot-media" width="1320" height="2868" loading="lazy" decoding="async" fetchpriority="low">
+            </picture>
+          </button>
+          <figcaption class="af-shot-caption">
+            <div class="af-shot-meta">
+              <span class="af-shot-index">03</span>
+              <span class="af-shot-kicker">Dual-Trigger Alerts</span>
+            </div>
+            <span class="af-shot-title">Never Miss a Car Service</span>
+            <span class="af-shot-sub">Smart mileage &amp; date intervals for every car</span>
+          </figcaption>
+        </figure>
+
+        <figure class="af-shot-card">
+          <button type="button" class="af-shot-trigger" data-shot-base="04_Track_Fuel_Economy_and_Costs" data-shot-title="Track Fuel Economy &amp; Real Car Costs" data-shot-sub="Spend breakdown, cost per km &amp; 6-month trends" aria-label="Expand screenshot 4: Track Fuel Economy and Real Car Costs">
+            <picture>
+              <source srcset="/autofamily/assets/screenshots/04_Track_Fuel_Economy_and_Costs.webp?v=1" type="image/webp">
+              <img src="/autofamily/assets/screenshots/04_Track_Fuel_Economy_and_Costs.png?v=1" alt="AutoFamily Vehicle Insights Overview in Dark Mode showing total recorded ownership spend, average fuel economy, cost per km, category breakdown, and 6-month spend trend" class="af-shot-media" width="1320" height="2868" loading="lazy" decoding="async" fetchpriority="low">
+            </picture>
+          </button>
+          <figcaption class="af-shot-caption">
+            <div class="af-shot-meta">
+              <span class="af-shot-index">04</span>
+              <span class="af-shot-kicker">Fuel, EV &amp; Spend Insights</span>
+            </div>
+            <span class="af-shot-title">Track Fuel Economy &amp; Real Car Costs</span>
+            <span class="af-shot-sub">Spend breakdown, cost per km &amp; 6-month trends</span>
+          </figcaption>
+        </figure>
+
+        <figure class="af-shot-card">
+          <button type="button" class="af-shot-trigger" data-shot-base="05_One_Tap_Maintenance_Passport_PDF" data-shot-title="1-Tap Maintenance Passport PDFs" data-shot-sub="Share complete owner service logs with buyers" aria-label="Expand screenshot 5: 1-Tap Maintenance Passport PDFs">
+            <picture>
+              <source srcset="/autofamily/assets/screenshots/05_One_Tap_Maintenance_Passport_PDF.webp?v=1" type="image/webp">
+              <img src="/autofamily/assets/screenshots/05_One_Tap_Maintenance_Passport_PDF.png?v=1" alt="AutoFamily Owner Maintenance Passport PDF preview in Dark Mode showing preventive maintenance schedules, completed service ledger, and glovebox document summary" class="af-shot-media" width="1320" height="2868" loading="lazy" decoding="async" fetchpriority="low">
+            </picture>
+          </button>
+          <figcaption class="af-shot-caption">
+            <div class="af-shot-meta">
+              <span class="af-shot-index">05</span>
+              <span class="af-shot-kicker">Resale-Ready PDF</span>
+            </div>
+            <span class="af-shot-title">1-Tap Maintenance Passport PDFs</span>
+            <span class="af-shot-sub">Share complete owner service logs with buyers</span>
+          </figcaption>
+        </figure>
+
+        <figure class="af-shot-card">
+          <button type="button" class="af-shot-trigger" data-shot-base="06_Log_Every_Repair_and_Receipt" data-shot-title="Log Every Repair &amp; Scan Receipts" data-shot-sub="Save workshop visits, parts, labor &amp; invoices" aria-label="Expand screenshot 6: Log Every Repair and Scan Receipts">
+            <picture>
+              <source srcset="/autofamily/assets/screenshots/06_Log_Every_Repair_and_Receipt.webp?v=1" type="image/webp">
+              <img src="/autofamily/assets/screenshots/06_Log_Every_Repair_and_Receipt.png?v=1" alt="AutoFamily Maintenance Hub history tab in Dark Mode showing Annual 40,000 km Service entry with workshop details, cost, and attached invoice photo" class="af-shot-media" width="1320" height="2868" loading="lazy" decoding="async" fetchpriority="low">
+            </picture>
+          </button>
+          <figcaption class="af-shot-caption">
+            <div class="af-shot-meta">
+              <span class="af-shot-index">06</span>
+              <span class="af-shot-kicker">Service &amp; Receipt Vault</span>
+            </div>
+            <span class="af-shot-title">Log Every Repair &amp; Scan Receipts</span>
+            <span class="af-shot-sub">Save workshop visits, parts, labor &amp; invoices</span>
+          </figcaption>
+        </figure>
+
+        <figure class="af-shot-card">
+          <button type="button" class="af-shot-trigger" data-shot-base="07_Digital_Glovebox_Always_Offline" data-shot-title="Digital Glovebox Always Offline" data-shot-sub="Registration, insurance &amp; inspection alerts" aria-label="Expand screenshot 7: Digital Glovebox Always Offline">
+            <picture>
+              <source srcset="/autofamily/assets/screenshots/07_Digital_Glovebox_Always_Offline.webp?v=1" type="image/webp">
+              <img src="/autofamily/assets/screenshots/07_Digital_Glovebox_Always_Offline.png?v=1" alt="AutoFamily Glovebox Vault in Dark Mode displaying document renewal status counters, Vehicle Registration / License entry with scanned attachment, and Annual Safety Inspection" class="af-shot-media" width="1320" height="2868" loading="lazy" decoding="async" fetchpriority="low">
+            </picture>
+          </button>
+          <figcaption class="af-shot-caption">
+            <div class="af-shot-meta">
+              <span class="af-shot-index">07</span>
+              <span class="af-shot-kicker">Digital Glovebox Vault</span>
+            </div>
+            <span class="af-shot-title">Digital Glovebox Always Offline</span>
+            <span class="af-shot-sub">Registration, insurance &amp; inspection alerts</span>
+          </figcaption>
+        </figure>
+
+        <figure class="af-shot-card">
+          <button type="button" class="af-shot-trigger" data-shot-base="08_Track_Spare_Parts_Inventory" data-shot-title="Track Spare Parts &amp; Stock Levels" data-shot-sub="FEFO shelf stock, OEM codes &amp; low-stock alerts" aria-label="Expand screenshot 8: Track Spare Parts and Stock Levels">
+            <picture>
+              <source srcset="/autofamily/assets/screenshots/08_Track_Spare_Parts_Inventory.webp?v=1" type="image/webp">
+              <img src="/autofamily/assets/screenshots/08_Track_Spare_Parts_Inventory.png?v=1" alt="AutoFamily Maintenance Hub Spare Parts tab in Dark Mode tracking Wiper Blades Pair and Cabin Air Filter with OEM part numbers, quantities, and low-stock badges" class="af-shot-media" width="1320" height="2868" loading="lazy" decoding="async" fetchpriority="low">
+            </picture>
+          </button>
+          <figcaption class="af-shot-caption">
+            <div class="af-shot-meta">
+              <span class="af-shot-index">08</span>
+              <span class="af-shot-kicker">Garage Parts Inventory</span>
+            </div>
+            <span class="af-shot-title">Track Spare Parts &amp; Stock Levels</span>
+            <span class="af-shot-sub">FEFO shelf stock, OEM codes &amp; low-stock alerts</span>
+          </figcaption>
+        </figure>
+
+        <figure class="af-shot-card">
+          <button type="button" class="af-shot-trigger" data-shot-base="09_Offline_AES256_Encrypted_Backups" data-shot-title="100% Offline. AES-256 Backups." data-shot-sub="Encrypted local vault &amp; single-car transfers" aria-label="Expand screenshot 9: 100% Offline. AES-256 Backups.">
+            <picture>
+              <source srcset="/autofamily/assets/screenshots/09_Offline_AES256_Encrypted_Backups.webp?v=1" type="image/webp">
+              <img src="/autofamily/assets/screenshots/09_Offline_AES256_Encrypted_Backups.png?v=1" alt="AutoFamily Backup &amp; Security Hub in Dark Mode showing Protection Password, masked Emergency Recovery Key, full vault backup, and Single-Vehicle Transfer Full" class="af-shot-media" width="1320" height="2868" loading="lazy" decoding="async" fetchpriority="low">
+            </picture>
+          </button>
+          <figcaption class="af-shot-caption">
+            <div class="af-shot-meta">
+              <span class="af-shot-index">09</span>
+              <span class="af-shot-kicker">Zero Cloud &bull; Zero Ads</span>
+            </div>
+            <span class="af-shot-title">100% Offline. AES-256 Backups.</span>
+            <span class="af-shot-sub">Encrypted local vault &amp; single-car transfers</span>
+          </figcaption>
+        </figure>
+
+        <figure class="af-shot-card">
+          <button type="button" class="af-shot-trigger" data-shot-base="10_Decode_VINs_and_Safety_Recalls" data-shot-title="Decode VINs &amp; Check Safety Recalls" data-shot-sub="Offline VIN lookup, OBD-II &amp; pre-trip checklist" aria-label="Expand screenshot 10: Decode VINs and Check Safety Recalls">
+            <picture>
+              <source srcset="/autofamily/assets/screenshots/10_Decode_VINs_and_Safety_Recalls.webp?v=1" type="image/webp">
+              <img src="/autofamily/assets/screenshots/10_Decode_VINs_and_Safety_Recalls.png?v=1" alt="AutoFamily Knowledge Hub in Dark Mode featuring offline 17-character ISO 3779 VIN decoder, official safety recall checker button, and 60-second pre-trip checklist" class="af-shot-media" width="1320" height="2868" loading="lazy" decoding="async" fetchpriority="low">
+            </picture>
+          </button>
+          <figcaption class="af-shot-caption">
+            <div class="af-shot-meta">
+              <span class="af-shot-index">10</span>
+              <span class="af-shot-kicker">100% Offline Tools</span>
+            </div>
+            <span class="af-shot-title">Decode VINs &amp; Check Safety Recalls</span>
+            <span class="af-shot-sub">Offline VIN lookup, OBD-II &amp; pre-trip checklist</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <p class="af-showcase-note">Sample garage organizer views. Not an official inspection authority.</p>
+
+      <dialog id="afLightbox" class="af-lightbox" closedby="any" aria-labelledby="afLightboxTitle">
+        <div class="af-lightbox-inner">
+          <div class="af-lightbox-bar">
+            <div class="af-lightbox-heading">
+              <h3 id="afLightboxTitle">Screenshot preview</h3>
+              <p id="afLightboxSub"></p>
+            </div>
+            <button type="button" class="af-showcase-btn" data-af-lightbox="close" aria-label="Close screenshot preview">&times;</button>
+          </div>
+          <div class="af-lightbox-stage">
+            <picture>
+              <source id="afLightboxSource" type="image/webp">
+              <img id="afLightboxImg" class="af-lightbox-img" width="1320" height="2868" alt="" decoding="async">
+            </picture>
+          </div>
+          <div class="af-lightbox-footer">
+            <button type="button" class="af-showcase-btn" data-af-lightbox="prev" aria-label="Previous screenshot">&larr;</button>
+            <span class="af-showcase-counter" id="afLightboxCounter" aria-live="polite">1 / 10</span>
+            <button type="button" class="af-showcase-btn" data-af-lightbox="next" aria-label="Next screenshot">&rarr;</button>
+          </div>
+        </div>
+      </dialog>
     </section>
 
     <!-- Architecture & Privacy Principles -->
@@ -283,7 +498,7 @@
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><polyline points="9 15 11 17 15 13"/></svg>
             </span>
           </div>
-          <h3>Certified Maintenance Passport &amp; Encrypted Family Sync</h3>
+          <h3>Owner Maintenance Passport &amp; Encrypted Family Sync</h3>
           <p>Generate resale-ready Maintenance Passport PDFs with deduplicated numbered invoice appendices (<code>Inv #1</code>), grouped workshop subtotals, clean multi-page headers, and bilingual Arabic text shaping, plus export/import official AutoFamily CSV templates with strict validation and mandatory verified backups alongside Full and Light <code>.autofamilyprofile</code> transfers and <code>AES-256-CBC</code> encrypted local vaults.</p>
         </article>
 
@@ -445,6 +660,6 @@
     </div>
   </footer>
 
-  <script src="/autofamily/autofamily.js?v=2" defer></script>
+  <script src="/autofamily/autofamily.js?v=3" defer></script>
 </body>
 </html>
