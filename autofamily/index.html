@@ -36,7 +36,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="/styles.css?v=276.1">
-  <link rel="stylesheet" href="/autofamily/autofamily.css?v=5">
+  <link rel="stylesheet" href="/autofamily/autofamily.css?v=6">
 
   <script type="application/ld+json">
   {
@@ -604,52 +604,122 @@
       </div>
 
       <div class="af-pricing-grid">
+        <!-- Column 1: Free Starter -->
         <article class="af-price-card">
-          <span class="af-pill">Free Starter</span>
-          <div class="af-price-amount">$0</div>
-          <p class="af-price-meta">No time limit &bull; No account</p>
+          <div class="af-price-header">
+            <div class="af-tier-emblem af-emblem-cyan" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+            </div>
+            <span class="af-tier-pill af-pill-cyan">Starter Access</span>
+            <h3 class="af-tier-title">Free Starter</h3>
+            <p class="af-tier-desc">Test every core workflow privately before upgrading.</p>
+          </div>
+          <div class="af-price-stage">
+            <div class="af-price-row">
+              <span class="af-price-num">$0</span>
+              <span class="af-price-period">/ Free Forever</span>
+            </div>
+            <span class="af-price-subtext">No credit card &middot; Zero accounts</span>
+          </div>
           <ul class="af-price-list">
-            <li><svg class="af-price-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>All core screens unlocked with 15 Starter quotas</span></li>
-            <li><svg class="af-price-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>1 active vehicle, 5 service logs, 10 fuel logs</span></li>
-            <li><svg class="af-price-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>1 Passport PDF, 1 merged PDF, 1 backup export</span></li>
-            <li><svg class="af-price-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Unlimited backup restores &amp; vehicle imports</span></li>
+            <li><svg class="af-price-check af-check-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>All Core Screens Open</strong> across 15 Starter quotas</span></li>
+            <li><svg class="af-price-check af-check-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>1 Active Vehicle</strong> grandfathered automatically if higher</span></li>
+            <li><svg class="af-price-check af-check-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>3 Schedules, 5 Service Logs &amp; 10 Fuel Logs</strong> plus 10 Zero-GPS trips</span></li>
+            <li><svg class="af-price-check af-check-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Glovebox, Notes &amp; FEFO Parts</strong> starter caps included</span></li>
+            <li><svg class="af-price-check af-check-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>1 Owner Maintenance Passport PDF</strong> plus 1 merged PDF and 1 backup export</span></li>
+            <li><svg class="af-price-check af-check-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Unlimited Backup Restores &amp; Imports</strong> on active Free</span></li>
+            <li><svg class="af-price-check af-check-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>100% Zero Commercial Ads</strong> forever</span></li>
           </ul>
+          <div class="af-stage-footer af-stage-cyan">Included Free in v1.0</div>
         </article>
 
-        <article class="af-price-card">
-          <span class="af-pill">Monthly Pro</span>
-          <div class="af-price-amount">$3.99 <span class="af-price-period">/ month</span></div>
-          <p class="af-price-meta">Flexible billing &bull; Cancel anytime</p>
+        <!-- Column 2: Annual Pro (Featured Gold Centerpiece) -->
+        <article class="af-price-card af-price-card-featured af-has-ribbon">
+          <div class="af-price-ribbon af-ribbon-gold">7-Day Free Trial Included</div>
+          <div class="af-price-header">
+            <div class="af-tier-emblem af-emblem-gold" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l4 6-10 13L2 9z"/><path d="M11 3L8 9l4 13 4-13-3-6"/><path d="M2 9h20"/></svg>
+            </div>
+            <span class="af-tier-pill af-pill-gold">Standard Annual Plan</span>
+            <h3 class="af-tier-title">Annual Pro</h3>
+            <p class="af-tier-desc">Complete peace of mind for every family vehicle.</p>
+          </div>
+          <div class="af-price-stage">
+            <div class="af-price-row">
+              <span class="af-price-num af-num-gold">$19.99</span>
+              <span class="af-price-period">/ year</span>
+            </div>
+            <span class="af-price-subtext">7 Days Free &middot; Then $19.99/year &middot; 58% savings vs USD monthly</span>
+          </div>
           <ul class="af-price-list">
-            <li><svg class="af-price-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Unlimited vehicles, schedules &amp; service logs</span></li>
-            <li><svg class="af-price-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Unlimited Glovebox docs, receipts &amp; PDFs</span></li>
-            <li><svg class="af-price-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Unlimited AES-256 backups &amp; transfers</span></li>
-            <li><svg class="af-price-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Individual store account plan</span></li>
+            <li><svg class="af-price-check af-check-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Everything in Free Starter, plus:</strong></span></li>
+            <li><svg class="af-price-check af-check-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Apple Family Sharing Included</strong> for up to 6 household members on iPhone &amp; iPad</span></li>
+            <li><svg class="af-price-check af-check-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Unlimited Family Vehicles</strong> across 11 land &amp; sea silhouettes</span></li>
+            <li><svg class="af-price-check af-check-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Unlimited Schedules, Receipts &amp; FEFO Parts</strong> across 6 powertrains</span></li>
+            <li><svg class="af-price-check af-check-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Unlimited Owner Maintenance Passport PDFs</strong> &amp; merged Glovebox exports</span></li>
+            <li><svg class="af-price-check af-check-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Unlimited AES-256 Backups &amp; Vehicle Transfers</strong> offline</span></li>
+            <li><svg class="af-price-check af-check-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Grandfathered Rate Guarantee</strong> while your subscription stays active</span></li>
           </ul>
+          <div class="af-stage-footer af-stage-gold">7-Day Free Trial at Launch</div>
         </article>
 
-        <article class="af-price-card af-price-card-featured">
-          <span class="af-pill af-pill-emerald">Annual Pro &bull; 7-Day Free Trial</span>
-          <div class="af-price-amount">$19.99 <span class="af-price-period">/ year</span></div>
-          <p class="af-price-meta">58% savings versus USD monthly billing</p>
+        <!-- Column 3: Lifetime Pro (Luxury Purple Centerpiece) -->
+        <article class="af-price-card af-price-card-lifetime af-has-ribbon">
+          <div class="af-price-ribbon af-ribbon-purple">Best Value &middot; Own Forever</div>
+          <div class="af-price-header">
+            <div class="af-tier-emblem af-emblem-purple" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4l3 12h14l3-12-6 7-4-7-4 7-6-7z"/><path d="M5 20h14"/></svg>
+            </div>
+            <span class="af-tier-pill af-pill-purple">One-Time Payment</span>
+            <h3 class="af-tier-title">Lifetime Pro</h3>
+            <p class="af-tier-desc">Permanent unlimited family access with zero renewals.</p>
+          </div>
+          <div class="af-price-stage">
+            <div class="af-price-row">
+              <span class="af-price-num af-num-purple">$39.99</span>
+              <span class="af-price-period">one-time</span>
+            </div>
+            <span class="af-price-subtext">One-time payment (2x Annual) &middot; Family Sharing included</span>
+          </div>
           <ul class="af-price-list">
-            <li><svg class="af-price-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Includes 7-day free trial for new subscribers</span></li>
-            <li><svg class="af-price-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Unlimited vehicles, passports &amp; documents</span></li>
-            <li><svg class="af-price-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Unlimited encrypted backups &amp; transfers</span></li>
-            <li><svg class="af-price-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Apple Family Sharing on iPhone and iPad</span></li>
+            <li><svg class="af-price-check af-check-purple" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>100% Full AutoFamily Pro Unlocked</strong> permanently</span></li>
+            <li><svg class="af-price-check af-check-purple" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Apple Family Sharing Included</strong> for up to 6 household members on iPhone &amp; iPad</span></li>
+            <li><svg class="af-price-check af-check-purple" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Zero Recurring Monthly or Annual Fees</strong> ever</span></li>
+            <li><svg class="af-price-check af-check-purple" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Unlimited Vehicles, Passports &amp; Glovebox Vaults</strong></span></li>
+            <li><svg class="af-price-check af-check-purple" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Unlimited AES-256 Backups &amp; Single-Vehicle Transfers</strong></span></li>
+            <li><svg class="af-price-check af-check-purple" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Restorable Across Compatible Devices</strong> via your store account</span></li>
+            <li><svg class="af-price-check af-check-purple" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Zero Vendor Cloud Accounts</strong> or tracking</span></li>
           </ul>
+          <div class="af-stage-footer af-stage-purple">One-Time Unlock at Launch</div>
         </article>
 
+        <!-- Column 4: Monthly Pro -->
         <article class="af-price-card">
-          <span class="af-pill">Lifetime Pro</span>
-          <div class="af-price-amount">$39.99 <span class="af-price-period">one-time</span></div>
-          <p class="af-price-meta">Own forever &bull; Zero renewals</p>
+          <div class="af-price-header">
+            <div class="af-tier-emblem af-emblem-cyan" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <span class="af-tier-pill af-pill-cyan">Flexible Access</span>
+            <h3 class="af-tier-title">Monthly Pro</h3>
+            <p class="af-tier-desc">Short-term flexibility whenever your garage needs it.</p>
+          </div>
+          <div class="af-price-stage">
+            <div class="af-price-row">
+              <span class="af-price-num">$3.99</span>
+              <span class="af-price-period">/ month</span>
+            </div>
+            <span class="af-price-subtext">Billed monthly &middot; Cancel anytime in store settings</span>
+          </div>
           <ul class="af-price-list">
-            <li><svg class="af-price-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Single one-time purchase (2x Annual rate)</span></li>
-            <li><svg class="af-price-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>All unlimited Pro limits with zero renewals</span></li>
-            <li><svg class="af-price-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Restorable across compatible store devices</span></li>
-            <li><svg class="af-price-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Apple Family Sharing on iPhone and iPad</span></li>
+            <li><svg class="af-price-check af-check-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>100% Full AutoFamily Pro Unlocked</strong></span></li>
+            <li><svg class="af-price-check af-check-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Unlimited Family Vehicles &amp; Service History</strong></span></li>
+            <li><svg class="af-price-check af-check-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Unlimited Fuel, EV &amp; Ownership Insights</strong></span></li>
+            <li><svg class="af-price-check af-check-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Unlimited Owner Maintenance Passport PDFs</strong></span></li>
+            <li><svg class="af-price-check af-check-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Unlimited AES-256 Backups &amp; Transfers</strong></span></li>
+            <li><svg class="af-price-check af-check-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Individual Store Account Plan</strong></span></li>
+            <li><svg class="af-price-check af-check-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Cancel Anytime</strong> via App Store or Google Play settings</span></li>
           </ul>
+          <div class="af-stage-footer af-stage-cyan">Flexible Monthly at Launch</div>
         </article>
       </div>
 
@@ -657,12 +727,69 @@
         <strong>Renewal Disclosure:</strong> 7-day free trial, then $19.99/year. Auto-renews via your App Store or Google Play account unless cancelled at least 24 hours before period end.
       </p>
 
-      <div class="af-quota-box">
-        <h3 style="font-size: 16.5px; margin-bottom: 8px;">15 Free Starter Quotas &amp; Vault Mode Guarantee</h3>
-        <p style="color: var(--text-secondary); font-size: 13.5px; line-height: 1.65; margin: 0;">
-          Starter caps: <code>1</code> vehicle (grandfathered if higher), <code>3</code> schedules, <code>5</code> service logs, <code>2</code> workshops, <code>2</code> glovebox docs, <code>3</code> logbook notes, <code>10</code> fuel logs, <code>10</code> trip logs, and <code>3</code> spare parts per vehicle, plus <code>1</code> Passport PDF, <code>1</code> merged PDF, <code>1</code> backup export, <code>1</code> vehicle transfer export, and <strong>unlimited</strong> backup restores and imports. Per <a href="/autofamily/terms.html#vault-mode">Terms Section 6.4</a>, an expired 7-day trial within Free caps returns to active Free Starter, while an expired paid plan or over-limit trial enters read-safe <strong>Vault Mode</strong> with zero data deletion.
-        </p>
+      <!-- 4-Pillar Fair Pricing Pledge -->
+      <div class="af-pledge-box" aria-label="Fair Pricing Pledge">
+        <div class="af-pledge-grid">
+          <div class="af-pledge-item">
+            <span class="af-pledge-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/></svg>
+            </span>
+            <h4>100% Zero Commercial Ads</h4>
+            <p>Never monetizes vehicle records or sells data to ad brokers.</p>
+          </div>
+          <div class="af-pledge-item">
+            <span class="af-pledge-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </span>
+            <h4>Zero-Knowledge OS Encryption</h4>
+            <p>Local backups use OS-native AES-256-CBC and PBKDF2-HMAC-SHA256 with a 16-character recovery key.</p>
+          </div>
+          <div class="af-pledge-item">
+            <span class="af-pledge-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            </span>
+            <h4>Grandfathered Renewal Rate</h4>
+            <p>Active subscribers keep their locked rate without forced price hikes.</p>
+          </div>
+          <div class="af-pledge-item">
+            <span class="af-pledge-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+            </span>
+            <h4>Zero Data Hostage (Vault Mode)</h4>
+            <p>Expired 7-day trials inside Free caps return to active Free Starter; expired paid plans stay 100% readable and searchable forever in read-safe Vault Mode per Terms Section 6.4.</p>
+          </div>
+        </div>
       </div>
+
+      <!-- Compact Collapsible 15 Free Starter Quotas -->
+      <details class="af-quota-disclosure">
+        <summary>
+          <span>View All 15 Itemized Free Starter Quotas</span>
+          <svg class="af-faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </summary>
+        <div class="af-quota-body">
+          <ul class="af-quota-grid">
+            <li><strong>1</strong> Active vehicle (grandfathered if higher)</li>
+            <li><strong>3</strong> Maintenance schedules per vehicle</li>
+            <li><strong>5</strong> Service history logs per vehicle</li>
+            <li><strong>2</strong> Workshops &amp; SOS contacts per vehicle</li>
+            <li><strong>2</strong> Glovebox documents per vehicle</li>
+            <li><strong>3</strong> Logbook notes per vehicle</li>
+            <li><strong>10</strong> Fuel &amp; EV telemetry logs per vehicle</li>
+            <li><strong>10</strong> Zero-GPS Special Trip logs per vehicle</li>
+            <li><strong>3</strong> Spare parts items per vehicle</li>
+            <li><strong>1</strong> Owner Maintenance Passport PDF (lifetime)</li>
+            <li><strong>1</strong> Merged Glovebox PDF (lifetime)</li>
+            <li><strong>1</strong> Full encrypted <code>.autofamily</code> export</li>
+            <li><strong>Unlimited</strong> Full backup restores (active Free &amp; Pro)</li>
+            <li><strong>1</strong> Single-vehicle <code>.autofamilyprofile</code> export</li>
+            <li><strong>Unlimited</strong> Vehicle imports (active Free &amp; Pro)</li>
+          </ul>
+          <p class="af-quota-footnote">
+            Per <a href="/autofamily/terms.html#vault-mode">Terms Section 6.4</a>, an expired 7-day trial within Free caps returns to active Free Starter, while an expired paid plan or over-limit trial enters read-safe <strong>Vault Mode</strong> with zero data deletion.
+          </p>
+        </div>
+      </details>
     </section>
 
     <!-- Frequently Asked Questions -->
