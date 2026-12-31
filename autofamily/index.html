@@ -36,7 +36,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="/styles.css?v=276.1">
-  <link rel="stylesheet" href="/autofamily/autofamily.css?v=4">
+  <link rel="stylesheet" href="/autofamily/autofamily.css?v=5">
 
   <script type="application/ld+json">
   {
@@ -103,6 +103,9 @@
 
       <ul class="nav-links">
         <li><a href="/autofamily/" style="color: var(--primary-cyan); font-weight: 700;">Overview</a></li>
+        <li><a href="/autofamily/#screenshots">Screenshots</a></li>
+        <li><a href="/autofamily/#comparison">Compare</a></li>
+        <li><a href="/autofamily/#pricing">Pricing</a></li>
         <li><a href="/autofamily/#support">Support</a></li>
         <li><a href="/autofamily/privacy.html">Privacy Policy</a></li>
         <li><a href="/autofamily/terms.html">Terms of Use</a></li>
@@ -126,26 +129,55 @@
       <span class="section-tag">Official Support &amp; Compliance Portal</span>
       <h1 class="af-hero-title">AutoFamily by MAS Labs</h1>
       <p class="af-hero-subtitle">
-        A 100% offline, zero-knowledge family garage and vehicle maintenance organizer built by MAS Labs across 11 languages with full Arabic RTL support and 11 land and sea vehicle silhouettes. Showroom vehicle cockpits, 6-powertrain factory service schedules, 1-number quick fuel &amp; EV logs, full-screen offline receipt scanning, FEFO spare parts, glovebox documents, and encrypted backups stay privately on your device with AES-256-CBC encryption, 10,000-iteration PBKDF2-HMAC-SHA256 key derivation, zero cloud accounts, and 15 Free Starter Quotas.
+        A 100% offline family garage organizer across 11 languages and 11 land and sea vehicle styles. Track service schedules, fuel economy, spare parts, glovebox documents, and encrypted backups right on your device with zero cloud accounts.
       </p>
 
       <div class="af-status-row">
         <span class="af-pill" id="afVersionBadge">Pre-Launch v1.0.0 (Build 1)</span>
         <span class="af-pill af-pill-emerald">Free Starter (15 Quotas)</span>
         <span class="af-pill">11 Languages &amp; Arabic RTL</span>
-        <span class="af-pill">11 Land &amp; Sea Silhouettes</span>
       </div>
 
       <div class="af-cta-row">
-        <a href="mailto:support@maslabs.app?subject=AutoFamily%20Support" class="af-btn-primary">
-          <span>Contact Support</span> &rarr;
+        <a href="#screenshots" class="af-btn-primary">
+          <span>Explore Screenshots</span> &rarr;
         </a>
-        <a href="/autofamily/privacy.html" class="af-btn-secondary">
-          <span>Privacy Policy</span>
+        <a href="#pricing" class="af-btn-secondary">
+          <span>View Plans</span>
         </a>
-        <a href="/autofamily/terms.html" class="af-btn-secondary">
-          <span>Terms &amp; Disclaimer</span>
+        <a href="#support" class="af-btn-secondary">
+          <span>Contact Support</span>
         </a>
+      </div>
+
+      <div class="af-pillars" role="list" aria-label="Core AutoFamily pillars">
+        <div class="af-pillar" role="listitem">
+          <span class="af-icon-badge" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </span>
+          <div>
+            <strong>100% On-Device Storage</strong>
+            <span>Private sandbox with zero accounts, ads, or GPS tracking.</span>
+          </div>
+        </div>
+        <div class="af-pillar" role="listitem">
+          <span class="af-icon-badge" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 16H9m10 0h3v-3.15a1 1 0 0 0-.84-.99L16 11l-2.7-3.6a1 1 0 0 0-.8-.4H5.24a2 2 0 0 0-1.8 1.1l-.8 1.63A6 6 0 0 0 2 12.42V16h2"/><circle cx="6.5" cy="16.5" r="2.5"/><circle cx="16.5" cy="16.5" r="2.5"/></svg>
+          </span>
+          <div>
+            <strong>Multi-Vehicle Family Garage</strong>
+            <span>Cars, EVs, motorcycles, and marine craft in one calm hub.</span>
+          </div>
+        </div>
+        <div class="af-pillar" role="listitem">
+          <span class="af-icon-badge" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </span>
+          <div>
+            <strong>OS-Native AES-256 Backups</strong>
+            <span>Client-side encrypted archives with zero vendor key escrow.</span>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -154,7 +186,7 @@
       <div class="af-section-header">
         <span class="section-tag">Visual Tour</span>
         <h2 id="screenshots-heading">Inside AutoFamily in Dark Mode</h2>
-        <p>Swipe through all 10 approved app screens capturing the cockpit, garage hub, schedules, fuel insights, Owner Maintenance Passport PDF, receipts, glovebox, spare parts, encrypted backups, and offline VIN tools.</p>
+        <p>Swipe through all 10 approved screens in order, or tap any card to zoom into full resolution.</p>
       </div>
 
       <div class="af-showcase-bar">
@@ -168,172 +200,162 @@
 
       <div class="af-showcase-track" id="afShowcaseTrack" role="region" aria-label="AutoFamily Dark Mode screenshots">
         <figure class="af-shot-card">
-          <button type="button" class="af-shot-trigger" data-shot-base="01_Command_Every_Car_Cockpit" data-shot-title="Command Every Car at a Glance" data-shot-sub="Readiness score, odometer alerts &amp; quick logs" aria-label="Expand screenshot 1: Command Every Car at a Glance">
+          <button type="button" class="af-shot-trigger" data-shot-base="01_Command_Every_Car_Cockpit" data-shot-tag="Digital Cockpit" aria-label="Expand screenshot 01: Digital Cockpit">
             <picture>
-              <source srcset="/autofamily/assets/screenshots/01_Command_Every_Car_Cockpit.webp?v=1" type="image/webp">
-              <img src="/autofamily/assets/screenshots/01_Command_Every_Car_Cockpit.png?v=1" alt="AutoFamily Digital Cockpit in Dark Mode showing 2023 Horizon Tourer SE readiness score, odometer alerts, quick action buttons, and 30-day running-cost telemetry" class="af-shot-media" width="1320" height="2868" loading="lazy" decoding="async" fetchpriority="low">
+              <source srcset="/autofamily/assets/screenshots/01_Command_Every_Car_Cockpit-660w.webp?v=1 660w, /autofamily/assets/screenshots/01_Command_Every_Car_Cockpit.webp?v=1 1320w" sizes="(max-width: 768px) 78vw, 272px" type="image/webp">
+              <img src="/autofamily/assets/screenshots/01_Command_Every_Car_Cockpit.png?v=1" alt="AutoFamily Digital Cockpit in Dark Mode showing 2023 Horizon Tourer SE readiness score, odometer alerts, quick action buttons, and 30-day running-cost telemetry" class="af-shot-media" width="1320" height="2868" loading="eager" decoding="async">
             </picture>
           </button>
           <figcaption class="af-shot-caption">
             <div class="af-shot-meta">
               <span class="af-shot-index">01</span>
-              <span class="af-shot-kicker">Smart Garage Cockpit</span>
+              <span class="af-shot-kicker">Digital Cockpit</span>
             </div>
-            <span class="af-shot-title">Command Every Car at a Glance</span>
-            <span class="af-shot-sub">Readiness score, odometer alerts &amp; quick logs</span>
+            <p class="af-shot-detail">5-tab control bar with SOS &amp; 30-day telemetry.</p>
           </figcaption>
         </figure>
 
         <figure class="af-shot-card">
-          <button type="button" class="af-shot-trigger" data-shot-base="02_Every_Family_Car_My_Garage" data-shot-title="Every Family Car, One Private Hub" data-shot-sub="Manage sedans, SUVs &amp; EVs with zero accounts" aria-label="Expand screenshot 2: Every Family Car, One Private Hub">
+          <button type="button" class="af-shot-trigger" data-shot-base="02_Every_Family_Car_My_Garage" data-shot-tag="My Garage" aria-label="Expand screenshot 02: My Garage">
             <picture>
-              <source srcset="/autofamily/assets/screenshots/02_Every_Family_Car_My_Garage.webp?v=1" type="image/webp">
-              <img src="/autofamily/assets/screenshots/02_Every_Family_Car_My_Garage.png?v=1" alt="AutoFamily My Garage hub in Dark Mode listing Hybrid Sedan, Gasoline SUV, and Battery Electric EV cards with road-ready badges and quick cockpit navigation" class="af-shot-media" width="1320" height="2868" loading="lazy" decoding="async" fetchpriority="low">
+              <source srcset="/autofamily/assets/screenshots/02_Every_Family_Car_My_Garage-660w.webp?v=1 660w, /autofamily/assets/screenshots/02_Every_Family_Car_My_Garage.webp?v=1 1320w" sizes="(max-width: 768px) 78vw, 272px" type="image/webp">
+              <img src="/autofamily/assets/screenshots/02_Every_Family_Car_My_Garage.png?v=1" alt="AutoFamily My Garage hub in Dark Mode listing Hybrid Sedan, Gasoline SUV, and Battery Electric EV cards with road-ready badges and quick cockpit navigation" class="af-shot-media" width="1320" height="2868" loading="eager" decoding="async">
             </picture>
           </button>
           <figcaption class="af-shot-caption">
             <div class="af-shot-meta">
               <span class="af-shot-index">02</span>
-              <span class="af-shot-kicker">Multi-Vehicle Garage</span>
+              <span class="af-shot-kicker">My Garage</span>
             </div>
-            <span class="af-shot-title">Every Family Car, One Private Hub</span>
-            <span class="af-shot-sub">Manage sedans, SUVs &amp; EVs with zero accounts</span>
+            <p class="af-shot-detail">Live status badges, search &amp; 1-tap switching.</p>
           </figcaption>
         </figure>
 
         <figure class="af-shot-card">
-          <button type="button" class="af-shot-trigger" data-shot-base="03_Never_Miss_Car_Service" data-shot-title="Never Miss a Car Service" data-shot-sub="Smart mileage &amp; date intervals for every car" aria-label="Expand screenshot 3: Never Miss a Car Service">
+          <button type="button" class="af-shot-trigger" data-shot-base="03_Never_Miss_Car_Service" data-shot-tag="Maintenance Hub" aria-label="Expand screenshot 03: Maintenance Hub">
             <picture>
-              <source srcset="/autofamily/assets/screenshots/03_Never_Miss_Car_Service.webp?v=1" type="image/webp">
-              <img src="/autofamily/assets/screenshots/03_Never_Miss_Car_Service.png?v=1" alt="AutoFamily Maintenance Hub schedules view in Dark Mode displaying dual mileage and calendar countdown bars for Brake Fluid Flush and Tire Rotation" class="af-shot-media" width="1320" height="2868" loading="lazy" decoding="async" fetchpriority="low">
+              <source srcset="/autofamily/assets/screenshots/03_Never_Miss_Car_Service-660w.webp?v=1 660w, /autofamily/assets/screenshots/03_Never_Miss_Car_Service.webp?v=1 1320w" sizes="(max-width: 768px) 78vw, 272px" type="image/webp">
+              <img src="/autofamily/assets/screenshots/03_Never_Miss_Car_Service.png?v=1" alt="AutoFamily Maintenance Hub schedules view in Dark Mode displaying dual mileage and calendar countdown bars for Brake Fluid Flush and Tire Rotation" class="af-shot-media" width="1320" height="2868" loading="lazy" decoding="async">
             </picture>
           </button>
           <figcaption class="af-shot-caption">
             <div class="af-shot-meta">
               <span class="af-shot-index">03</span>
-              <span class="af-shot-kicker">Dual-Trigger Alerts</span>
+              <span class="af-shot-kicker">Maintenance Hub</span>
             </div>
-            <span class="af-shot-title">Never Miss a Car Service</span>
-            <span class="af-shot-sub">Smart mileage &amp; date intervals for every car</span>
+            <p class="af-shot-detail">Factory Packs &amp; pace-projected due dates.</p>
           </figcaption>
         </figure>
 
         <figure class="af-shot-card">
-          <button type="button" class="af-shot-trigger" data-shot-base="04_Track_Fuel_Economy_and_Costs" data-shot-title="Track Fuel Economy &amp; Real Car Costs" data-shot-sub="Spend breakdown, cost per km &amp; 6-month trends" aria-label="Expand screenshot 4: Track Fuel Economy and Real Car Costs">
+          <button type="button" class="af-shot-trigger" data-shot-base="04_Track_Fuel_Economy_and_Costs" data-shot-tag="Vehicle Insights" aria-label="Expand screenshot 04: Vehicle Insights">
             <picture>
-              <source srcset="/autofamily/assets/screenshots/04_Track_Fuel_Economy_and_Costs.webp?v=1" type="image/webp">
-              <img src="/autofamily/assets/screenshots/04_Track_Fuel_Economy_and_Costs.png?v=1" alt="AutoFamily Vehicle Insights Overview in Dark Mode showing total recorded ownership spend, average fuel economy, cost per km, category breakdown, and 6-month spend trend" class="af-shot-media" width="1320" height="2868" loading="lazy" decoding="async" fetchpriority="low">
+              <source srcset="/autofamily/assets/screenshots/04_Track_Fuel_Economy_and_Costs-660w.webp?v=1 660w, /autofamily/assets/screenshots/04_Track_Fuel_Economy_and_Costs.webp?v=1 1320w" sizes="(max-width: 768px) 78vw, 272px" type="image/webp">
+              <img src="/autofamily/assets/screenshots/04_Track_Fuel_Economy_and_Costs.png?v=1" alt="AutoFamily Vehicle Insights Overview in Dark Mode showing total recorded ownership spend, average fuel economy, cost per km, category breakdown, and 6-month spend trend" class="af-shot-media" width="1320" height="2868" loading="lazy" decoding="async">
             </picture>
           </button>
           <figcaption class="af-shot-caption">
             <div class="af-shot-meta">
               <span class="af-shot-index">04</span>
-              <span class="af-shot-kicker">Fuel, EV &amp; Spend Insights</span>
+              <span class="af-shot-kicker">Vehicle Insights</span>
             </div>
-            <span class="af-shot-title">Track Fuel Economy &amp; Real Car Costs</span>
-            <span class="af-shot-sub">Spend breakdown, cost per km &amp; 6-month trends</span>
+            <p class="af-shot-detail">All-time, 90-day &amp; 30-day ownership totals.</p>
           </figcaption>
         </figure>
 
         <figure class="af-shot-card">
-          <button type="button" class="af-shot-trigger" data-shot-base="05_One_Tap_Maintenance_Passport_PDF" data-shot-title="1-Tap Maintenance Passport PDFs" data-shot-sub="Share complete owner service logs with buyers" aria-label="Expand screenshot 5: 1-Tap Maintenance Passport PDFs">
+          <button type="button" class="af-shot-trigger" data-shot-base="05_One_Tap_Maintenance_Passport_PDF" data-shot-tag="Passport PDF" aria-label="Expand screenshot 05: Owner Maintenance Passport PDF">
             <picture>
-              <source srcset="/autofamily/assets/screenshots/05_One_Tap_Maintenance_Passport_PDF.webp?v=1" type="image/webp">
-              <img src="/autofamily/assets/screenshots/05_One_Tap_Maintenance_Passport_PDF.png?v=1" alt="AutoFamily Owner Maintenance Passport PDF preview in Dark Mode showing preventive maintenance schedules, completed service ledger, and glovebox document summary" class="af-shot-media" width="1320" height="2868" loading="lazy" decoding="async" fetchpriority="low">
+              <source srcset="/autofamily/assets/screenshots/05_One_Tap_Maintenance_Passport_PDF-660w.webp?v=1 660w, /autofamily/assets/screenshots/05_One_Tap_Maintenance_Passport_PDF.webp?v=1 1320w" sizes="(max-width: 768px) 78vw, 272px" type="image/webp">
+              <img src="/autofamily/assets/screenshots/05_One_Tap_Maintenance_Passport_PDF.png?v=1" alt="AutoFamily Owner Maintenance Passport PDF preview in Dark Mode showing preventive maintenance schedules, completed service ledger, and glovebox document summary" class="af-shot-media" width="1320" height="2868" loading="lazy" decoding="async">
             </picture>
           </button>
           <figcaption class="af-shot-caption">
             <div class="af-shot-meta">
               <span class="af-shot-index">05</span>
-              <span class="af-shot-kicker">Resale-Ready PDF</span>
+              <span class="af-shot-kicker">Passport PDF</span>
             </div>
-            <span class="af-shot-title">1-Tap Maintenance Passport PDFs</span>
-            <span class="af-shot-sub">Share complete owner service logs with buyers</span>
+            <p class="af-shot-detail">Numbered Doc #1 appendices &amp; Arabic shaping.</p>
           </figcaption>
         </figure>
 
         <figure class="af-shot-card">
-          <button type="button" class="af-shot-trigger" data-shot-base="06_Log_Every_Repair_and_Receipt" data-shot-title="Log Every Repair &amp; Scan Receipts" data-shot-sub="Save workshop visits, parts, labor &amp; invoices" aria-label="Expand screenshot 6: Log Every Repair and Scan Receipts">
+          <button type="button" class="af-shot-trigger" data-shot-base="06_Log_Every_Repair_and_Receipt" data-shot-tag="Service History" aria-label="Expand screenshot 06: Service History">
             <picture>
-              <source srcset="/autofamily/assets/screenshots/06_Log_Every_Repair_and_Receipt.webp?v=1" type="image/webp">
-              <img src="/autofamily/assets/screenshots/06_Log_Every_Repair_and_Receipt.png?v=1" alt="AutoFamily Maintenance Hub history tab in Dark Mode showing Annual 40,000 km Service entry with workshop details, cost, and attached invoice photo" class="af-shot-media" width="1320" height="2868" loading="lazy" decoding="async" fetchpriority="low">
+              <source srcset="/autofamily/assets/screenshots/06_Log_Every_Repair_and_Receipt-660w.webp?v=1 660w, /autofamily/assets/screenshots/06_Log_Every_Repair_and_Receipt.webp?v=1 1320w" sizes="(max-width: 768px) 78vw, 272px" type="image/webp">
+              <img src="/autofamily/assets/screenshots/06_Log_Every_Repair_and_Receipt.png?v=1" alt="AutoFamily Maintenance Hub history tab in Dark Mode showing Annual 40,000 km Service entry with workshop details, cost, and attached invoice photo" class="af-shot-media" width="1320" height="2868" loading="lazy" decoding="async">
             </picture>
           </button>
           <figcaption class="af-shot-caption">
             <div class="af-shot-meta">
               <span class="af-shot-index">06</span>
-              <span class="af-shot-kicker">Service &amp; Receipt Vault</span>
+              <span class="af-shot-kicker">Service History</span>
             </div>
-            <span class="af-shot-title">Log Every Repair &amp; Scan Receipts</span>
-            <span class="af-shot-sub">Save workshop visits, parts, labor &amp; invoices</span>
+            <p class="af-shot-detail">Multi-job visits with up to 3 invoice files.</p>
           </figcaption>
         </figure>
 
         <figure class="af-shot-card">
-          <button type="button" class="af-shot-trigger" data-shot-base="07_Digital_Glovebox_Always_Offline" data-shot-title="Digital Glovebox Always Offline" data-shot-sub="Registration, insurance &amp; inspection alerts" aria-label="Expand screenshot 7: Digital Glovebox Always Offline">
+          <button type="button" class="af-shot-trigger" data-shot-base="07_Digital_Glovebox_Always_Offline" data-shot-tag="Glovebox Vault" aria-label="Expand screenshot 07: Glovebox Vault">
             <picture>
-              <source srcset="/autofamily/assets/screenshots/07_Digital_Glovebox_Always_Offline.webp?v=1" type="image/webp">
-              <img src="/autofamily/assets/screenshots/07_Digital_Glovebox_Always_Offline.png?v=1" alt="AutoFamily Glovebox Vault in Dark Mode displaying document renewal status counters, Vehicle Registration / License entry with scanned attachment, and Annual Safety Inspection" class="af-shot-media" width="1320" height="2868" loading="lazy" decoding="async" fetchpriority="low">
+              <source srcset="/autofamily/assets/screenshots/07_Digital_Glovebox_Always_Offline-660w.webp?v=1 660w, /autofamily/assets/screenshots/07_Digital_Glovebox_Always_Offline.webp?v=1 1320w" sizes="(max-width: 768px) 78vw, 272px" type="image/webp">
+              <img src="/autofamily/assets/screenshots/07_Digital_Glovebox_Always_Offline.png?v=1" alt="AutoFamily Glovebox Vault in Dark Mode displaying document renewal status counters, Vehicle Registration / License entry with scanned attachment, and Annual Safety Inspection" class="af-shot-media" width="1320" height="2868" loading="lazy" decoding="async">
             </picture>
           </button>
           <figcaption class="af-shot-caption">
             <div class="af-shot-meta">
               <span class="af-shot-index">07</span>
-              <span class="af-shot-kicker">Digital Glovebox Vault</span>
+              <span class="af-shot-kicker">Glovebox Vault</span>
             </div>
-            <span class="af-shot-title">Digital Glovebox Always Offline</span>
-            <span class="af-shot-sub">Registration, insurance &amp; inspection alerts</span>
+            <p class="af-shot-detail">30-day renewal counters &amp; backup timestamp.</p>
           </figcaption>
         </figure>
 
         <figure class="af-shot-card">
-          <button type="button" class="af-shot-trigger" data-shot-base="08_Track_Spare_Parts_Inventory" data-shot-title="Track Spare Parts &amp; Stock Levels" data-shot-sub="FEFO shelf stock, OEM codes &amp; low-stock alerts" aria-label="Expand screenshot 8: Track Spare Parts and Stock Levels">
+          <button type="button" class="af-shot-trigger" data-shot-base="08_Track_Spare_Parts_Inventory" data-shot-tag="Spare Parts" aria-label="Expand screenshot 08: Spare Parts">
             <picture>
-              <source srcset="/autofamily/assets/screenshots/08_Track_Spare_Parts_Inventory.webp?v=1" type="image/webp">
-              <img src="/autofamily/assets/screenshots/08_Track_Spare_Parts_Inventory.png?v=1" alt="AutoFamily Maintenance Hub Spare Parts tab in Dark Mode tracking Wiper Blades Pair and Cabin Air Filter with OEM part numbers, quantities, and low-stock badges" class="af-shot-media" width="1320" height="2868" loading="lazy" decoding="async" fetchpriority="low">
+              <source srcset="/autofamily/assets/screenshots/08_Track_Spare_Parts_Inventory-660w.webp?v=1 660w, /autofamily/assets/screenshots/08_Track_Spare_Parts_Inventory.webp?v=1 1320w" sizes="(max-width: 768px) 78vw, 272px" type="image/webp">
+              <img src="/autofamily/assets/screenshots/08_Track_Spare_Parts_Inventory.png?v=1" alt="AutoFamily Maintenance Hub Spare Parts tab in Dark Mode tracking Wiper Blades Pair and Cabin Air Filter with OEM part numbers, quantities, and low-stock badges" class="af-shot-media" width="1320" height="2868" loading="lazy" decoding="async">
             </picture>
           </button>
           <figcaption class="af-shot-caption">
             <div class="af-shot-meta">
               <span class="af-shot-index">08</span>
-              <span class="af-shot-kicker">Garage Parts Inventory</span>
+              <span class="af-shot-kicker">Spare Parts</span>
             </div>
-            <span class="af-shot-title">Track Spare Parts &amp; Stock Levels</span>
-            <span class="af-shot-sub">FEFO shelf stock, OEM codes &amp; low-stock alerts</span>
+            <p class="af-shot-detail">1-tap stock steppers &amp; brand references.</p>
           </figcaption>
         </figure>
 
         <figure class="af-shot-card">
-          <button type="button" class="af-shot-trigger" data-shot-base="09_Offline_AES256_Encrypted_Backups" data-shot-title="100% Offline. AES-256 Backups." data-shot-sub="Encrypted local vault &amp; single-car transfers" aria-label="Expand screenshot 9: 100% Offline. AES-256 Backups.">
+          <button type="button" class="af-shot-trigger" data-shot-base="09_Offline_AES256_Encrypted_Backups" data-shot-tag="Backup &amp; Security" aria-label="Expand screenshot 09: Backup and Security">
             <picture>
-              <source srcset="/autofamily/assets/screenshots/09_Offline_AES256_Encrypted_Backups.webp?v=1" type="image/webp">
-              <img src="/autofamily/assets/screenshots/09_Offline_AES256_Encrypted_Backups.png?v=1" alt="AutoFamily Backup &amp; Security Hub in Dark Mode showing Protection Password, masked Emergency Recovery Key, full vault backup, and Single-Vehicle Transfer Full" class="af-shot-media" width="1320" height="2868" loading="lazy" decoding="async" fetchpriority="low">
+              <source srcset="/autofamily/assets/screenshots/09_Offline_AES256_Encrypted_Backups-660w.webp?v=1 660w, /autofamily/assets/screenshots/09_Offline_AES256_Encrypted_Backups.webp?v=1 1320w" sizes="(max-width: 768px) 78vw, 272px" type="image/webp">
+              <img src="/autofamily/assets/screenshots/09_Offline_AES256_Encrypted_Backups.png?v=1" alt="AutoFamily Backup &amp; Security Hub in Dark Mode showing Protection Password, masked Emergency Recovery Key, full vault backup, and Single-Vehicle Transfer Full" class="af-shot-media" width="1320" height="2868" loading="lazy" decoding="async">
             </picture>
           </button>
           <figcaption class="af-shot-caption">
             <div class="af-shot-meta">
               <span class="af-shot-index">09</span>
-              <span class="af-shot-kicker">Zero Cloud &bull; Zero Ads</span>
+              <span class="af-shot-kicker">Backup &amp; Security</span>
             </div>
-            <span class="af-shot-title">100% Offline. AES-256 Backups.</span>
-            <span class="af-shot-sub">Encrypted local vault &amp; single-car transfers</span>
+            <p class="af-shot-detail">Recovery Key masking &amp; .autofamilyprofile export.</p>
           </figcaption>
         </figure>
 
         <figure class="af-shot-card">
-          <button type="button" class="af-shot-trigger" data-shot-base="10_Decode_VINs_and_Safety_Recalls" data-shot-title="Decode VINs &amp; Check Safety Recalls" data-shot-sub="Offline VIN lookup, OBD-II &amp; pre-trip checklist" aria-label="Expand screenshot 10: Decode VINs and Check Safety Recalls">
+          <button type="button" class="af-shot-trigger" data-shot-base="10_Decode_VINs_and_Safety_Recalls" data-shot-tag="Knowledge Hub" aria-label="Expand screenshot 10: Knowledge Hub">
             <picture>
-              <source srcset="/autofamily/assets/screenshots/10_Decode_VINs_and_Safety_Recalls.webp?v=1" type="image/webp">
-              <img src="/autofamily/assets/screenshots/10_Decode_VINs_and_Safety_Recalls.png?v=1" alt="AutoFamily Knowledge Hub in Dark Mode featuring offline 17-character ISO 3779 VIN decoder, official safety recall checker button, and 60-second pre-trip checklist" class="af-shot-media" width="1320" height="2868" loading="lazy" decoding="async" fetchpriority="low">
+              <source srcset="/autofamily/assets/screenshots/10_Decode_VINs_and_Safety_Recalls-660w.webp?v=1 660w, /autofamily/assets/screenshots/10_Decode_VINs_and_Safety_Recalls.webp?v=1 1320w" sizes="(max-width: 768px) 78vw, 272px" type="image/webp">
+              <img src="/autofamily/assets/screenshots/10_Decode_VINs_and_Safety_Recalls.png?v=1" alt="AutoFamily Knowledge Hub in Dark Mode featuring offline 17-character ISO 3779 VIN decoder, official safety recall checker button, and 60-second pre-trip checklist" class="af-shot-media" width="1320" height="2868" loading="lazy" decoding="async">
             </picture>
           </button>
           <figcaption class="af-shot-caption">
             <div class="af-shot-meta">
               <span class="af-shot-index">10</span>
-              <span class="af-shot-kicker">100% Offline Tools</span>
+              <span class="af-shot-kicker">Knowledge Hub</span>
             </div>
-            <span class="af-shot-title">Decode VINs &amp; Check Safety Recalls</span>
-            <span class="af-shot-sub">Offline VIN lookup, OBD-II &amp; pre-trip checklist</span>
+            <p class="af-shot-detail">6 official recall portals &amp; 10-step road check.</p>
           </figcaption>
         </figure>
       </div>
@@ -343,10 +365,7 @@
       <dialog id="afLightbox" class="af-lightbox" closedby="any" aria-labelledby="afLightboxTitle">
         <div class="af-lightbox-inner">
           <div class="af-lightbox-bar">
-            <div class="af-lightbox-heading">
-              <h3 id="afLightboxTitle">Screenshot preview</h3>
-              <p id="afLightboxSub"></p>
-            </div>
+            <h3 id="afLightboxTitle">01 / 10 &middot; Digital Cockpit</h3>
             <button type="button" class="af-showcase-btn" data-af-lightbox="close" aria-label="Close screenshot preview">&times;</button>
           </div>
           <div class="af-lightbox-stage">
@@ -515,6 +534,67 @@
       </div>
     </section>
 
+    <!-- Objective Comparison Matrix -->
+    <section id="comparison" class="af-section" aria-labelledby="comparison-heading">
+      <div class="af-section-header">
+        <span class="section-tag">Side-by-Side Comparison</span>
+        <h2 id="comparison-heading">Why Families and Drivers Choose AutoFamily</h2>
+        <p>Compare local-first encrypted vehicle tracking against cloud-synced car apps and manual paper folders.</p>
+      </div>
+
+      <p class="af-table-hint">Scroll sideways to compare all columns &rarr;</p>
+      <div class="af-table-wrap" tabindex="0" role="region" aria-labelledby="comparison-heading">
+        <table class="af-compare-table">
+          <thead>
+            <tr>
+              <th scope="col">Feature</th>
+              <th scope="col" class="af-col-highlight">AutoFamily 100% Offline Vault</th>
+              <th scope="col">Typical Cloud Car Apps</th>
+              <th scope="col">Paper Folders and Spreadsheets</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Zero Cloud Exposure</th>
+              <td class="af-col-highlight"><span class="af-cmp-cell"><svg class="af-cmp-yes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>100% local private sandbox</span></span></td>
+              <td><span class="af-cmp-cell"><svg class="af-cmp-no" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg><span>Records synced to vendor servers</span></span></td>
+              <td><span class="af-cmp-cell"><svg class="af-cmp-part" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/></svg><span>Offline only, easy to misplace</span></span></td>
+            </tr>
+            <tr>
+              <th scope="row">Zero Account or GPS Tracking</th>
+              <td class="af-col-highlight"><span class="af-cmp-cell"><svg class="af-cmp-yes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>No login, no GPS permission</span></span></td>
+              <td><span class="af-cmp-cell"><svg class="af-cmp-no" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg><span>Account required, often tracks trips</span></span></td>
+              <td><span class="af-cmp-cell"><svg class="af-cmp-yes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>No account or GPS required</span></span></td>
+            </tr>
+            <tr>
+              <th scope="row">Multi-Vehicle Family Garage</th>
+              <td class="af-col-highlight"><span class="af-cmp-cell"><svg class="af-cmp-yes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>11 land and sea styles, Family Sharing</span></span></td>
+              <td><span class="af-cmp-cell"><svg class="af-cmp-part" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/></svg><span>Often locked to higher recurring tiers</span></span></td>
+              <td><span class="af-cmp-cell"><svg class="af-cmp-part" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/></svg><span>Separate manual tabs or binders</span></span></td>
+            </tr>
+            <tr>
+              <th scope="row">Factory Schedules &amp; FEFO Parts</th>
+              <td class="af-col-highlight"><span class="af-cmp-cell"><svg class="af-cmp-yes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>6 powertrains &amp; expiry-first stock</span></span></td>
+              <td><span class="af-cmp-cell"><svg class="af-cmp-part" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/></svg><span>Basic reminders, rare parts FEFO</span></span></td>
+              <td><span class="af-cmp-cell"><svg class="af-cmp-no" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg><span>No automated alerts or deduction</span></span></td>
+            </tr>
+            <tr>
+              <th scope="row">Owner Maintenance Passport PDF</th>
+              <td class="af-col-highlight"><span class="af-cmp-cell"><svg class="af-cmp-yes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Resale PDF with invoice appendices</span></span></td>
+              <td><span class="af-cmp-cell"><svg class="af-cmp-part" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/></svg><span>Often plain CSV or paid add-on</span></span></td>
+              <td><span class="af-cmp-cell"><svg class="af-cmp-no" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg><span>Manual printing and stapling</span></span></td>
+            </tr>
+            <tr>
+              <th scope="row">Fair One-Time Lifetime Option</th>
+              <td class="af-col-highlight"><span class="af-cmp-cell"><svg class="af-cmp-yes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>$39.99 one-time or Free Starter</span></span></td>
+              <td><span class="af-cmp-cell"><svg class="af-cmp-no" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg><span>Typically recurring subscription only</span></span></td>
+              <td><span class="af-cmp-cell"><svg class="af-cmp-yes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Low upfront cost, high upkeep</span></span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
     <!-- Transparent Launch Pricing & 15 Free Starter Quotas -->
     <section id="pricing" class="af-section" aria-labelledby="pricing-heading">
       <div class="af-section-header">
@@ -525,21 +605,51 @@
 
       <div class="af-pricing-grid">
         <article class="af-price-card">
+          <span class="af-pill">Free Starter</span>
+          <div class="af-price-amount">$0</div>
+          <p class="af-price-meta">No time limit &bull; No account</p>
+          <ul class="af-price-list">
+            <li><svg class="af-price-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>All core screens unlocked with 15 Starter quotas</span></li>
+            <li><svg class="af-price-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>1 active vehicle, 5 service logs, 10 fuel logs</span></li>
+            <li><svg class="af-price-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>1 Passport PDF, 1 merged PDF, 1 backup export</span></li>
+            <li><svg class="af-price-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Unlimited backup restores &amp; vehicle imports</span></li>
+          </ul>
+        </article>
+
+        <article class="af-price-card">
           <span class="af-pill">Monthly Pro</span>
           <div class="af-price-amount">$3.99 <span class="af-price-period">/ month</span></div>
-          <p>Flexible monthly billing across unlimited family vehicles, schedules, Glovebox records, and encrypted backups. Cancel anytime.</p>
+          <p class="af-price-meta">Flexible billing &bull; Cancel anytime</p>
+          <ul class="af-price-list">
+            <li><svg class="af-price-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Unlimited vehicles, schedules &amp; service logs</span></li>
+            <li><svg class="af-price-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Unlimited Glovebox docs, receipts &amp; PDFs</span></li>
+            <li><svg class="af-price-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Unlimited AES-256 backups &amp; transfers</span></li>
+            <li><svg class="af-price-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Individual store account plan</span></li>
+          </ul>
         </article>
 
         <article class="af-price-card af-price-card-featured">
           <span class="af-pill af-pill-emerald">Annual Pro &bull; 7-Day Free Trial</span>
           <div class="af-price-amount">$19.99 <span class="af-price-period">/ year</span></div>
-          <p>Includes a 7-day free trial and 58% savings versus monthly billing for unlimited family vehicles, passports, and encrypted backups, with Apple Family Sharing included on iPhone and iPad.</p>
+          <p class="af-price-meta">58% savings versus USD monthly billing</p>
+          <ul class="af-price-list">
+            <li><svg class="af-price-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Includes 7-day free trial for new subscribers</span></li>
+            <li><svg class="af-price-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Unlimited vehicles, passports &amp; documents</span></li>
+            <li><svg class="af-price-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Unlimited encrypted backups &amp; transfers</span></li>
+            <li><svg class="af-price-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Apple Family Sharing on iPhone and iPad</span></li>
+          </ul>
         </article>
 
         <article class="af-price-card">
           <span class="af-pill">Lifetime Pro</span>
           <div class="af-price-amount">$39.99 <span class="af-price-period">one-time</span></div>
-          <p>2x Annual one-time purchase to unlock AutoFamily Pro forever on your store account with zero recurring renewals, with Apple Family Sharing included on iPhone and iPad.</p>
+          <p class="af-price-meta">Own forever &bull; Zero renewals</p>
+          <ul class="af-price-list">
+            <li><svg class="af-price-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Single one-time purchase (2x Annual rate)</span></li>
+            <li><svg class="af-price-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>All unlimited Pro limits with zero renewals</span></li>
+            <li><svg class="af-price-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Restorable across compatible store devices</span></li>
+            <li><svg class="af-price-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Apple Family Sharing on iPhone and iPad</span></li>
+          </ul>
         </article>
       </div>
 
@@ -548,9 +658,9 @@
       </p>
 
       <div class="af-quota-box">
-        <h3 style="font-size: 17px; margin-bottom: 8px;">Free Starter Across All 15 Quotas</h3>
-        <p style="color: var(--text-secondary); font-size: 14px; line-height: 1.65; margin: 0;">
-          Every core screen and feature works on the Free tier with zero time limits and zero hard feature locks. Starter limits include <code>1</code> active vehicle (grandfathered automatically if earlier users held more), plus per-vehicle starter capacities of <code>3</code> maintenance schedules, <code>5</code> service history logs, <code>2</code> workshops &amp; SOS contacts, <code>2</code> glovebox documents, <code>3</code> logbook notes, <code>10</code> fuel &amp; telemetry logs, <code>10</code> zero-GPS trip logs, and <code>3</code> spare parts items, alongside <code>1</code> lifetime Maintenance Passport PDF, <code>1</code> merged glovebox PDF, <code>1</code> full backup export, <code>1</code> single-vehicle export, and <strong>unlimited</strong> full backup restores and single-vehicle imports on active Free and Pro plans. If an active subscription expires, saved records remain <code>100%</code> readable forever inside read-only <strong>Vault Mode</strong>.
+        <h3 style="font-size: 16.5px; margin-bottom: 8px;">15 Free Starter Quotas &amp; Vault Mode Guarantee</h3>
+        <p style="color: var(--text-secondary); font-size: 13.5px; line-height: 1.65; margin: 0;">
+          Starter caps: <code>1</code> vehicle (grandfathered if higher), <code>3</code> schedules, <code>5</code> service logs, <code>2</code> workshops, <code>2</code> glovebox docs, <code>3</code> logbook notes, <code>10</code> fuel logs, <code>10</code> trip logs, and <code>3</code> spare parts per vehicle, plus <code>1</code> Passport PDF, <code>1</code> merged PDF, <code>1</code> backup export, <code>1</code> vehicle transfer export, and <strong>unlimited</strong> backup restores and imports. Per <a href="/autofamily/terms.html#vault-mode">Terms Section 6.4</a>, an expired 7-day trial within Free caps returns to active Free Starter, while an expired paid plan or over-limit trial enters read-safe <strong>Vault Mode</strong> with zero data deletion.
         </p>
       </div>
     </section>
@@ -560,44 +670,89 @@
       <div class="af-section-header">
         <span class="section-tag">Questions &amp; Answers</span>
         <h2 id="faq-heading">Frequently Asked Questions</h2>
-        <p>Verified answers covering offline privacy, 15 Free Quotas, supported vehicle types, and Pro plans.</p>
+        <p>Verified answers covering offline privacy, 15 Free Quotas, supported vehicle types, Family Sharing, and Pro plans.</p>
       </div>
 
       <div class="af-faq-list">
-        <article class="af-faq-item">
-          <h3>1. Does AutoFamily require an account or login?</h3>
-          <p>No. AutoFamily opens directly into your local garage on your device with zero sign-up wall, zero cloud passwords, and zero email verification steps.</p>
-        </article>
+        <details class="af-faq-item">
+          <summary>
+            <span>1. Does AutoFamily require an account or login?</span>
+            <svg class="af-faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
+          <div class="af-faq-body">
+            <p>No. AutoFamily opens directly into your local garage on your device with zero sign-up wall, zero cloud passwords, and zero email verification steps.</p>
+          </div>
+        </details>
 
-        <article class="af-faq-item">
-          <h3>2. Where is my vehicle maintenance data stored?</h3>
-          <p>All vehicle profiles, maintenance schedules, service logs, fuel logs, trip logs, spare parts inventory, receipts, and PDFs are stored strictly inside your device's protected local on-device sandbox (Protected local on-device storage). AutoFamily does not sync your garage to external cloud servers, and optional Zero-PII anonymous diagnostics (Product Interaction, Device ID, and Coarse Location, Data Not Linked to You) can be switched on or off anytime inside Storage &amp; Diagnostics.</p>
-        </article>
+        <details class="af-faq-item">
+          <summary>
+            <span>2. Where is my vehicle maintenance data stored?</span>
+            <svg class="af-faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
+          <div class="af-faq-body">
+            <p>All vehicle profiles, maintenance schedules, service logs, fuel logs, trip logs, spare parts inventory, receipts, and PDFs are stored strictly inside your device's protected local on-device sandbox. AutoFamily does not sync your garage to external cloud servers, and optional Zero-PII anonymous diagnostics (Product Interaction, Device ID, and Coarse Location, Data Not Linked to You) can be switched on or off anytime inside Storage &amp; Diagnostics.</p>
+          </div>
+        </details>
 
-        <article class="af-faq-item">
-          <h3>3. Can I transfer history to a new phone or buyer?</h3>
-          <p>Yes. Export an encrypted full-garage <code>.autofamily</code> backup or a single-vehicle <code>.autofamilyprofile</code> package protected by your local password. Active Free and Pro users enjoy unlimited full backup restores and vehicle imports.</p>
-        </article>
+        <details class="af-faq-item">
+          <summary>
+            <span>3. Can I transfer history to a new phone or buyer?</span>
+            <svg class="af-faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
+          <div class="af-faq-body">
+            <p>Yes. Export an encrypted full-garage <code>.autofamily</code> backup or a single-vehicle <code>.autofamilyprofile</code> package protected by your local password. Active Free and Pro users enjoy unlimited full backup restores and vehicle imports.</p>
+          </div>
+        </details>
 
-        <article class="af-faq-item">
-          <h3>4. What is included free before upgrading to Pro?</h3>
-          <p>Every feature is open on Free Starter with zero hard locks across 15 starter quotas: <code>1</code> vehicle, <code>3</code> schedules, <code>5</code> service logs, <code>2</code> workshops, <code>2</code> glovebox docs, <code>3</code> notes, <code>10</code> fuel logs, <code>10</code> trip logs, and <code>3</code> spare parts per vehicle, plus <code>1</code> Passport PDF, <code>1</code> merged PDF, <code>1</code> backup export, <code>1</code> transfer export, and unlimited restores/imports.</p>
-        </article>
+        <details class="af-faq-item">
+          <summary>
+            <span>4. What is included free before upgrading to Pro?</span>
+            <svg class="af-faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
+          <div class="af-faq-body">
+            <p>Every feature is open on Free Starter with zero hard locks across 15 starter quotas: <code>1</code> vehicle, <code>3</code> schedules, <code>5</code> service logs, <code>2</code> workshops, <code>2</code> glovebox docs, <code>3</code> notes, <code>10</code> fuel logs, <code>10</code> trip logs, and <code>3</code> spare parts per vehicle, plus <code>1</code> Passport PDF, <code>1</code> merged PDF, <code>1</code> backup export, <code>1</code> transfer export, and unlimited restores/imports.</p>
+          </div>
+        </details>
 
-        <article class="af-faq-item">
-          <h3>5. What happens if my Pro subscription ends?</h3>
-          <p>Zero records are ever removed or hidden. Your saved garage enters read-only Vault Mode so you can browse and search all history forever, and renew or unlock Lifetime anytime to resume adding, editing, restoring, or exporting.</p>
-        </article>
+        <details class="af-faq-item">
+          <summary>
+            <span>5. What happens when a free trial or Pro plan ends?</span>
+            <svg class="af-faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
+          <div class="af-faq-body">
+            <p>If a 7-day free trial ends while saved data stays within Free Starter limits, your account returns to active Free Starter. Cancelling a paid subscription keeps Pro active through the paid cycle, then switches cleanly to read-safe Vault Mode alongside any over-limit expired trial so zero records are ever removed or hidden.</p>
+          </div>
+        </details>
 
-        <article class="af-faq-item">
-          <h3>6. Can AutoFamily manage EVs, motorcycles, and marine craft?</h3>
-          <p>Yes. AutoFamily covers all 6 factory powertrain packs (<code>Gasoline</code>, <code>Diesel</code>, <code>Hybrid</code>, <code>Plug-in Hybrid</code>, <code>Electric EV</code>, <code>Motorcycle</code>) across all 11 land and sea silhouettes from Hatchbacks and Pickup Trucks to Motorcycles, Boats, Yachts, and Jet Skis.</p>
-        </article>
+        <details class="af-faq-item">
+          <summary>
+            <span>6. Can AutoFamily manage EVs, motorcycles, and marine craft?</span>
+            <svg class="af-faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
+          <div class="af-faq-body">
+            <p>Yes. AutoFamily covers all 6 factory powertrain packs (<code>Gasoline</code>, <code>Diesel</code>, <code>Hybrid</code>, <code>Plug-in Hybrid</code>, <code>Electric EV</code>, <code>Motorcycle</code>) across all 11 land and sea silhouettes from Hatchbacks and Pickup Trucks to Motorcycles, Boats, Yachts, and Jet Skis.</p>
+          </div>
+        </details>
 
-        <article class="af-faq-item">
-          <h3>7. Does AutoFamily connect to my car OBD-II port?</h3>
-          <p>No. AutoFamily does not connect to Bluetooth OBD-II hardware dongles. It provides a built-in offline SAE <code>P/B/C/U</code> diagnostic trouble code and dashboard warning light reference guide alongside owner-entered logs and receipts.</p>
-        </article>
+        <details class="af-faq-item">
+          <summary>
+            <span>7. Does AutoFamily connect to my car OBD-II port?</span>
+            <svg class="af-faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
+          <div class="af-faq-body">
+            <p>No. AutoFamily does not connect to Bluetooth OBD-II hardware dongles. It provides a built-in offline SAE <code>P/B/C/U</code> diagnostic trouble code and dashboard warning light reference guide alongside owner-entered logs and receipts.</p>
+          </div>
+        </details>
+
+        <details class="af-faq-item">
+          <summary>
+            <span>8. Is Apple Family Sharing included with AutoFamily Pro?</span>
+            <svg class="af-faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
+          <div class="af-faq-body">
+            <p>Yes. Both Annual Pro (<code>$19.99 / year</code>) and Lifetime Pro (<code>$39.99 one-time</code>) include Apple Family Sharing on iPhone and iPad so eligible household members can share the unlock without sharing vehicle data over the cloud. Monthly Pro is an individual plan.</p>
+          </div>
+        </details>
       </div>
     </section>
 
@@ -609,6 +764,8 @@
         <p>Direct publisher support desks and legal documentation for AutoFamily users and app store review teams.</p>
       </div>
 
+      <div id="afCopyStatus" class="af-sr-only" aria-live="polite"></div>
+
       <div class="af-grid">
         <article class="af-card">
           <h3>
@@ -618,7 +775,10 @@
             <span>Customer Support</span>
           </h3>
           <p>For product help, backup recovery guidance, or subscription questions, reach our official support inbox directly.</p>
-          <p><a href="mailto:support@maslabs.app?subject=AutoFamily%20Support">support@maslabs.app</a></p>
+          <div class="af-email-row">
+            <a href="mailto:support@maslabs.app?subject=AutoFamily%20Support">support@maslabs.app</a>
+            <button type="button" class="af-copy-btn" data-copy-email="support@maslabs.app" aria-label="Copy support@maslabs.app">Copy</button>
+          </div>
         </article>
 
         <article class="af-card">
@@ -629,7 +789,11 @@
             <span>Privacy &amp; Security Desk</span>
           </h3>
           <p>Review how on-device encryption works, read zero-knowledge disclosures, or email our data protection desk.</p>
-          <p><a href="/autofamily/privacy.html">Read Privacy Policy &rarr;</a><br><a href="mailto:security@maslabs.app?subject=AutoFamily%20Security">security@maslabs.app</a></p>
+          <p><a href="/autofamily/privacy.html">Read Privacy Policy &rarr;</a></p>
+          <div class="af-email-row">
+            <a href="mailto:security@maslabs.app?subject=AutoFamily%20Security">security@maslabs.app</a>
+            <button type="button" class="af-copy-btn" data-copy-email="security@maslabs.app" aria-label="Copy security@maslabs.app">Copy</button>
+          </div>
         </article>
 
         <article class="af-card">
@@ -640,7 +804,11 @@
             <span>Terms, EULA &amp; Inquiries</span>
           </h3>
           <p>Read the Consumer Non-Mechanical Disclaimer, auto-renewable billing terms, or contact legal compliance.</p>
-          <p><a href="/autofamily/terms.html">Read Terms of Service &rarr;</a><br><a href="mailto:info@maslabs.app?subject=AutoFamily%20Inquiry">info@maslabs.app</a></p>
+          <p><a href="/autofamily/terms.html">Read Terms of Service &rarr;</a></p>
+          <div class="af-email-row">
+            <a href="mailto:info@maslabs.app?subject=AutoFamily%20Inquiry">info@maslabs.app</a>
+            <button type="button" class="af-copy-btn" data-copy-email="info@maslabs.app" aria-label="Copy info@maslabs.app">Copy</button>
+          </div>
         </article>
       </div>
     </section>
@@ -649,6 +817,53 @@
   <!-- Footer -->
   <footer class="footer">
     <div class="container">
+      <div class="af-footer-grid">
+        <div class="af-footer-brand">
+          <a href="/autofamily/" class="logo" aria-label="MAS Labs / AutoFamily Home">
+            <picture class="brand-picture">
+              <source srcset="/autofamily/assets/autofamily-icon-nav.webp?v=2" type="image/webp">
+              <img src="/autofamily/assets/autofamily-icon-nav.png?v=2" alt="AutoFamily App Icon" class="nav-app-icon" width="28" height="28" decoding="async">
+            </picture>
+            <span class="nav-product-tag">AutoFamily</span>
+          </a>
+          <p>100% offline family garage and vehicle maintenance organizer built by MAS Labs with zero cloud accounts and zero ad trackers.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>AutoFamily</h4>
+          <ul class="footer-links">
+            <li><a href="#screenshots">Screenshots</a></li>
+            <li><a href="#capabilities">Capabilities</a></li>
+            <li><a href="#comparison">Compare</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Legal &amp; Compliance</h4>
+          <ul class="footer-links">
+            <li><a href="/autofamily/privacy.html">Privacy Policy</a></li>
+            <li><a href="/autofamily/terms.html">Terms of Service</a></li>
+            <li><a href="/autofamily/privacy.html#data-deletion">Data Deletion Guide</a></li>
+            <li><a href="/">MAS Labs Home</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Publisher Contact</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:support@maslabs.app?subject=AutoFamily%20Support">support@maslabs.app</a></li>
+            <li><a href="mailto:security@maslabs.app?subject=AutoFamily%20Security">security@maslabs.app</a></li>
+            <li><a href="mailto:info@maslabs.app?subject=AutoFamily%20Inquiry">info@maslabs.app</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="af-footer-disclaimer">
+        <strong>Consumer Non-Mechanical Disclaimer:</strong> AutoFamily is a personal vehicle record organizer and reminder utility. It is not a licensed mechanic, OEM diagnostic tool, or statutory inspection authority. Always consult your manufacturer owner manual and certified technicians for mechanical repairs and safety compliance.
+      </p>
+
       <div class="footer-bottom">
         <div>&copy; 2026 MAS Labs. All rights reserved. AutoFamily Pre-Launch Support Hub.</div>
         <div>
@@ -660,6 +875,6 @@
     </div>
   </footer>
 
-  <script src="/autofamily/autofamily.js?v=3" defer></script>
+  <script src="/autofamily/autofamily.js?v=4" defer></script>
 </body>
 </html>
