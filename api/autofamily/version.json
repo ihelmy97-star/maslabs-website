@@ -2,33 +2,33 @@
   "schema_version": 2,
   "app_id": "autofamily",
   "ios": {
-    "latest_version": "1.0.0",
-    "latest_build": 1,
-    "staged_build": 1,
+    "latest_version": "1.0.1",
+    "latest_build": 6,
+    "staged_build": 6,
     "min_supported_version": "1.0.0",
-    "release_date": "2026-12-20",
-    "release_notes": "Initial release of AutoFamily with offline vehicle maintenance schedules, service logs, fuel and EV tracking, spare parts inventory, digital glovebox, Zero-GPS Special Trips, and AES-256-CBC encrypted local backups.",
+    "release_date": "2027-01-02",
+    "release_notes": "Pre-launch QA update check: verifies decoupled update banner, 11-language release notes, snooze controls, and website fallback.",
     "release_notes_localized": {
-      "en": "Initial release of AutoFamily with offline vehicle maintenance schedules, service logs, fuel and EV tracking, spare parts inventory, digital glovebox, Zero-GPS Special Trips, and AES-256-CBC encrypted local backups.",
-      "ar": "الإصدار الأول من AutoFamily لإدارة صيانة المركبات دون إنترنت، وسجلات الخدمة، والوقود والمركبات الكهربائية، وقطع الغيار، والدرج الرقمي، والرحلات الخاصة دون GPS، والنسخ الاحتياطي المحلي المشفر AES-256-CBC.",
-      "fr": "Première version d'AutoFamily avec gestion hors ligne de l'entretien, carnets de service, suivi carburant et EV, pièces détachées, boîte à gants numérique, trajets spéciaux sans GPS et sauvegardes locales chiffrées AES-256-CBC.",
-      "de": "Erste Version von AutoFamily mit Offline-Wartungsplänen, Serviceprotokollen, Kraftstoff- und EV-Tracking, Ersatzteillager, digitalem Handschuhfach, GPS-freien Sonderfahrten und AES-256-CBC-verschlüsselten lokalen Backups.",
-      "es": "Lanzamiento inicial de AutoFamily con mantenimiento sin conexión, historial de servicio, control de combustible y EV, repuestos, guantera digital, viajes especiales sin GPS y copias locales cifradas con AES-256-CBC.",
-      "pt": "Lançamento inicial do AutoFamily com manutenção offline, registros de serviço, combustível e EV, estoque de peças, porta-luvas digital, viagens especiais sem GPS e backups locais criptografados AES-256-CBC.",
-      "zh": "AutoFamily 首发版本，支持离线车辆保养计划、维修日志、燃油与电动车记录、备件库存、电子手套箱、无 GPS 特殊行程以及 AES-256-CBC 本地加密备份。",
-      "zh-Hant": "AutoFamily 首發版本，支援離線車輛保養計畫、維修紀錄、燃油與電動車追蹤、備件庫存、電子手套箱、無 GPS 特殊行程以及 AES-256-CBC 本機加密備份。",
-      "ru": "Первый выпуск AutoFamily с офлайн-графиками ТО, историей обслуживания, учетом топлива и EV, складом запчастей, цифровым бардачком, спецпоездками без GPS и локальными резервными копиями с шифрованием AES-256-CBC.",
-      "ko": "오프라인 차량 정비 일정, 서비스 기록, 주유 및 EV 추적, 부품 재고, 디지털 글러브박스, 무 GPS 특별 주행, AES-256-CBC 암호화 로컬 백업을 지원하는 AutoFamily 첫 출시 버전입니다.",
-      "vi": "Phiên bản đầu tiên của AutoFamily với lịch bảo dưỡng ngoại tuyến, nhật ký dịch vụ, theo dõi nhiên liệu và xe điện, kho phụ tùng, ngăn đựng giấy tờ số, chuyến đi đặc biệt không GPS và sao lưu cục bộ mã hóa AES-256-CBC."
+      "en": "Pre-launch QA update check: verifies decoupled update banner, 11-language release notes, snooze controls, and website fallback.",
+      "ar": "اختبار تحديث ما قبل الإطلاق: يتحقق من شعار التحديث المنفصل وملاحظات الإصدار بجميع اللغات وإعادة التذكير والرابط الاحتياطي.",
+      "fr": "Test de mise à jour pré-lancement : vérifie la bannière dissociée, les notes en 11 langues, le report et le lien de secours.",
+      "de": "Vorab-Update-Prüfung: testet das entkoppelte Update-Banner, Hinweise in 11 Sprachen, Schlummerfunktion und Website-Fallback.",
+      "es": "Prueba de actualización previa al lanzamiento: verifica el aviso independiente, notas en 11 idiomas, posponer y enlace de respaldo.",
+      "pt": "Teste de atualização pré-lançamento: verifica o banner separado, notas em 11 idiomas, adiar e link de contingência.",
+      "zh": "发布前更新测试：验证平台独立更新横幅、11 种语言更新说明、稍后提醒及官网备用链接。",
+      "zh-Hant": "發布前更新測試：驗證平台獨立更新橫幅、11 種語言更新說明、稍後提醒與官網備用連結。",
+      "ru": "Предрелизная проверка обновлений: тестирует раздельный баннер, заметки на 11 языках, откладывание и резервную ссылку.",
+      "ko": "출시 전 업데이트 점검: 플랫폼 분리 배너, 11개 언어 릴리스 노트, 다시 알림 및 웹사이트 대체 링크를 확인합니다.",
+      "vi": "Kiểm tra cập nhật trước phát hành: xác minh biểu ngữ tách biệt, ghi chú 11 ngôn ngữ, báo lại và liên kết dự phòng."
     },
     "store_url": ""
   },
   "android": {
     "latest_version": "1.0.0",
-    "latest_build": 1,
-    "staged_build": 1,
+    "latest_build": 5,
+    "staged_build": 6,
     "min_supported_version": "1.0.0",
-    "release_date": "2026-12-20",
+    "release_date": "2027-01-02",
     "release_notes": "Initial release of AutoFamily with offline vehicle maintenance schedules, service logs, fuel and EV tracking, spare parts inventory, digital glovebox, Zero-GPS Special Trips, and AES-256-CBC encrypted local backups.",
     "release_notes_localized": {
       "en": "Initial release of AutoFamily with offline vehicle maintenance schedules, service logs, fuel and EV tracking, spare parts inventory, digital glovebox, Zero-GPS Special Trips, and AES-256-CBC encrypted local backups.",
@@ -57,5 +57,132 @@
     "monthly_base_usd": 3.99,
     "annual_base_usd": 19.99,
     "lifetime_base_usd": 39.99
+  },
+  "scheduled_promo": {
+    "id": "qa_promo_20270102",
+    "is_enabled": true,
+    "start_local_date": "2027-01-02",
+    "end_local_date": "2027-01-04",
+    "require_live_store_price_match": true,
+    "price_ratio_tolerance": 0.25,
+    "promo": {
+      "is_active": true,
+      "monthly_discount_percent": 0,
+      "annual_discount_percent": 25,
+      "lifetime_discount_percent": 0,
+      "banner_text": "Seasonal AutoFamily Pro offer",
+      "banner_text_localized": {
+        "en": "Seasonal AutoFamily Pro offer",
+        "ar": "عرض موسمي لاشتراك AutoFamily Pro",
+        "fr": "Offre saisonnière AutoFamily Pro",
+        "de": "Saisonales AutoFamily Pro Angebot",
+        "es": "Oferta de temporada AutoFamily Pro",
+        "pt": "Oferta sazonal AutoFamily Pro",
+        "zh": "AutoFamily Pro 季节特惠",
+        "zh-Hant": "AutoFamily Pro 季節特惠",
+        "ru": "Сезонное предложение AutoFamily Pro",
+        "ko": "AutoFamily Pro 시즌 혜택",
+        "vi": "Ưu đãi theo mùa AutoFamily Pro"
+      },
+      "monthly_anchor_usd": 3.99,
+      "annual_anchor_usd": 19.99,
+      "lifetime_anchor_usd": 39.99,
+      "monthly_base_usd": 3.99,
+      "annual_base_usd": 14.99,
+      "lifetime_base_usd": 39.99
+    },
+    "baseline_fallback": {
+      "is_active": false,
+      "monthly_discount_percent": 0,
+      "annual_discount_percent": 0,
+      "lifetime_discount_percent": 0,
+      "banner_text": "",
+      "monthly_anchor_usd": 3.99,
+      "annual_anchor_usd": 19.99,
+      "lifetime_anchor_usd": 39.99,
+      "monthly_base_usd": 3.99,
+      "annual_base_usd": 19.99,
+      "lifetime_base_usd": 39.99
+    }
+  },
+  "announcement": {
+    "id": "qa_20270102_stage5b_a",
+    "is_enabled": true,
+    "start_local_date": "2027-01-02",
+    "end_local_date": "2027-01-04",
+    "title": "Pre-Launch Readiness Notice",
+    "message": "Your garage data stays 100% offline with unlimited encrypted backups on active Free and Pro plans.",
+    "details": "This pre-launch verification notice confirms localized announcement rendering, separate full details dialogs, Light and Dark readability, RTL mirroring, and clean banner controls across all 11 supported languages.",
+    "cta_label": "View Details",
+    "cta_action": "info",
+    "accent_theme": "emerald",
+    "localized": {
+      "en": {
+        "title": "Pre-Launch Readiness Notice",
+        "message": "Your garage data stays 100% offline with unlimited encrypted backups on active Free and Pro plans.",
+        "details": "This pre-launch verification notice confirms localized announcement rendering, separate full details dialogs, Light and Dark readability, RTL mirroring, and clean banner controls across all 11 supported languages.",
+        "cta_label": "View Details"
+      },
+      "ar": {
+        "title": "إشعار جاهزية ما قبل الإطلاق",
+        "message": "تبقى بيانات مرآبك محلية دون إنترنت مع نسخ احتياطي مشفر غير محدود في الباقتين المجانية وPro النشطتين.",
+        "details": "يؤكد إشعار التحقق هذا عرض الإعلانات المترجمة ونافذة التفاصيل المستقلة ووضوح الوضع الفاتح والداكن واتجاه العربية من اليمين إلى اليسار وأزرار التحكم عبر جميع اللغات الإحدى عشرة.",
+        "cta_label": "عرض التفاصيل"
+      },
+      "fr": {
+        "title": "Avis de vérification pré-lancement",
+        "message": "Vos données de garage restent 100 % hors ligne avec sauvegardes chiffrées illimitées sur les offres Free et Pro actives.",
+        "details": "Cet avis confirme l'affichage traduit des annonces, la fenêtre de détails distincte, la lisibilité en modes clair et sombre ainsi que les boutons de contrôle dans les 11 langues.",
+        "cta_label": "Voir les détails"
+      },
+      "de": {
+        "title": "Hinweis zur Startprüfung",
+        "message": "Ihre Fahrzeugdaten bleiben 100 % offline mit unbegrenzten verschlüsselten Backups in aktiven Free- und Pro-Tarifen.",
+        "details": "Dieser Prüfhinweis bestätigt mehrsprachige Ankündigungen, einen eigenen Detaildialog, klare Lesbarkeit im Hell- und Dunkelmodus sowie saubere Banner-Steuerungen in allen 11 Sprachen.",
+        "cta_label": "Details ansehen"
+      },
+      "es": {
+        "title": "Aviso de verificación previa al lanzamiento",
+        "message": "Tus datos de garaje permanecen 100 % sin conexión con copias cifradas ilimitadas en planes Free y Pro activos.",
+        "details": "Este aviso confirma anuncios localizados, cuadro de detalles independiente, legibilidad en modo claro y oscuro y controles de aviso en los 11 idiomas compatibles.",
+        "cta_label": "Ver detalles"
+      },
+      "pt": {
+        "title": "Aviso de verificação pré-lançamento",
+        "message": "Os dados da sua garagem ficam 100 % offline com backups criptografados ilimitados nos planos Free e Pro ativos.",
+        "details": "Este aviso confirma anúncios traduzidos, janela de detalhes separada, leitura clara nos modos claro e escuro e controles de banner em todos os 11 idiomas.",
+        "cta_label": "Ver detalhes"
+      },
+      "zh": {
+        "title": "发布前验证通知",
+        "message": "您的车库数据 100% 离线保存在本机，活跃免费版与 Pro 方案均支持无限量加密备份。",
+        "details": "此测试通知用于验证 11 种语言的多语言公告显示、独立详情弹窗、浅色与深色模式可读性以及横幅关闭与稍后提醒控制。",
+        "cta_label": "查看详情"
+      },
+      "zh-Hant": {
+        "title": "發布前驗證通知",
+        "message": "您的車庫資料 100% 離線儲存在本機，啟用中的免費版與 Pro 方案均支援無限量加密備份。",
+        "details": "此測試通知用於驗證 11 種語言的多語言公告顯示、獨立詳情彈窗、淺色與深色模式可讀性以及橫幅關閉與稍後提醒控制。",
+        "cta_label": "查看詳情"
+      },
+      "ru": {
+        "title": "Проверка перед запуском",
+        "message": "Данные вашего гаража хранятся 100 % офлайн с безлимитными шифрованными копиями на активных тарифах Free и Pro.",
+        "details": "Это уведомление подтверждает корректный перевод объявлений, отдельное окно подробностей, читаемость светлой и темной тем и кнопки управления во всех 11 языках.",
+        "cta_label": "Подробнее"
+      },
+      "ko": {
+        "title": "출시 전 점검 안내",
+        "message": "차고 데이터는 100% 오프라인으로 보관되며 활성 Free 및 Pro 플랜에서 무제한 암호화 백업을 지원합니다.",
+        "details": "이 사전 점검 안내는 11개 언어 전체에서 다국어 공지 표시, 별도 상세 대화상자, 라이트 및 다크 모드 가독성, 배너 제어 동작을 확인합니다.",
+        "cta_label": "자세히 보기"
+      },
+      "vi": {
+        "title": "Thông báo kiểm tra trước phát hành",
+        "message": "Dữ liệu nhà xe luôn ngoại tuyến 100% với sao lưu mã hóa không giới hạn trên gói Miễn phí và Pro đang hoạt động.",
+        "details": "Thông báo này xác nhận hiển thị đa ngôn ngữ, hộp thoại chi tiết riêng biệt, độ rõ nét chế độ sáng và tối cùng các nút điều khiển trên cả 11 ngôn ngữ.",
+        "cta_label": "Xem chi tiết"
+      }
+    }
   }
 }
